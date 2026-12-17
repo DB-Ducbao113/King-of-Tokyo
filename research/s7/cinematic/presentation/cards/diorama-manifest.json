@@ -1,0 +1,2354 @@
+[
+  {
+    "id": "evo-godzilla-regeneration",
+    "kind": "evolution",
+    "monster": "godzilla",
+    "subject": "Godzilla regrowing crystalline dorsal plates across a scarred shoulder",
+    "motifs": [
+      "asymmetric spine crystal extrusions",
+      "nested pulsing cell rings",
+      "broken scales lifting from skin"
+    ],
+    "palette": [
+      "#254B41",
+      "#6CC39E",
+      "#F2D29B"
+    ],
+    "pose": "three-quarter macro low angle; hunched kaiju exposing healing spine",
+    "subjectKind": "kaiju-biological",
+    "props": [
+      "regrowing dorsal spines",
+      "vapor tendrils",
+      "fractured scale fragments"
+    ],
+    "interpretation": "conceptual 3D scene direction inferred from card name and printed rule; visual source correspondence unverified"
+  },
+  {
+    "id": "evo-godzilla-heat-ray",
+    "kind": "evolution",
+    "monster": "godzilla",
+    "subject": "Godzilla projecting a focused atomic heat ray across a shattered street",
+    "motifs": [
+      "tapered emissive beam cone",
+      "concentric muzzle toroids",
+      "faceted impact debris"
+    ],
+    "palette": [
+      "#182E32",
+      "#50C7B7",
+      "#E5D69C"
+    ],
+    "pose": "side profile; mouth aimed diagonally above model buildings",
+    "subjectKind": "kaiju-beam",
+    "props": [
+      "glowing jaws",
+      "street facades",
+      "severed tram rail"
+    ],
+    "interpretation": "conceptual 3D scene direction inferred from card name and printed rule; visual source correspondence unverified"
+  },
+  {
+    "id": "evo-godzilla-amphibious",
+    "kind": "evolution",
+    "monster": "godzilla",
+    "subject": "Godzilla emerging half-submerged from a water channel into Tokyo",
+    "motifs": [
+      "translucent layered water wakes",
+      "rounded splash mesh crowns",
+      "sloped canal embankment"
+    ],
+    "palette": [
+      "#1E5562",
+      "#58ACB0",
+      "#E1D6AB"
+    ],
+    "pose": "low waterline lens; forearms braced on the riverbank",
+    "subjectKind": "kaiju-aquatic",
+    "props": [
+      "canal bridge",
+      "wake spray",
+      "wet dorsal ridges"
+    ],
+    "interpretation": "conceptual 3D scene direction inferred from card name and printed rule; visual source correspondence unverified"
+  },
+  {
+    "id": "evo-godzilla-rugged-armor",
+    "kind": "evolution",
+    "monster": "godzilla",
+    "subject": "Godzilla bracing behind interlocking stone-like armored scales",
+    "motifs": [
+      "overlapping hexagonal armor tessellation",
+      "beveled plate seams",
+      "radial impact crater"
+    ],
+    "palette": [
+      "#283C4B",
+      "#A9C9D8",
+      "#D9BA7A"
+    ],
+    "pose": "head-on shield pose; one forearm guarding chest",
+    "subjectKind": "kaiju-armor",
+    "props": [
+      "scale plates",
+      "incoming strike sparks",
+      "buckled streetlight"
+    ],
+    "interpretation": "conceptual 3D scene direction inferred from card name and printed rule; visual source correspondence unverified"
+  },
+  {
+    "id": "evo-godzilla-cultural-ambassador",
+    "kind": "evolution",
+    "monster": "godzilla",
+    "subject": "Godzilla standing before a ceremonial gateway ringed with welcome lanterns",
+    "motifs": [
+      "layered gateway lintel",
+      "lantern capsules on cords",
+      "radial golden confetti arcs"
+    ],
+    "palette": [
+      "#453343",
+      "#DC8E81",
+      "#F5D4A0"
+    ],
+    "pose": "frontal respectful stance; city skyline framing giant silhouette",
+    "subjectKind": "kaiju-civic",
+    "props": [
+      "festival torii",
+      "paper lantern poles",
+      "miniature city banners"
+    ],
+    "interpretation": "conceptual 3D scene direction inferred from card name and printed rule; visual source correspondence unverified"
+  },
+  {
+    "id": "evo-godzilla-king-of-monsters",
+    "kind": "evolution",
+    "monster": "godzilla",
+    "subject": "Godzilla roaring on a ruined tower base above fallen rival banners",
+    "motifs": [
+      "staggered stone plinth steps",
+      "splintered crown geometry",
+      "circular roar shockwave"
+    ],
+    "palette": [
+      "#273044",
+      "#E5B94E",
+      "#AC4B3D"
+    ],
+    "pose": "worm-eye heroic pose; shoulders high against horizon",
+    "subjectKind": "kaiju-triumph",
+    "props": [
+      "ruined tower",
+      "shattered crown emblem",
+      "enemy banner remnants"
+    ],
+    "interpretation": "conceptual 3D scene direction inferred from card name and printed rule; visual source correspondence unverified"
+  },
+  {
+    "id": "evo-godzilla-hand-to-hand",
+    "kind": "evolution",
+    "monster": "godzilla",
+    "subject": "Godzilla driving a heavy clawed forearm into an attacking silhouette",
+    "motifs": [
+      "interlocking claw arcs",
+      "paired collision shock rings",
+      "raised fissure ridges"
+    ],
+    "palette": [
+      "#482B30",
+      "#D65C5A",
+      "#E2C6AD"
+    ],
+    "pose": "dynamic opposing diagonals; close-range side contact",
+    "subjectKind": "kaiju-melee",
+    "props": [
+      "clawed fists",
+      "torn roadway",
+      "displaced power lines"
+    ],
+    "interpretation": "conceptual 3D scene direction inferred from card name and printed rule; visual source correspondence unverified"
+  },
+  {
+    "id": "evo-godzilla-it-learns",
+    "kind": "evolution",
+    "monster": "godzilla",
+    "subject": "Godzilla scrutinizing holographic dice patterns while adapting to enemy attacks",
+    "motifs": [
+      "rotating dice polyhedra",
+      "segmented neural arc lattice",
+      "telescoping spine nodes"
+    ],
+    "palette": [
+      "#293447",
+      "#B29CE0",
+      "#7FD6E1"
+    ],
+    "pose": "three-quarter contemplative stance; eye fixed on orbiting signs",
+    "subjectKind": "kaiju-analysis",
+    "props": [
+      "translucent dice glyphs",
+      "broken observation screen",
+      "adaptive dorsal plates"
+    ],
+    "interpretation": "conceptual 3D scene direction inferred from card name and printed rule; visual source correspondence unverified"
+  },
+  {
+    "id": "event-city-alarms",
+    "kind": "event",
+    "monster": null,
+    "subject": "Tokyo evacuation siren towers broadcasting across tightly packed rooftops",
+    "motifs": [
+      "concentric acoustic ring solids",
+      "leaning siren horn cones",
+      "stacked city roof slabs"
+    ],
+    "palette": [
+      "#482B30",
+      "#D65C5A",
+      "#E2C6AD"
+    ],
+    "pose": "isometric rooftop panorama; alarms pointing to four directions",
+    "subjectKind": "city-emergency",
+    "props": [
+      "siren masts",
+      "rooftop antennas",
+      "evacuation placards"
+    ],
+    "interpretation": "conceptual 3D scene direction inferred from card name and printed rule; visual source correspondence unverified"
+  },
+  {
+    "id": "energy-omega-power-plant",
+    "kind": "power",
+    "monster": null,
+    "subject": "A coastal reactor complex charging a glowing energy turbine",
+    "motifs": [
+      "nested turbine stators",
+      "segmented reactor cylinder",
+      "branching wire gantries"
+    ],
+    "palette": [
+      "#142D48",
+      "#43B9DE",
+      "#D7F0ED"
+    ],
+    "pose": "oblique industrial overview; reactor dominates rear third",
+    "subjectKind": "industrial-energy",
+    "props": [
+      "reactor dome",
+      "cooling chimneys",
+      "transformer grid"
+    ],
+    "interpretation": "conceptual 3D scene direction inferred from card name and printed rule; visual source correspondence unverified"
+  },
+  {
+    "id": "energy-omega-whip",
+    "kind": "power",
+    "monster": null,
+    "subject": "A monster-sized metallic whip crackling into three curling plasma arcs",
+    "motifs": [
+      "linked tapering metal segments",
+      "spline-shaped crackle ribbons",
+      "coil tip flare rings"
+    ],
+    "palette": [
+      "#293447",
+      "#B29CE0",
+      "#7FD6E1"
+    ],
+    "pose": "diagonal attack sweep; close-up whip coil",
+    "subjectKind": "energy-weapon",
+    "props": [
+      "conductive chain",
+      "scorched pavement",
+      "glowing power coupler"
+    ],
+    "interpretation": "conceptual 3D scene direction inferred from card name and printed rule; visual source correspondence unverified"
+  },
+  {
+    "id": "energy-beak-and-talons",
+    "kind": "power",
+    "monster": null,
+    "subject": "A raptor kaiju lunging with beak and outstretched talons above a crane",
+    "motifs": [
+      "tapered keratin claw prisms",
+      "feather fan meshes",
+      "crane lattice beam"
+    ],
+    "palette": [
+      "#4A2C33",
+      "#E48962",
+      "#E5CF82"
+    ],
+    "pose": "skyline side profile; claws pointed toward foreground",
+    "subjectKind": "creature-claws",
+    "props": [
+      "curved talons",
+      "hooked beak",
+      "construction crane"
+    ],
+    "interpretation": "conceptual 3D scene direction inferred from card name and printed rule; visual source correspondence unverified"
+  },
+  {
+    "id": "energy-gravity-beams",
+    "kind": "power",
+    "monster": null,
+    "subject": "Twin gravity cannons bending the skyline beneath intersecting beams",
+    "motifs": [
+      "curved lensing grid ribbons",
+      "concentric gravity wells",
+      "opposing ray cylinders"
+    ],
+    "palette": [
+      "#302A49",
+      "#A888CF",
+      "#F0D5C7"
+    ],
+    "pose": "two-point perspective with city center stretched upward",
+    "subjectKind": "gravity-weapon",
+    "props": [
+      "beam emitters",
+      "leaning towers",
+      "suspended debris"
+    ],
+    "interpretation": "conceptual 3D scene direction inferred from card name and printed rule; visual source correspondence unverified"
+  },
+  {
+    "id": "energy-energy-pulse",
+    "kind": "power",
+    "monster": null,
+    "subject": "An overcharged core discharging a spherical pulse through shattered pylons",
+    "motifs": [
+      "layered translucent pulse shells",
+      "segmented discharge spokes",
+      "toroidal core winding"
+    ],
+    "palette": [
+      "#26351D",
+      "#B3E04B",
+      "#E8C75D"
+    ],
+    "pose": "radial composition; luminous core nearest viewer",
+    "subjectKind": "energy-burst",
+    "props": [
+      "power core",
+      "cracked pylons",
+      "energy tokens"
+    ],
+    "interpretation": "conceptual 3D scene direction inferred from card name and printed rule; visual source correspondence unverified"
+  },
+  {
+    "id": "energy-monstrous-nuance",
+    "kind": "power",
+    "monster": null,
+    "subject": "A close-up kaiju eye and claw subtly changing a numbered die from one to a star",
+    "motifs": [
+      "bulged iris concentric disks",
+      "floating number extrusion",
+      "hairline facial scale folds"
+    ],
+    "palette": [
+      "#41312E",
+      "#E0BC69",
+      "#E8D8AF"
+    ],
+    "pose": "extreme macro of expressive eye above die",
+    "subjectKind": "monster-expression",
+    "props": [
+      "clawed fingertip",
+      "number-one die",
+      "sparkling score token"
+    ],
+    "interpretation": "conceptual 3D scene direction inferred from card name and printed rule; visual source correspondence unverified"
+  },
+  {
+    "id": "energy-cross-attack-beam",
+    "kind": "power",
+    "monster": null,
+    "subject": "Two massive beam cannons firing an intersecting X-shaped blast over downtown",
+    "motifs": [
+      "crossing emissive tapered cylinders",
+      "barrel concentric rings",
+      "X-core diamond shards"
+    ],
+    "palette": [
+      "#142D48",
+      "#43B9DE",
+      "#D7F0ED"
+    ],
+    "pose": "centered symmetrical crossing beams; skyline below",
+    "subjectKind": "crossed-weapons",
+    "props": [
+      "twin cannon barrels",
+      "damaged overpass",
+      "collision plasma"
+    ],
+    "interpretation": "conceptual 3D scene direction inferred from card name and printed rule; visual source correspondence unverified"
+  },
+  {
+    "id": "energy-predatory-nature",
+    "kind": "power",
+    "monster": null,
+    "subject": "A stalking predator's claw shadow reaching across numbered dice among broken cars",
+    "motifs": [
+      "layered claw-swipe crescents",
+      "compressed foot imprints",
+      "tilted polyhedral dice"
+    ],
+    "palette": [
+      "#3F3423",
+      "#E0AD46",
+      "#C86135"
+    ],
+    "pose": "ground-level stalking pose; silhouette dominates left foreground",
+    "subjectKind": "kaiju-hunt",
+    "props": [
+      "talon prints",
+      "stranded cars",
+      "three number-one dice"
+    ],
+    "interpretation": "conceptual 3D scene direction inferred from card name and printed rule; visual source correspondence unverified"
+  },
+  {
+    "id": "energy-urban-remodeler",
+    "kind": "power",
+    "monster": null,
+    "subject": "Mechagodzilla smashing a city block with two industrial fists",
+    "motifs": [
+      "modular collapsing facade chunks",
+      "hydraulic knuckle cylinders",
+      "ribbon dust plumes"
+    ],
+    "palette": [
+      "#261D22",
+      "#E75028",
+      "#F6BC50"
+    ],
+    "pose": "low-angle urban street as buildings tilt outward",
+    "subjectKind": "city-demolition",
+    "props": [
+      "crumbling office fronts",
+      "mechanical fists",
+      "ruptured road"
+    ],
+    "interpretation": "conceptual 3D scene direction inferred from card name and printed rule; visual source correspondence unverified"
+  },
+  {
+    "id": "energy-wings",
+    "kind": "power",
+    "monster": null,
+    "subject": "A giant winged kaiju gliding away from the Tokyo skyline above incoming claws",
+    "motifs": [
+      "ribbed wing membrane panels",
+      "sweeping downdraft arcs",
+      "silhouette claw scratch splines"
+    ],
+    "palette": [
+      "#354D65",
+      "#99D5DA",
+      "#F3E2BD"
+    ],
+    "pose": "wide side glide; wings forming diagonal protective canopy",
+    "subjectKind": "aerial-creature",
+    "props": [
+      "feathered wing span",
+      "Tokyo gate",
+      "incoming attack sparks"
+    ],
+    "interpretation": "conceptual 3D scene direction inferred from card name and printed rule; visual source correspondence unverified"
+  },
+  {
+    "id": "energy-tossing-cars",
+    "kind": "power",
+    "monster": null,
+    "subject": "A kaiju arm throwing three small cars across an intersection",
+    "motifs": [
+      "distinct vehicle box bodies",
+      "three parabolic car trails",
+      "broken crosswalk strips"
+    ],
+    "palette": [
+      "#343948",
+      "#A66A50",
+      "#E8BF7F"
+    ],
+    "pose": "low angle beside trajectory; vehicles hanging in midair",
+    "subjectKind": "city-action",
+    "props": [
+      "sedans",
+      "traffic lights",
+      "skidding asphalt"
+    ],
+    "interpretation": "conceptual 3D scene direction inferred from card name and printed rule; visual source correspondence unverified"
+  },
+  {
+    "id": "energy-magnetic-field",
+    "kind": "power",
+    "monster": null,
+    "subject": "An enormous horseshoe magnet lifting steel dice and scrap into a spiraling field",
+    "motifs": [
+      "laminated horseshoe core",
+      "circular iron-filings bands",
+      "magnetized floating steel flakes"
+    ],
+    "palette": [
+      "#303641",
+      "#949DA9",
+      "#DFAE6F"
+    ],
+    "pose": "front view around magnet jaws; levitating objects at center",
+    "subjectKind": "magnetic-device",
+    "props": [
+      "red-tipped magnet",
+      "loose bolts",
+      "captured dice"
+    ],
+    "interpretation": "conceptual 3D scene direction inferred from card name and printed rule; visual source correspondence unverified"
+  },
+  {
+    "id": "energy-out-of-reach",
+    "kind": "power",
+    "monster": null,
+    "subject": "A kaiju crouched high on a billboard scaffold outside a rival's claw reach",
+    "motifs": [
+      "stacked scaffold trusses",
+      "tapered reaching forearm",
+      "dashed safe-distance rings"
+    ],
+    "palette": [
+      "#172336",
+      "#638CB6",
+      "#F1DDAC"
+    ],
+    "pose": "vertical low-angle composition; reaching claw below platform",
+    "subjectKind": "elevated-defender",
+    "props": [
+      "metal scaffold",
+      "rooftop billboard",
+      "outstretched rival claw"
+    ],
+    "interpretation": "conceptual 3D scene direction inferred from card name and printed rule; visual source correspondence unverified"
+  },
+  {
+    "id": "energy-film-crew",
+    "kind": "power",
+    "monster": null,
+    "subject": "A tiny movie production crew filming a towering monster in a miniature street set",
+    "motifs": [
+      "tripod camera assembly",
+      "cone-shaped spotlight volumes",
+      "clapperboard hinged panels"
+    ],
+    "palette": [
+      "#453343",
+      "#DC8E81",
+      "#F5D4A0"
+    ],
+    "pose": "studio over-shoulder; camera rigs frame distant kaiju",
+    "subjectKind": "cinema-set",
+    "props": [
+      "film camera",
+      "klieg lights",
+      "clapperboard"
+    ],
+    "interpretation": "conceptual 3D scene direction inferred from card name and printed rule; visual source correspondence unverified"
+  },
+  {
+    "id": "energy-giant-brain",
+    "kind": "power",
+    "monster": null,
+    "subject": "An oversized glowing cerebral organ floating in a suspended specimen vessel",
+    "motifs": [
+      "coiled gyri tube ribbons",
+      "transparent vessel shell",
+      "branching neuron tendrils"
+    ],
+    "palette": [
+      "#302A49",
+      "#A888CF",
+      "#F0D5C7"
+    ],
+    "pose": "close-up transparent chamber; brain above control deck",
+    "subjectKind": "biotech-organ",
+    "props": [
+      "neural organ",
+      "specimen jar",
+      "microscope deck"
+    ],
+    "interpretation": "conceptual 3D scene direction inferred from card name and printed rule; visual source correspondence unverified"
+  },
+  {
+    "id": "energy-protective-barrier",
+    "kind": "power",
+    "monster": null,
+    "subject": "A wide hexagonal shield dome intercepting fire in front of a monster",
+    "motifs": [
+      "hexagon membrane lattice",
+      "bright hexagon impact bloom",
+      "compressed protective arc ribs"
+    ],
+    "palette": [
+      "#283C4B",
+      "#A9C9D8",
+      "#D9BA7A"
+    ],
+    "pose": "front oblique defense shot; strike hits left flank",
+    "subjectKind": "force-shield",
+    "props": [
+      "energy dome",
+      "claw strike",
+      "street lamps"
+    ],
+    "interpretation": "conceptual 3D scene direction inferred from card name and printed rule; visual source correspondence unverified"
+  },
+  {
+    "id": "energy-pep-song",
+    "kind": "power",
+    "monster": null,
+    "subject": "Festival drums and loudspeakers projecting rhythmic sound spirals at a kaiju",
+    "motifs": [
+      "stretched concentric sound tubes",
+      "cylindrical drum skins",
+      "staggered note cutouts"
+    ],
+    "palette": [
+      "#453343",
+      "#DC8E81",
+      "#F5D4A0"
+    ],
+    "pose": "three-quarter lively stage; rhythmic loops in the air",
+    "subjectKind": "music-sound",
+    "props": [
+      "taiko drum",
+      "portable loudspeakers",
+      "music pennants"
+    ],
+    "interpretation": "conceptual 3D scene direction inferred from card name and printed rule; visual source correspondence unverified"
+  },
+  {
+    "id": "energy-space-beams",
+    "kind": "power",
+    "monster": null,
+    "subject": "Orbital satellites focusing coherent blue-white beams onto a ground target",
+    "motifs": [
+      "jointed solar panel arrays",
+      "intersecting laser cylinders",
+      "dotted orbit ring"
+    ],
+    "palette": [
+      "#142D48",
+      "#43B9DE",
+      "#D7F0ED"
+    ],
+    "pose": "bird-eye orbit-to-city cutaway; diagonal from upper right",
+    "subjectKind": "orbital-laser",
+    "props": [
+      "three satellites",
+      "targeting crosshair",
+      "city dome"
+    ],
+    "interpretation": "conceptual 3D scene direction inferred from card name and printed rule; visual source correspondence unverified"
+  },
+  {
+    "id": "energy-stasis-generator",
+    "kind": "power",
+    "monster": null,
+    "subject": "A stasis cube locking hovering heart dice inside a suspended time bubble",
+    "motifs": [
+      "transparent cuboid force cage",
+      "concentric freeze rings",
+      "segmented clock-face slab"
+    ],
+    "palette": [
+      "#24485A",
+      "#9BD9EE",
+      "#E2F8FA"
+    ],
+    "pose": "centered laboratory plinth; time field surrounds upper half",
+    "subjectKind": "time-lock-machine",
+    "props": [
+      "stasis pylons",
+      "floating heart dice",
+      "countdown dial"
+    ],
+    "interpretation": "conceptual 3D scene direction inferred from card name and printed rule; visual source correspondence unverified"
+  },
+  {
+    "id": "energy-smoke-cannister",
+    "kind": "power",
+    "monster": null,
+    "subject": "A dented smoke grenade flooding a smashed avenue with black vapor that hides claws",
+    "motifs": [
+      "layered translucent volume spheres",
+      "serrated claw shadow cutout",
+      "ring-pull pin loop"
+    ],
+    "palette": [
+      "#34383C",
+      "#78837C",
+      "#D2BDA8"
+    ],
+    "pose": "low street perspective; foreground canister and rolled smoke",
+    "subjectKind": "tactical-smoke",
+    "props": [
+      "smoke bomb",
+      "claw silhouette",
+      "torn road sign"
+    ],
+    "interpretation": "conceptual 3D scene direction inferred from card name and printed rule; visual source correspondence unverified"
+  },
+  {
+    "id": "energy-alpha-scavenger",
+    "kind": "power",
+    "monster": null,
+    "subject": "A mechanical scavenger hand harvesting a discarded power card from a junk mountain",
+    "motifs": [
+      "three-prong grabber linkages",
+      "piled metal debris wedges",
+      "card-stack plinth"
+    ],
+    "palette": [
+      "#3F3D2C",
+      "#A8A76F",
+      "#DCC6A1"
+    ],
+    "pose": "side close-up; grabbing arm crosses frame",
+    "subjectKind": "scrap-collector",
+    "props": [
+      "robotic claw arm",
+      "scrap heap",
+      "discarded cards"
+    ],
+    "interpretation": "conceptual 3D scene direction inferred from card name and printed rule; visual source correspondence unverified"
+  },
+  {
+    "id": "energy-chronocure",
+    "kind": "power",
+    "monster": null,
+    "subject": "A glowing medical hourglass reversing health through a spiral clock tunnel",
+    "motifs": [
+      "reversing sand particle helix",
+      "nested clock rings",
+      "split hourglass shells"
+    ],
+    "palette": [
+      "#324A50",
+      "#EDE6D8",
+      "#C85759"
+    ],
+    "pose": "centered levitating hourglass; clock perspective receding",
+    "subjectKind": "time-medical",
+    "props": [
+      "medical capsule",
+      "hourglass",
+      "heart icon"
+    ],
+    "interpretation": "conceptual 3D scene direction inferred from card name and printed rule; visual source correspondence unverified"
+  },
+  {
+    "id": "energy-static-collector",
+    "kind": "power",
+    "monster": null,
+    "subject": "A rooftop antenna harvests lightning into capacitors and storage cells",
+    "motifs": [
+      "forked lightning splines",
+      "cylindrical capacitor stacks",
+      "triangular pylon frames"
+    ],
+    "palette": [
+      "#142D48",
+      "#43B9DE",
+      "#D7F0ED"
+    ],
+    "pose": "oblique tower skyline; lightning converges from four corners",
+    "subjectKind": "electrical-array",
+    "props": [
+      "antenna rods",
+      "tall capacitors",
+      "rooftop coils"
+    ],
+    "interpretation": "conceptual 3D scene direction inferred from card name and printed rule; visual source correspondence unverified"
+  },
+  {
+    "id": "energy-mechanical-armageddon",
+    "kind": "power",
+    "monster": null,
+    "subject": "An apocalyptic field of giant battle mechs advancing over a city perimeter",
+    "motifs": [
+      "multi-jointed biped legs",
+      "rotating turret barrels",
+      "sawtooth ruined skyline"
+    ],
+    "palette": [
+      "#2D3D49",
+      "#A7B5C5",
+      "#E1A850"
+    ],
+    "pose": "wide horizon of walking machines; central heavy robot",
+    "subjectKind": "robot-army",
+    "props": [
+      "walker mechs",
+      "tank tread",
+      "ruined apartment block"
+    ],
+    "interpretation": "conceptual 3D scene direction inferred from card name and printed rule; visual source correspondence unverified"
+  },
+  {
+    "id": "energy-quantum-teleporter",
+    "kind": "power",
+    "monster": null,
+    "subject": "Two linked ring portals exchanging a glowing armored creature silhouette",
+    "motifs": [
+      "dual concentric gate toroids",
+      "streaking particle tunnel",
+      "sliced silhouette displacement"
+    ],
+    "palette": [
+      "#302A49",
+      "#A888CF",
+      "#F0D5C7"
+    ],
+    "pose": "oblique paired portals; luminous crossing corridor",
+    "subjectKind": "portal-device",
+    "props": [
+      "portal frames",
+      "teleported figure",
+      "energy cells"
+    ],
+    "interpretation": "conceptual 3D scene direction inferred from card name and printed rule; visual source correspondence unverified"
+  },
+  {
+    "id": "energy-wind-gust",
+    "kind": "power",
+    "monster": null,
+    "subject": "A swirling gust vortex scatters four matching dice from a stormy rooftop",
+    "motifs": [
+      "helical translucent wind strips",
+      "floating aligned dice cubes",
+      "bowed flag mesh"
+    ],
+    "palette": [
+      "#354D65",
+      "#99D5DA",
+      "#F3E2BD"
+    ],
+    "pose": "spiral eye-in-storm view; dice circle around column",
+    "subjectKind": "weather-airflow",
+    "props": [
+      "twisting rooftop flag",
+      "numbered dice",
+      "rooftop antenna"
+    ],
+    "interpretation": "conceptual 3D scene direction inferred from card name and printed rule; visual source correspondence unverified"
+  },
+  {
+    "id": "energy-stink-cannister",
+    "kind": "power",
+    "monster": null,
+    "subject": "A cracked canister leaking foul green vapor around sealed heart symbols",
+    "motifs": [
+      "pitted dented metal cylinder",
+      "sulfur vapor lobes",
+      "barred heart prism icons"
+    ],
+    "palette": [
+      "#2E412C",
+      "#99CC69",
+      "#E8D69C"
+    ],
+    "pose": "ground level on sewer grate; gas coils upward",
+    "subjectKind": "toxic-gas",
+    "props": [
+      "toxic canister",
+      "sewer grate",
+      "blocked heart dice"
+    ],
+    "interpretation": "conceptual 3D scene direction inferred from card name and printed rule; visual source correspondence unverified"
+  },
+  {
+    "id": "energy-primal-roar",
+    "kind": "power",
+    "monster": null,
+    "subject": "A primal roaring kaiju projecting an immense curved pressure wave over the city",
+    "motifs": [
+      "layered sound crescents",
+      "fang cone arrays",
+      "radial glass fracture shards"
+    ],
+    "palette": [
+      "#482B30",
+      "#D65C5A",
+      "#E2C6AD"
+    ],
+    "pose": "profile close-up; mouth left, skyline right",
+    "subjectKind": "kaiju-sonic",
+    "props": [
+      "fangs",
+      "cracked tower glass",
+      "wavering street banners"
+    ],
+    "interpretation": "conceptual 3D scene direction inferred from card name and printed rule; visual source correspondence unverified"
+  },
+  {
+    "id": "energy-heat-ray",
+    "kind": "power",
+    "monster": null,
+    "subject": "A triangular ray emitter projects twin heated beams from three glowing number-two glyphs",
+    "motifs": [
+      "two long emission cones",
+      "stacked glowing numeral tiles",
+      "curling heat distortion ribbons"
+    ],
+    "palette": [
+      "#261D22",
+      "#E75028",
+      "#F6BC50"
+    ],
+    "pose": "diagonal beam fan viewed above a control pedestal",
+    "subjectKind": "energy-fan",
+    "props": [
+      "red ray projector",
+      "triple number-two dice",
+      "scorched columns"
+    ],
+    "interpretation": "conceptual 3D scene direction inferred from card name and printed rule; visual source correspondence unverified"
+  },
+  {
+    "id": "energy-unstable-shape",
+    "kind": "power",
+    "monster": null,
+    "subject": "A shifting monster body reforms from liquid fragments after a successful Smash",
+    "motifs": [
+      "morphing blob lattice",
+      "dislocated scale shards",
+      "surface tension droplet bridges"
+    ],
+    "palette": [
+      "#3A2A3F",
+      "#C37AAC",
+      "#9FBE73"
+    ],
+    "pose": "dynamic side pose; torso dissolving into displaced segments",
+    "subjectKind": "morphing-creature",
+    "props": [
+      "liquid creature torso",
+      "impact mark",
+      "replenishing heart"
+    ],
+    "interpretation": "conceptual 3D scene direction inferred from card name and printed rule; visual source correspondence unverified"
+  },
+  {
+    "id": "energy-metamorphosis",
+    "kind": "power",
+    "monster": null,
+    "subject": "Two battling monsters exchange glowing silhouettes across a metamorphosis gateway",
+    "motifs": [
+      "interlocked contrasting silhouettes",
+      "ribbon-shaped swap arrows",
+      "segmented portal arch"
+    ],
+    "palette": [
+      "#302A49",
+      "#A888CF",
+      "#F0D5C7"
+    ],
+    "pose": "two opposed monster profiles; exchange beam between them",
+    "subjectKind": "shape-change",
+    "props": [
+      "transformation gate",
+      "discarded power card",
+      "Tokyo tower"
+    ],
+    "interpretation": "conceptual 3D scene direction inferred from card name and printed rule; visual source correspondence unverified"
+  },
+  {
+    "id": "energy-and-action",
+    "kind": "power",
+    "monster": null,
+    "subject": "A film director calls action as a monster charges through a soundstage explosion",
+    "motifs": [
+      "open hinged clapperboard",
+      "expanding blast rings",
+      "spotlight beam cones"
+    ],
+    "palette": [
+      "#453343",
+      "#DC8E81",
+      "#F5D4A0"
+    ],
+    "pose": "shoulder-height stage perspective; director in foreground",
+    "subjectKind": "cinema-action",
+    "props": [
+      "director megaphone",
+      "clapperboard",
+      "running kaiju"
+    ],
+    "interpretation": "conceptual 3D scene direction inferred from card name and printed rule; visual source correspondence unverified"
+  },
+  {
+    "id": "energy-ambulance",
+    "kind": "power",
+    "monster": null,
+    "subject": "A small emergency ambulance reaches a giant kaiju foot beneath a protective medical beam",
+    "motifs": [
+      "box chassis with red cross",
+      "rotating beacon disk",
+      "heart pulse columns"
+    ],
+    "palette": [
+      "#324A50",
+      "#EDE6D8",
+      "#C85759"
+    ],
+    "pose": "street-side eye level; vehicle under colossal silhouette",
+    "subjectKind": "rescue-vehicle",
+    "props": [
+      "ambulance van",
+      "emergency beacon",
+      "first-aid lights"
+    ],
+    "interpretation": "conceptual 3D scene direction inferred from card name and printed rule; visual source correspondence unverified"
+  },
+  {
+    "id": "energy-neo-barrier",
+    "kind": "power",
+    "monster": null,
+    "subject": "An upgraded crystalline barrier enclosing a monster amid two floating energy cells",
+    "motifs": [
+      "faceted polygonal shield wall",
+      "twin resource plinths",
+      "hexagonal rim extrusion"
+    ],
+    "palette": [
+      "#142D48",
+      "#43B9DE",
+      "#D7F0ED"
+    ],
+    "pose": "frontal symmetric barrier arch; health and victory glyphs orbit",
+    "subjectKind": "energy-shield",
+    "props": [
+      "transparent shield prism",
+      "heart emitter",
+      "score badge"
+    ],
+    "interpretation": "conceptual 3D scene direction inferred from card name and printed rule; visual source correspondence unverified"
+  },
+  {
+    "id": "energy-hedrium-attack",
+    "kind": "power",
+    "monster": null,
+    "subject": "An alien hexagonal artillery device aligns six different dice faces before a radiation burst",
+    "motifs": [
+      "six-point orbital ring",
+      "segmented beam barrel",
+      "angular shock crystal shards"
+    ],
+    "palette": [
+      "#26351D",
+      "#B3E04B",
+      "#E8C75D"
+    ],
+    "pose": "head-on weapon axis; six dice orbit the muzzle",
+    "subjectKind": "radiation-combo",
+    "props": [
+      "alien cannon",
+      "six face-symbol dice",
+      "irradiated street"
+    ],
+    "interpretation": "conceptual 3D scene direction inferred from card name and printed rule; visual source correspondence unverified"
+  },
+  {
+    "id": "energy-the-power-within",
+    "kind": "power",
+    "monster": null,
+    "subject": "A kaiju chest reactor glows through rib-like armor with three energy streams",
+    "motifs": [
+      "ribbed reactor cage",
+      "nested luminous spheres",
+      "triple energy conduits"
+    ],
+    "palette": [
+      "#182E32",
+      "#50C7B7",
+      "#E5D69C"
+    ],
+    "pose": "tight chest-level close-up; power bursting from center",
+    "subjectKind": "inner-core",
+    "props": [
+      "chest core",
+      "rib plating",
+      "glowing numeral one dice"
+    ],
+    "interpretation": "conceptual 3D scene direction inferred from card name and printed rule; visual source correspondence unverified"
+  },
+  {
+    "id": "energy-easily-scared",
+    "kind": "power",
+    "monster": null,
+    "subject": "A startled kaiju recoils while a threat card tumbles past its feet",
+    "motifs": [
+      "splayed clawed feet",
+      "exaggerated speed-line prisms",
+      "tilted card conveyor slabs"
+    ],
+    "palette": [
+      "#4A2C33",
+      "#E48962",
+      "#E5CF82"
+    ],
+    "pose": "comic tilted perspective; frightened subject on right",
+    "subjectKind": "panic-comedy",
+    "props": [
+      "dropped card",
+      "warning bell",
+      "skidding rubble"
+    ],
+    "interpretation": "conceptual 3D scene direction inferred from card name and printed rule; visual source correspondence unverified"
+  },
+  {
+    "id": "event-satellite-dish",
+    "kind": "event",
+    "monster": null,
+    "subject": "A giant military satellite dish demands power from a besieged Tokyo neighborhood",
+    "motifs": [
+      "parabolic radar reflector",
+      "feed horn assembly",
+      "concentric radio-wave toroids"
+    ],
+    "palette": [
+      "#2D3D49",
+      "#A7B5C5",
+      "#E1A850"
+    ],
+    "pose": "three-quarter roof panorama; dish faces stormy sky",
+    "subjectKind": "communications-outage",
+    "props": [
+      "dish reflector",
+      "generator boxes",
+      "energy deposit canisters"
+    ],
+    "interpretation": "conceptual 3D scene direction inferred from card name and printed rule; visual source correspondence unverified"
+  },
+  {
+    "id": "event-freezing-rain",
+    "kind": "event",
+    "monster": null,
+    "subject": "An icy downpour seals the market kiosks beneath jagged frozen roof edges",
+    "motifs": [
+      "hanging tapering icicles",
+      "staggered rain line meshes",
+      "translucent frozen pavement"
+    ],
+    "palette": [
+      "#24485A",
+      "#9BD9EE",
+      "#E2F8FA"
+    ],
+    "pose": "low street market view; frozen awning spans width",
+    "subjectKind": "icy-weather",
+    "props": [
+      "icicle awnings",
+      "frozen market stands",
+      "sleet clouds"
+    ],
+    "interpretation": "conceptual 3D scene direction inferred from card name and printed rule; visual source correspondence unverified"
+  },
+  {
+    "id": "event-electrical-phenomenon",
+    "kind": "event",
+    "monster": null,
+    "subject": "A lightning phenomenon drains glowing city capacitors into a floating thunder cell",
+    "motifs": [
+      "forked energy lattice",
+      "overloaded capacitor stacks",
+      "crackling radial sphere"
+    ],
+    "palette": [
+      "#142D48",
+      "#43B9DE",
+      "#D7F0ED"
+    ],
+    "pose": "aerial city overview; discharge centered above square",
+    "subjectKind": "city-lightning",
+    "props": [
+      "lightning cloud",
+      "battery boxes",
+      "street power cables"
+    ],
+    "interpretation": "conceptual 3D scene direction inferred from card name and printed rule; visual source correspondence unverified"
+  },
+  {
+    "id": "event-type-66-maser-beam-tank",
+    "kind": "event",
+    "monster": null,
+    "subject": "A Type-66 maser beam tank tracks a distant kaiju beneath a ruined viaduct",
+    "motifs": [
+      "six wheel tread assemblies",
+      "ribbed maser barrel",
+      "articulated targeting mast"
+    ],
+    "palette": [
+      "#2D3D49",
+      "#A7B5C5",
+      "#E1A850"
+    ],
+    "pose": "ground-level military three-quarter shot; long barrel diagonally up",
+    "subjectKind": "military-vehicle",
+    "props": [
+      "maser tank",
+      "tracked chassis",
+      "collapsed viaduct"
+    ],
+    "interpretation": "conceptual 3D scene direction inferred from card name and printed rule; visual source correspondence unverified"
+  },
+  {
+    "id": "event-national-guard",
+    "kind": "event",
+    "monster": null,
+    "subject": "A National Guard checkpoint with soldiers and armored trucks protecting a smashed boulevard",
+    "motifs": [
+      "rectangular armored carriers",
+      "layered shield plates",
+      "staggered sandbag wall"
+    ],
+    "palette": [
+      "#3F3423",
+      "#E0AD46",
+      "#C86135"
+    ],
+    "pose": "street-level roadblock view; trucks line up receding",
+    "subjectKind": "city-defense",
+    "props": [
+      "guard trucks",
+      "shielded soldiers",
+      "road barrier"
+    ],
+    "interpretation": "conceptual 3D scene direction inferred from card name and printed rule; visual source correspondence unverified"
+  },
+  {
+    "id": "event-circe-s-mutation",
+    "kind": "event",
+    "monster": null,
+    "subject": "A mutation wave transforms a row of market cards into strange crystalline growths",
+    "motifs": [
+      "fractured crystal card prisms",
+      "branching molecular spines",
+      "unstable vial tubes"
+    ],
+    "palette": [
+      "#3A2A3F",
+      "#C37AAC",
+      "#9FBE73"
+    ],
+    "pose": "overhead lab-market hybrid; one altered card rises",
+    "subjectKind": "mutation-lab",
+    "props": [
+      "mutating card stack",
+      "chemical vessel",
+      "torn storefronts"
+    ],
+    "interpretation": "conceptual 3D scene direction inferred from card name and printed rule; visual source correspondence unverified"
+  },
+  {
+    "id": "event-super-soldiers",
+    "kind": "event",
+    "monster": null,
+    "subject": "A squad of powered infantry soldiers holding energy rifles amid overturned barricades",
+    "motifs": [
+      "articulated armor greaves",
+      "angular rifle chassis",
+      "repeating ballistic shield panels"
+    ],
+    "palette": [
+      "#2D3D49",
+      "#A7B5C5",
+      "#E1A850"
+    ],
+    "pose": "wide ground-level hero squad; silhouettes form triangle",
+    "subjectKind": "military-squad",
+    "props": [
+      "three armored soldiers",
+      "energy rifles",
+      "collapsed barricade"
+    ],
+    "interpretation": "conceptual 3D scene direction inferred from card name and printed rule; visual source correspondence unverified"
+  },
+  {
+    "id": "event-giant-nets",
+    "kind": "event",
+    "monster": null,
+    "subject": "Giant reinforced net launchers suspend a kaiju inside stretched cables above Tokyo Square",
+    "motifs": [
+      "woven rope lattice planes",
+      "spring-loaded launcher drums",
+      "taut anchor cable arcs"
+    ],
+    "palette": [
+      "#3F3D2C",
+      "#A8A76F",
+      "#DCC6A1"
+    ],
+    "pose": "top-down oblique trap view; monster beneath net",
+    "subjectKind": "restraint-device",
+    "props": [
+      "net launchers",
+      "rope anchors",
+      "struggling kaiju claws"
+    ],
+    "interpretation": "conceptual 3D scene direction inferred from card name and printed rule; visual source correspondence unverified"
+  },
+  {
+    "id": "event-dark-miasma",
+    "kind": "event",
+    "monster": null,
+    "subject": "Dense violet-black industrial miasma smothers a healing fountain and city blocks",
+    "motifs": [
+      "rolling toxic cloud volumes",
+      "layered smokestack rings",
+      "choked fountain jets"
+    ],
+    "palette": [
+      "#242831",
+      "#677B77",
+      "#B5A993"
+    ],
+    "pose": "wide atmospheric silhouette; central fountain fades into smog",
+    "subjectKind": "polluted-city",
+    "props": [
+      "pollution stacks",
+      "clogged fountain",
+      "shadowed towers"
+    ],
+    "interpretation": "conceptual 3D scene direction inferred from card name and printed rule; visual source correspondence unverified"
+  },
+  {
+    "id": "event-aggravating-drones",
+    "kind": "event",
+    "monster": null,
+    "subject": "A formation of surveillance drones dives around a monster holding a glowing dice token",
+    "motifs": [
+      "four spinning rotor rings per drone",
+      "helical swarm tracks",
+      "darting searchlight cones"
+    ],
+    "palette": [
+      "#303641",
+      "#949DA9",
+      "#DFAE6F"
+    ],
+    "pose": "dynamic aerial swarm spiral around central kaiju",
+    "subjectKind": "swarm-tech",
+    "props": [
+      "quadrotor drones",
+      "dice token",
+      "highrise roof"
+    ],
+    "interpretation": "conceptual 3D scene direction inferred from card name and printed rule; visual source correspondence unverified"
+  },
+  {
+    "id": "event-blinding-spotlights",
+    "kind": "event",
+    "monster": null,
+    "subject": "Three blazing searchlight towers blind a winged monster above a stadium",
+    "motifs": [
+      "triangulated light cones",
+      "ribbed tower lattice",
+      "concentric glare halo disks"
+    ],
+    "palette": [
+      "#172336",
+      "#638CB6",
+      "#F1DDAC"
+    ],
+    "pose": "stadium night view; beams converge on airborne body",
+    "subjectKind": "searchlight-trap",
+    "props": [
+      "stadium floodlights",
+      "airborne monster",
+      "spotlight gantries"
+    ],
+    "interpretation": "conceptual 3D scene direction inferred from card name and printed rule; visual source correspondence unverified"
+  },
+  {
+    "id": "event-city-in-flames",
+    "kind": "event",
+    "monster": null,
+    "subject": "A downtown district consumed by flames as two monster silhouettes retreat on opposite sides",
+    "motifs": [
+      "tiered flame tongues",
+      "collapsing building panels",
+      "ember particle arches"
+    ],
+    "palette": [
+      "#261D22",
+      "#E75028",
+      "#F6BC50"
+    ],
+    "pose": "panoramic city catastrophe; fire trench separates rivals",
+    "subjectKind": "city-inferno",
+    "props": [
+      "burning apartment blocks",
+      "falling bridge",
+      "fleeing kaiju silhouettes"
+    ],
+    "interpretation": "conceptual 3D scene direction inferred from card name and printed rule; visual source correspondence unverified"
+  },
+  {
+    "id": "evo-ghidorah-3-headed",
+    "kind": "evolution",
+    "monster": "ghidorah",
+    "subject": "King Ghidorah unfurls all three serpent necks around hovering matching dice",
+    "motifs": [
+      "three articulated spline necks",
+      "layered horn spikes",
+      "triad dice halo"
+    ],
+    "palette": [
+      "#41312E",
+      "#E0BC69",
+      "#E8D8AF"
+    ],
+    "pose": "front heroic symmetrical triple-neck pose",
+    "subjectKind": "three-head-kaiju",
+    "props": [
+      "three dragon heads",
+      "gold wing roots",
+      "triple matching dice"
+    ],
+    "interpretation": "conceptual 3D scene direction inferred from card name and printed rule; visual source correspondence unverified"
+  },
+  {
+    "id": "evo-ghidorah-monster-zero",
+    "kind": "evolution",
+    "monster": "ghidorah",
+    "subject": "Ghidorah stands above a ruined globe-shaped observatory with a zero-shaped energy ring",
+    "motifs": [
+      "crowned horn rays",
+      "giant zero toroid",
+      "trident neck silhouette"
+    ],
+    "palette": [
+      "#273044",
+      "#E5B94E",
+      "#AC4B3D"
+    ],
+    "pose": "worm-eye frontal command pose; central head dominant",
+    "subjectKind": "alien-overlord",
+    "props": [
+      "observatory dome",
+      "victory orb",
+      "regenerative energy bead"
+    ],
+    "interpretation": "conceptual 3D scene direction inferred from card name and printed rule; visual source correspondence unverified"
+  },
+  {
+    "id": "evo-ghidorah-ghidorah-wings",
+    "kind": "evolution",
+    "monster": "ghidorah",
+    "subject": "Ghidorah folds three broad wings around its body to deflect an incoming die",
+    "motifs": [
+      "overlapping wing membrane ribs",
+      "shielding crescent shells",
+      "ricochet polyhedron trail"
+    ],
+    "palette": [
+      "#41312E",
+      "#E0BC69",
+      "#E8D8AF"
+    ],
+    "pose": "three-quarter defensive posture; wing shield wraps center",
+    "subjectKind": "dragon-wing-shield",
+    "props": [
+      "scaled wings",
+      "incoming claw die",
+      "sparks"
+    ],
+    "interpretation": "conceptual 3D scene direction inferred from card name and printed rule; visual source correspondence unverified"
+  },
+  {
+    "id": "evo-ghidorah-gravity-beam",
+    "kind": "evolution",
+    "monster": "ghidorah",
+    "subject": "Three Ghidorah heads fire violet gravity beams toward a single tower",
+    "motifs": [
+      "three independent lightning tube paths",
+      "vortex beam rings",
+      "bent gravity struts"
+    ],
+    "palette": [
+      "#302A49",
+      "#A888CF",
+      "#F0D5C7"
+    ],
+    "pose": "diagonal aerial attack; three muzzles aligned",
+    "subjectKind": "dragon-rays",
+    "props": [
+      "triple dragon mouths",
+      "gravity tower",
+      "storm clouds"
+    ],
+    "interpretation": "conceptual 3D scene direction inferred from card name and printed rule; visual source correspondence unverified"
+  },
+  {
+    "id": "evo-ghidorah-stomp-from-above",
+    "kind": "evolution",
+    "monster": "ghidorah",
+    "subject": "Ghidorah descends with talons raised over a collapsing Tokyo plaza",
+    "motifs": [
+      "triangular talon prism cluster",
+      "radial ground shock crack",
+      "stretched wing downwash"
+    ],
+    "palette": [
+      "#4A2C33",
+      "#E48962",
+      "#E5CF82"
+    ],
+    "pose": "high aerial drop perspective; claws aimed down",
+    "subjectKind": "aerial-stomp",
+    "props": [
+      "talons",
+      "crushed pagoda",
+      "fleeing rival shadow"
+    ],
+    "interpretation": "conceptual 3D scene direction inferred from card name and printed rule; visual source correspondence unverified"
+  },
+  {
+    "id": "evo-ghidorah-gravity-flux",
+    "kind": "evolution",
+    "monster": "ghidorah",
+    "subject": "Ghidorah forms a gravity cage around a monster attempting to flee Tokyo",
+    "motifs": [
+      "warped toroidal prison ribs",
+      "floating rock fragments",
+      "hinged gravity ring gate"
+    ],
+    "palette": [
+      "#293447",
+      "#B29CE0",
+      "#7FD6E1"
+    ],
+    "pose": "side view with suspended target inside curved force field",
+    "subjectKind": "gravity-prison",
+    "props": [
+      "three serpent necks",
+      "trapped rival",
+      "Tokyo boundary"
+    ],
+    "interpretation": "conceptual 3D scene direction inferred from card name and printed rule; visual source correspondence unverified"
+  },
+  {
+    "id": "evo-ghidorah-from-another-world",
+    "kind": "evolution",
+    "monster": "ghidorah",
+    "subject": "Ghidorah materializes through an alien star portal, wounded scales knitting closed",
+    "motifs": [
+      "iridescent portal torus",
+      "reversed starfield cones",
+      "growing scale shard ribbons"
+    ],
+    "palette": [
+      "#302A49",
+      "#A888CF",
+      "#F0D5C7"
+    ],
+    "pose": "wormhole front view; one head emerging first",
+    "subjectKind": "cosmic-gate",
+    "props": [
+      "cosmic portal",
+      "renewing scales",
+      "star debris"
+    ],
+    "interpretation": "conceptual 3D scene direction inferred from card name and printed rule; visual source correspondence unverified"
+  },
+  {
+    "id": "evo-ghidorah-cunning-plan",
+    "kind": "evolution",
+    "monster": "ghidorah",
+    "subject": "Three Ghidorah heads study a war table covered with energy dice and conquest routes",
+    "motifs": [
+      "three converging neck arches",
+      "branching route rods",
+      "illuminated dice trays"
+    ],
+    "palette": [
+      "#44322A",
+      "#DCA64A",
+      "#E7D1AF"
+    ],
+    "pose": "overhead oblique strategist scene; heads triangulate a board",
+    "subjectKind": "dragon-strategy",
+    "props": [
+      "map table",
+      "energy dice",
+      "miniature towers"
+    ],
+    "interpretation": "conceptual 3D scene direction inferred from card name and printed rule; visual source correspondence unverified"
+  },
+  {
+    "id": "evo-mothra-shobijin",
+    "kind": "evolution",
+    "monster": "mothra",
+    "subject": "Two tiny Shobijin priestesses summon patterned moth-wing light around Mothra",
+    "motifs": [
+      "paired slender human figures",
+      "butterfly wing lattice",
+      "floating petal spirals"
+    ],
+    "palette": [
+      "#453343",
+      "#DC8E81",
+      "#F5D4A0"
+    ],
+    "pose": "foreground twin priestesses; giant moth rises behind",
+    "subjectKind": "fairy-priestesses",
+    "props": [
+      "twin priestesses",
+      "patterned wings",
+      "flower altar"
+    ],
+    "interpretation": "conceptual 3D scene direction inferred from card name and printed rule; visual source correspondence unverified"
+  },
+  {
+    "id": "evo-mothra-energy-beams",
+    "kind": "evolution",
+    "monster": "mothra",
+    "subject": "Mothra emits brilliant twin energy beams from antennae across the skyline",
+    "motifs": [
+      "paired antenna filaments",
+      "twin tapering ray cones",
+      "elliptical wing flares"
+    ],
+    "palette": [
+      "#142D48",
+      "#43B9DE",
+      "#D7F0ED"
+    ],
+    "pose": "midair diagonal charge; antennae forward",
+    "subjectKind": "moth-laser",
+    "props": [
+      "moth antennae",
+      "luminous beam strands",
+      "distant tower"
+    ],
+    "interpretation": "conceptual 3D scene direction inferred from card name and printed rule; visual source correspondence unverified"
+  },
+  {
+    "id": "evo-mothra-moth-wings",
+    "kind": "evolution",
+    "monster": "mothra",
+    "subject": "Mothra wraps immense patterned wings around a city shelter as claws strike",
+    "motifs": [
+      "paired eye-ring wing tessellations",
+      "curved wing-rib arcs",
+      "shielding vortex disks"
+    ],
+    "palette": [
+      "#253F3A",
+      "#60B79D",
+      "#D3DAA1"
+    ],
+    "pose": "frontal protective moth pose; wings cover shelter",
+    "subjectKind": "moth-defense",
+    "props": [
+      "eyespotted wings",
+      "civilian shelter",
+      "impact sparks"
+    ],
+    "interpretation": "conceptual 3D scene direction inferred from card name and printed rule; visual source correspondence unverified"
+  },
+  {
+    "id": "evo-mothra-caterpillar-form",
+    "kind": "evolution",
+    "monster": "mothra",
+    "subject": "Mothra in segmented caterpillar form crawls through a broken city street",
+    "motifs": [
+      "rounded larva segment train",
+      "cocoon fiber loops",
+      "underside gripping leg clusters"
+    ],
+    "palette": [
+      "#234C31",
+      "#87AD55",
+      "#EADBA6"
+    ],
+    "pose": "ground-level caterpillar side profile; head near foreground",
+    "subjectKind": "larva-monster",
+    "props": [
+      "segmented larva body",
+      "shredded cocoon",
+      "heart symbols"
+    ],
+    "interpretation": "conceptual 3D scene direction inferred from card name and printed rule; visual source correspondence unverified"
+  },
+  {
+    "id": "evo-mothra-rebirth",
+    "kind": "evolution",
+    "monster": "mothra",
+    "subject": "Mothra rises from a broken chrysalis within a luminous circle of renewed life",
+    "motifs": [
+      "split tapered cocoon petals",
+      "nested rebirth light rings",
+      "unfolding wing panels"
+    ],
+    "palette": [
+      "#254B41",
+      "#6CC39E",
+      "#F2D29B"
+    ],
+    "pose": "rear three-quarter emergence; cocoon shell halves open",
+    "subjectKind": "moth-revival",
+    "props": [
+      "cracked chrysalis",
+      "glowing wings",
+      "healing heart"
+    ],
+    "interpretation": "conceptual 3D scene direction inferred from card name and printed rule; visual source correspondence unverified"
+  },
+  {
+    "id": "evo-mothra-rescue-priestess",
+    "kind": "evolution",
+    "monster": "mothra",
+    "subject": "A Shobijin priestess reaches toward a stranded family beneath Mothra's protective wing",
+    "motifs": [
+      "articulated bridge steps",
+      "tiny reaching arm silhouettes",
+      "bent moth wing ribs"
+    ],
+    "palette": [
+      "#453343",
+      "#DC8E81",
+      "#F5D4A0"
+    ],
+    "pose": "side narrative miniature; priestess on stairway",
+    "subjectKind": "fairy-rescue",
+    "props": [
+      "priestess",
+      "rescue bridge",
+      "wing canopy"
+    ],
+    "interpretation": "conceptual 3D scene direction inferred from card name and printed rule; visual source correspondence unverified"
+  },
+  {
+    "id": "evo-mothra-defender",
+    "kind": "evolution",
+    "monster": "mothra",
+    "subject": "Mothra braces above Tokyo gate while her damaged wings shield the city",
+    "motifs": [
+      "overlapping wing armor panels",
+      "radial shield bloom",
+      "concentric gate arches"
+    ],
+    "palette": [
+      "#283C4B",
+      "#A9C9D8",
+      "#D9BA7A"
+    ],
+    "pose": "low-angle fortress pose; wings form parapet",
+    "subjectKind": "moth-fortress",
+    "props": [
+      "Tokyo gate",
+      "torn wings",
+      "crumbling stones"
+    ],
+    "interpretation": "conceptual 3D scene direction inferred from card name and printed rule; visual source correspondence unverified"
+  },
+  {
+    "id": "evo-mothra-night-flight",
+    "kind": "evolution",
+    "monster": "mothra",
+    "subject": "Mothra glides across a moonlit skyline gathering glowing energy motes",
+    "motifs": [
+      "translucent wing fan mesh",
+      "crescent moon disk",
+      "suspended particle stream"
+    ],
+    "palette": [
+      "#172336",
+      "#638CB6",
+      "#F1DDAC"
+    ],
+    "pose": "wide night flight silhouette; moon as backlight",
+    "subjectKind": "nocturnal-moth",
+    "props": [
+      "full moon",
+      "cloud bands",
+      "drifting energy sparks"
+    ],
+    "interpretation": "conceptual 3D scene direction inferred from card name and printed rule; visual source correspondence unverified"
+  },
+  {
+    "id": "evo-rodan-wing-thunderclap",
+    "kind": "evolution",
+    "monster": "rodan",
+    "subject": "Rodan snaps enormous wings together above storm clouds to create an impact boom",
+    "motifs": [
+      "twin swept wing triangles",
+      "thunderclap disk rings",
+      "jagged pressure wave bands"
+    ],
+    "palette": [
+      "#283A4F",
+      "#8CACC2",
+      "#E6CD9A"
+    ],
+    "pose": "front flying pose; wings converging above head",
+    "subjectKind": "sonic-wing",
+    "props": [
+      "thundercloud shelf",
+      "wing membranes",
+      "energy glyphs"
+    ],
+    "interpretation": "conceptual 3D scene direction inferred from card name and printed rule; visual source correspondence unverified"
+  },
+  {
+    "id": "evo-rodan-rodan-shriek",
+    "kind": "evolution",
+    "monster": "rodan",
+    "subject": "Rodan emits a shrill sonic blast from an open beak toward a tiny attacker",
+    "motifs": [
+      "beak cone shells",
+      "nested sound-band toroids",
+      "crackling air fracture triangles"
+    ],
+    "palette": [
+      "#482B30",
+      "#D65C5A",
+      "#E2C6AD"
+    ],
+    "pose": "side beak close-up; expanding sound wave ahead",
+    "subjectKind": "pterosaur-roar",
+    "props": [
+      "beak",
+      "sonic shock rings",
+      "cowering rival"
+    ],
+    "interpretation": "conceptual 3D scene direction inferred from card name and printed rule; visual source correspondence unverified"
+  },
+  {
+    "id": "evo-rodan-pteranodon-wings",
+    "kind": "evolution",
+    "monster": "rodan",
+    "subject": "Rodan unfurls elongated pteranodon wings while escaping the Tokyo perimeter",
+    "motifs": [
+      "fingerlike wing spars",
+      "stretched membrane mesh",
+      "descending flight spline"
+    ],
+    "palette": [
+      "#4A2C33",
+      "#E48962",
+      "#E5CF82"
+    ],
+    "pose": "high-altitude side banking pose; Tokyo below",
+    "subjectKind": "prehistoric-flight",
+    "props": [
+      "long finger wing bones",
+      "coastline",
+      "wind contrails"
+    ],
+    "interpretation": "conceptual 3D scene direction inferred from card name and printed rule; visual source correspondence unverified"
+  },
+  {
+    "id": "evo-rodan-high-altitude",
+    "kind": "evolution",
+    "monster": "rodan",
+    "subject": "Rodan soaring above the clouds as a falling dice token glints below",
+    "motifs": [
+      "stacked cloud billows",
+      "long contrail ribbons",
+      "high-altitude vapor cones"
+    ],
+    "palette": [
+      "#354D65",
+      "#99D5DA",
+      "#F3E2BD"
+    ],
+    "pose": "extreme wide bird's-eye shot; tiny city far down",
+    "subjectKind": "upper-atmosphere-flight",
+    "props": [
+      "cloud sea",
+      "diced token",
+      "air vortices"
+    ],
+    "interpretation": "conceptual 3D scene direction inferred from card name and printed rule; visual source correspondence unverified"
+  },
+  {
+    "id": "evo-rodan-swoop",
+    "kind": "evolution",
+    "monster": "rodan",
+    "subject": "Rodan dives claws-first onto an exposed monster from behind a skyscraper",
+    "motifs": [
+      "raked talon extrusions",
+      "steep diving motion arcs",
+      "broken roof parapets"
+    ],
+    "palette": [
+      "#3F3423",
+      "#E0AD46",
+      "#C86135"
+    ],
+    "pose": "steep overhead plunge; wings swept backward",
+    "subjectKind": "raptor-dive",
+    "props": [
+      "clawed feet",
+      "skyscraper roof",
+      "victim shadow"
+    ],
+    "interpretation": "conceptual 3D scene direction inferred from card name and printed rule; visual source correspondence unverified"
+  },
+  {
+    "id": "evo-rodan-opportunist",
+    "kind": "evolution",
+    "monster": "rodan",
+    "subject": "Rodan circles above a defeated monster's shattered arena as victory lights rise",
+    "motifs": [
+      "spiral flight track ribbons",
+      "tilted victory-star prisms",
+      "rubble ring"
+    ],
+    "palette": [
+      "#41312E",
+      "#E0BC69",
+      "#E8D8AF"
+    ],
+    "pose": "top-down scavenger spiral; collapsed adversary below",
+    "subjectKind": "vulture-victory",
+    "props": [
+      "fallen monster silhouette",
+      "victory beacons",
+      "broken arena"
+    ],
+    "interpretation": "conceptual 3D scene direction inferred from card name and printed rule; visual source correspondence unverified"
+  },
+  {
+    "id": "evo-rodan-warm-blooded",
+    "kind": "evolution",
+    "monster": "rodan",
+    "subject": "Rodan glows with internal warmth against a frozen sky above inactive power pylons",
+    "motifs": [
+      "layered heat-shell volumes",
+      "red feather prisms",
+      "frozen cloud plates"
+    ],
+    "palette": [
+      "#261D22",
+      "#E75028",
+      "#F6BC50"
+    ],
+    "pose": "three-quarter flying pose; chest radiates heat",
+    "subjectKind": "thermal-bird",
+    "props": [
+      "flaming chest plumage",
+      "dark electric pylons",
+      "frost clouds"
+    ],
+    "interpretation": "conceptual 3D scene direction inferred from card name and printed rule; visual source correspondence unverified"
+  },
+  {
+    "id": "evo-rodan-unstoppable",
+    "kind": "evolution",
+    "monster": "rodan",
+    "subject": "An injured Rodan barrels through an armored barricade despite shattered armor",
+    "motifs": [
+      "staggered barricade slabs",
+      "spearhead beak silhouette",
+      "forward shock diamond shards"
+    ],
+    "palette": [
+      "#482B30",
+      "#D65C5A",
+      "#E2C6AD"
+    ],
+    "pose": "ground-skimming frontal charge; wings trailing back",
+    "subjectKind": "charging-pterosaur",
+    "props": [
+      "broken armored wall",
+      "damaged wing edges",
+      "dust"
+    ],
+    "interpretation": "conceptual 3D scene direction inferred from card name and printed rule; visual source correspondence unverified"
+  },
+  {
+    "id": "evo-hedorah-cat-eyes",
+    "kind": "evolution",
+    "monster": "hedorah",
+    "subject": "Hedorah's enormous luminous catlike eyes stare down a die mid-reroll",
+    "motifs": [
+      "vertical slit pupils",
+      "concentric pupil rings",
+      "segmented mucus strands"
+    ],
+    "palette": [
+      "#2E412C",
+      "#99CC69",
+      "#E8D69C"
+    ],
+    "pose": "extreme frontal eye close-up; suspended die centered",
+    "subjectKind": "sludge-gaze",
+    "props": [
+      "glowing cat eyes",
+      "suspended die",
+      "sticky tendrils"
+    ],
+    "interpretation": "conceptual 3D scene direction inferred from card name and printed rule; visual source correspondence unverified"
+  },
+  {
+    "id": "evo-hedorah-amorphous",
+    "kind": "evolution",
+    "monster": "hedorah",
+    "subject": "Hedorah liquefies into an amorphous blob while hard claws sink harmlessly into its surface",
+    "motifs": [
+      "metaball blob shells",
+      "viscous bridge tubes",
+      "flattened damage ripples"
+    ],
+    "palette": [
+      "#3A2A3F",
+      "#C37AAC",
+      "#9FBE73"
+    ],
+    "pose": "side monster profile; fluid body splits around claw",
+    "subjectKind": "slime-body",
+    "props": [
+      "translucent sludge folds",
+      "claw",
+      "dripping sewer"
+    ],
+    "interpretation": "conceptual 3D scene direction inferred from card name and printed rule; visual source correspondence unverified"
+  },
+  {
+    "id": "evo-hedorah-pollution-spray",
+    "kind": "evolution",
+    "monster": "hedorah",
+    "subject": "Hedorah unleashes a four-nozzle toxic spray above Tokyo rooftops",
+    "motifs": [
+      "four fan-shaped spray cones",
+      "droplet lattice clusters",
+      "corroded chimney cylinders"
+    ],
+    "palette": [
+      "#2E412C",
+      "#99CC69",
+      "#E8D69C"
+    ],
+    "pose": "three-quarter aerial spray pattern; plume moving right",
+    "subjectKind": "chemical-spray",
+    "props": [
+      "sludge nozzles",
+      "city smokestacks",
+      "toxic droplets"
+    ],
+    "interpretation": "conceptual 3D scene direction inferred from card name and printed rule; visual source correspondence unverified"
+  },
+  {
+    "id": "evo-hedorah-filth-eater",
+    "kind": "evolution",
+    "monster": "hedorah",
+    "subject": "Hedorah absorbs industrial waste from a factory runoff trench",
+    "motifs": [
+      "siphoning tentacle tubes",
+      "layered filth slick surfaces",
+      "dented drum cylinders"
+    ],
+    "palette": [
+      "#3F3D2C",
+      "#A8A76F",
+      "#DCC6A1"
+    ],
+    "pose": "downward feeding pose; gaping sludge mouth at trench",
+    "subjectKind": "sludge-feeding",
+    "props": [
+      "factory waste barrels",
+      "polluted trench",
+      "pipe outlets"
+    ],
+    "interpretation": "conceptual 3D scene direction inferred from card name and printed rule; visual source correspondence unverified"
+  },
+  {
+    "id": "evo-hedorah-sludge",
+    "kind": "evolution",
+    "monster": "hedorah",
+    "subject": "Hedorah surges into Tokyo as a rolling wall of black-green sludge crushes street furniture",
+    "motifs": [
+      "bulging wave crest shell",
+      "swirling ooze tendrils",
+      "half-buried car cubes"
+    ],
+    "palette": [
+      "#242831",
+      "#677B77",
+      "#B5A993"
+    ],
+    "pose": "low street-level tidal angle; wall of sludge advancing",
+    "subjectKind": "slime-flood",
+    "props": [
+      "rising sludge wave",
+      "traffic lights",
+      "submerged cars"
+    ],
+    "interpretation": "conceptual 3D scene direction inferred from card name and printed rule; visual source correspondence unverified"
+  },
+  {
+    "id": "evo-hedorah-from-orion",
+    "kind": "evolution",
+    "monster": "hedorah",
+    "subject": "Hedorah floats under a violet Orion star formation while healing and energy beads orbit",
+    "motifs": [
+      "seven-star constellation struts",
+      "mirrored resource orbit rings",
+      "suspended slime drip strands"
+    ],
+    "palette": [
+      "#302A49",
+      "#A888CF",
+      "#F0D5C7"
+    ],
+    "pose": "cosmic three-quarter front; monster suspended between star points",
+    "subjectKind": "alien-sludge",
+    "props": [
+      "Orion stars",
+      "three resource orbs",
+      "comet dust"
+    ],
+    "interpretation": "conceptual 3D scene direction inferred from card name and printed rule; visual source correspondence unverified"
+  },
+  {
+    "id": "evo-hedorah-flooded-streets",
+    "kind": "evolution",
+    "monster": "hedorah",
+    "subject": "Hedorah towers above avenues filled by toxic floodwaters and drowned dice",
+    "motifs": [
+      "translucent flood plane terraces",
+      "bridge arch fragments",
+      "concentric current ripples"
+    ],
+    "palette": [
+      "#1E5562",
+      "#58ACB0",
+      "#E1D6AB"
+    ],
+    "pose": "aerial city cross-section; deep flooded boulevards",
+    "subjectKind": "urban-flood",
+    "props": [
+      "submerged crosswalks",
+      "Hedorah legs",
+      "floating dice"
+    ],
+    "interpretation": "conceptual 3D scene direction inferred from card name and printed rule; visual source correspondence unverified"
+  },
+  {
+    "id": "evo-hedorah-wires-in-the-city",
+    "kind": "evolution",
+    "monster": "hedorah",
+    "subject": "Hedorah entwines telegraph wires around city towers while two dice tokens spark",
+    "motifs": [
+      "interlaced cable splines",
+      "pivoting insulator disks",
+      "arcing lightning branches"
+    ],
+    "palette": [
+      "#142D48",
+      "#43B9DE",
+      "#D7F0ED"
+    ],
+    "pose": "street canyon perspective; wires converging overhead",
+    "subjectKind": "cable-tentacles",
+    "props": [
+      "utility poles",
+      "electrical wires",
+      "glowing dice tokens"
+    ],
+    "interpretation": "conceptual 3D scene direction inferred from card name and printed rule; visual source correspondence unverified"
+  },
+  {
+    "id": "evo-mechagodzilla-absolute-zero-cannon",
+    "kind": "evolution",
+    "monster": "mechagodzilla",
+    "subject": "Mechagodzilla fires an enormous frost cannon that encases a rival in ice",
+    "motifs": [
+      "nested cryo-barrel rings",
+      "radiating frozen prisms",
+      "faceted glacial capsule"
+    ],
+    "palette": [
+      "#24485A",
+      "#9BD9EE",
+      "#E2F8FA"
+    ],
+    "pose": "three-quarter weapon pose; cannon barrel toward left",
+    "subjectKind": "cryogenic-cannon",
+    "props": [
+      "frost cannon",
+      "icebound target",
+      "shattered snow crystals"
+    ],
+    "interpretation": "conceptual 3D scene direction inferred from card name and printed rule; visual source correspondence unverified"
+  },
+  {
+    "id": "evo-mechagodzilla-twin-masers",
+    "kind": "evolution",
+    "monster": "mechagodzilla",
+    "subject": "Mechagodzilla fires left and right maser cannons into two adjacent enemy silhouettes",
+    "motifs": [
+      "paired parallel emitter barrels",
+      "split beam rays",
+      "double impact ring cluster"
+    ],
+    "palette": [
+      "#142D48",
+      "#43B9DE",
+      "#D7F0ED"
+    ],
+    "pose": "wide symmetrical attack; paired targets separated apart",
+    "subjectKind": "dual-laser",
+    "props": [
+      "twin arm cannons",
+      "two target markers",
+      "city wall"
+    ],
+    "interpretation": "conceptual 3D scene direction inferred from card name and printed rule; visual source correspondence unverified"
+  },
+  {
+    "id": "evo-mechagodzilla-rail-guns",
+    "kind": "evolution",
+    "monster": "mechagodzilla",
+    "subject": "Mechagodzilla shoulders twin heavy railguns accelerating glowing metal slugs",
+    "motifs": [
+      "segmented parallel rails",
+      "equidistant accelerator toroids",
+      "spinning metal dart cones"
+    ],
+    "palette": [
+      "#303641",
+      "#949DA9",
+      "#DFAE6F"
+    ],
+    "pose": "low machine hero pose; diagonal rail barrels",
+    "subjectKind": "kinetic-artillery",
+    "props": [
+      "twin railguns",
+      "magnetic coils",
+      "flying projectiles"
+    ],
+    "interpretation": "conceptual 3D scene direction inferred from card name and printed rule; visual source correspondence unverified"
+  },
+  {
+    "id": "evo-mechagodzilla-internal-reactor",
+    "kind": "evolution",
+    "monster": "mechagodzilla",
+    "subject": "An opened Mechagodzilla chest cavity displays a blazing double-loop nuclear reactor",
+    "motifs": [
+      "concentric reactor stators",
+      "overlapping coil loops",
+      "armored hatch plates"
+    ],
+    "palette": [
+      "#26351D",
+      "#B3E04B",
+      "#E8C75D"
+    ],
+    "pose": "front torso cutaway; two energy streams cross",
+    "subjectKind": "robot-reactor",
+    "props": [
+      "open mechanical chest",
+      "twin reactor loops",
+      "energy capsules"
+    ],
+    "interpretation": "conceptual 3D scene direction inferred from card name and printed rule; visual source correspondence unverified"
+  },
+  {
+    "id": "evo-mechagodzilla-heavily-armed",
+    "kind": "evolution",
+    "monster": "mechagodzilla",
+    "subject": "A fully armed Mechagodzilla spreads an arsenal of shoulder rockets above trapped enemies",
+    "motifs": [
+      "multi-barrel gatling clusters",
+      "hinged missile pod grids",
+      "layered shoulder armor"
+    ],
+    "palette": [
+      "#2D3D49",
+      "#A7B5C5",
+      "#E1A850"
+    ],
+    "pose": "frontal maximum-weapon display; rockets fan around head",
+    "subjectKind": "weaponized-robot",
+    "props": [
+      "shoulder rocket arrays",
+      "gatling arms",
+      "damaged riveted plaza"
+    ],
+    "interpretation": "conceptual 3D scene direction inferred from card name and printed rule; visual source correspondence unverified"
+  },
+  {
+    "id": "evo-mechagodzilla-airlift",
+    "kind": "evolution",
+    "monster": "mechagodzilla",
+    "subject": "Mechagodzilla lifts itself across Tokyo with underfoot jet thrusters as another monster approaches",
+    "motifs": [
+      "dual conical exhaust plumes",
+      "articulated flight stabilizers",
+      "layered hover rings"
+    ],
+    "palette": [
+      "#142D48",
+      "#43B9DE",
+      "#D7F0ED"
+    ],
+    "pose": "ascending diagonal flight; trailing jet exhaust",
+    "subjectKind": "robot-rescue-air",
+    "props": [
+      "jet thrusters",
+      "Tokyo gate",
+      "approaching rival"
+    ],
+    "interpretation": "conceptual 3D scene direction inferred from card name and printed rule; visual source correspondence unverified"
+  },
+  {
+    "id": "evo-mechagodzilla-built-for-defense",
+    "kind": "evolution",
+    "monster": "mechagodzilla",
+    "subject": "Mechagodzilla forms a fortified armored wall around Tokyo while enemy retreats",
+    "motifs": [
+      "deployable interlocked armor panels",
+      "hexagonal gun ports",
+      "zigzag retreat track"
+    ],
+    "palette": [
+      "#283C4B",
+      "#A9C9D8",
+      "#D9BA7A"
+    ],
+    "pose": "front braced shield pose; retreat path visible",
+    "subjectKind": "robot-fortress",
+    "props": [
+      "folding armor shields",
+      "city barrier",
+      "enemy footprints"
+    ],
+    "interpretation": "conceptual 3D scene direction inferred from card name and printed rule; visual source correspondence unverified"
+  },
+  {
+    "id": "evo-mechagodzilla-doesn-t-need-to-hide",
+    "kind": "evolution",
+    "monster": "mechagodzilla",
+    "subject": "Mechagodzilla stands unmoving through incoming fire behind a glowing energy shield",
+    "motifs": [
+      "segmented fortification plates",
+      "transparent shield arc",
+      "scattered bullet ricochet splines"
+    ],
+    "palette": [
+      "#303641",
+      "#949DA9",
+      "#DFAE6F"
+    ],
+    "pose": "head-on stoic pose; particle strikes scatter",
+    "subjectKind": "robot-bulwark",
+    "props": [
+      "broad chest armor",
+      "energy shield",
+      "impact debris"
+    ],
+    "interpretation": "conceptual 3D scene direction inferred from card name and printed rule; visual source correspondence unverified"
+  }
+]

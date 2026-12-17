@@ -1,0 +1,348 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark">
+<title>Card Atelier · 98 lá bài 3D</title>
+<style>
+  :root{font-family:system-ui,-apple-system,BlinkMacSystemFont,sans-serif;color:#f4eadc;background:#151615}
+  *{box-sizing:border-box}body{margin:0;min-height:100vh}button,input,select{font:inherit}
+  header{height:56px;display:flex;align-items:center;gap:14px;padding:0 18px;border-bottom:1px solid #3b3c37;background:#1c1d1b}
+  header strong{font-size:15px;letter-spacing:.08em}header span{font-size:12px;color:#b3ab9b}
+  header a{color:#ead5a6;font-size:12px;text-decoration:none}
+  .language-switch{display:inline-flex;gap:2px;margin-left:auto;border:1px solid #6c6354;border-radius:9px;padding:2px;background:#252724}
+  .language-switch button{height:44px;min-width:44px;border:0;border-radius:7px;padding:0 7px;background:transparent;color:#c6bcae;font-size:12px;font-weight:850}
+  .language-switch button[aria-pressed=true]{color:#191d1a;background:#e2c398}
+  .language-switch button:focus-visible{outline:2px solid #e2c398}
+  main{display:grid;grid-template-columns:minmax(220px,258px) minmax(0,1fr);height:calc(100dvh - 56px);min-height:460px}
+  aside{background:#1e211e;border-right:1px solid #3b3c37;display:flex;flex-direction:column;min-height:0}
+  .tools{padding:10px;border-bottom:1px solid #3b3c37;display:grid;gap:6px}
+  .tools input,.tools select{width:100%;border:1px solid #53574f;color:#f4eadc;background:#292d29;border-radius:7px;padding:9px}
+  #cardList{overflow:auto;flex:1;min-height:0;padding:6px}
+  .card-option{width:100%;display:grid;grid-template-columns:48px 1fr;gap:12px;text-align:left;border:1px solid transparent;
+    border-radius:7px;background:transparent;color:inherit;padding:8px;min-height:66px;align-items:center;cursor:pointer}
+  .card-option img{width:45px;max-height:55px;object-fit:contain;grid-row:span 2}
+  .card-option b{font-size:12px;line-height:1.25}.card-option small{font-size:10px;color:#b6ae9c}
+  .card-option:hover,.card-option[aria-selected=true]{background:#343934;border-color:#bba37b}
+  .stage{display:flex;flex-direction:column;min-width:0;min-height:0;overflow:hidden}
+  .stage-head{min-height:52px;display:flex;gap:10px;align-items:center;
+    padding:6px 14px;border-bottom:1px solid #343833}
+  .stage-head h1{font-size:15px;line-height:1.3;margin:0;flex:1;min-width:0;
+    white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .stage-head button{min-height:44px;border:1px solid #68675c;border-radius:10px;
+    padding:0 13px;color:#f2e4d0;background:#34382f;cursor:pointer;
+    font-size:12px;font-weight:700;white-space:nowrap}
+  .stage-head button:hover{background:#4a513f}
+  #stageCanvas{flex:1;min-height:280px;position:relative;overflow:hidden;
+    background:radial-gradient(ellipse at 50% 45%,#303632,#171c1e 72%)}
+  #stageCanvas:focus-visible{outline:2px solid #dfc18f;outline-offset:-4px}
+  #stageCanvas canvas{display:block;width:100%;height:100%;touch-action:none;cursor:grab}
+  #stageCanvas canvas:active{cursor:grabbing}
+  .stage-hint{position:absolute;top:10px;left:12px;z-index:2;pointer-events:none;
+    font-size:10px;letter-spacing:.03em;color:#d0c6b6a8;
+    text-shadow:0 1px 4px #0009}
+  .card-view-toolbar{position:absolute;left:50%;bottom:12px;z-index:5;
+    transform:translateX(-50%);display:flex;align-items:center;justify-content:center;
+    gap:4px;padding:5px;border:1px solid #84785d8c;border-radius:15px;
+    background:#171a1be8;backdrop-filter:blur(12px);box-shadow:0 6px 25px #0007;
+    max-width:calc(100% - 12px)}
+  .card-view-toolbar button{flex:0 0 44px;min-width:44px;min-height:44px;
+    border:1px solid transparent;border-radius:10px;background:#353934;
+    color:#f6eee1;cursor:pointer;font-size:19px;line-height:1;font-weight:650}
+  .card-view-toolbar button:hover{border-color:#c7a77c;background:#474b42}
+  .card-view-toolbar button:active{transform:scale(.96)}
+  .card-view-toolbar #flipButton{flex:0 0 auto;min-width:98px;
+    font-size:11px;letter-spacing:.01em;background:#ceb18a;color:#201b16}
+  .card-view-toolbar #flipButton[aria-pressed=true]{background:#d7d4c5}
+  .card-view-toolbar button:focus-visible,.stage-head button:focus-visible{
+    outline:2px solid #ffcf90;outline-offset:2px}
+  .gallery-recovery{position:absolute;inset:auto 12px 90px;
+    z-index:10;padding:18px;border:1px solid #d8b888;
+    border-radius:12px;background:#211d1ced;color:#fff1d7;
+    font-size:13px;line-height:1.5;text-align:center}
+  .gallery-recovery[hidden]{display:none}
+  .gallery-recovery strong{display:block;margin-bottom:9px}
+  .gallery-recovery a{display:inline-block;margin:6px;padding:9px 12px;
+    border-radius:9px;background:#d4b68b;color:#1d1914;font-weight:800}
+  .stage-foot{flex:none;display:flex;gap:10px;justify-content:space-between;
+    align-items:center;border-top:1px solid #343833;padding:9px 14px;
+    background:#1c1f1b;color:#aaa797;font-size:10px;line-height:1.35}
+  .stage-foot strong{color:#f0d3a0}
+  #sceneInfo{font-variant-numeric:tabular-nums;white-space:nowrap}
+  .stage-foot .provenance{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;text-align:right}
+  @media(max-width:760px){
+    header{height:52px;padding:0 10px;gap:7px}header span{display:none}
+    header a{font-size:10px;text-align:right}
+    header strong{font-size:12px;letter-spacing:.04em}
+    main{display:flex;flex-direction:column;height:calc(100dvh - 52px);min-height:450px}
+    aside{height:128px;min-height:128px;flex:none;border-right:0;
+      border-bottom:1px solid #3b3c37}
+    .tools{padding:5px 7px;display:flex;gap:6px}
+    .tools input{flex:1;min-width:0;height:40px;padding:6px 9px}
+    .tools select{width:132px;flex:0 0 132px;height:40px;padding:5px}
+    #cardList{display:flex;overflow-x:auto;overflow-y:hidden;gap:4px;padding:3px 6px}
+    .card-option{min-width:125px;max-width:125px;grid-template-columns:39px 1fr;
+      min-height:60px;height:66px;padding:5px;gap:6px}
+    .card-option img{width:37px;max-height:50px}
+    .card-option b{font-size:10px}.card-option small{font-size:9px}
+    .stage{flex:1;min-height:0}
+    .stage-head{min-height:50px;padding:3px 9px}
+    .stage-head h1{font-size:13px}
+    #stageCanvas{min-height:250px}
+    .stage-foot{padding:6px 9px;gap:4px}
+    .stage-foot .provenance{display:none}
+    .stage-hint{top:8px;left:9px;font-size:9px}
+    .card-view-toolbar{bottom:8px}
+  }
+  @media(max-width:350px){
+    header strong{font-size:11px}
+    .card-view-toolbar{gap:2px;padding:3px}
+    .card-view-toolbar button{min-width:44px;flex-basis:44px}
+    .card-view-toolbar #flipButton{min-width:94px}
+  }
+  /* Physical Card Atelier V2 — three deliberate regions, not floating
+     toolbars scattered over the card. 4px base spacing, 18px icons,
+     consistent 44px touch targets. At <=1180px the optional reading
+     column disappears so the printed 3D face never shrinks needlessly. */
+  :root{--edge:#3e403a;--surface:#222622;--muted:#bcb7a8;--gold:#d9b98c}
+  body{height:100dvh;min-height:0;overflow:hidden}
+  header{height:60px;padding:0 16px;gap:12px;background:#1b1d1a;
+    border-bottom:1px solid var(--edge)}
+  .gallery-brand{display:flex;align-items:center;gap:10px;min-width:0}
+  .gallery-mark{flex:0 0 30px;display:grid;place-items:center;width:30px;
+    height:30px;border:1px solid #b58f60a8;border-radius:8px;
+    background:#343028;color:#f1d3a0;font:800 20px/1 serif}
+  .gallery-brand-copy{display:flex;flex-direction:column;min-width:0;gap:2px}
+  header strong{font-size:13px;line-height:1.2;letter-spacing:.045em}
+  header span{font-size:10px;color:#a9a89e;white-space:nowrap}
+  header a{display:flex;align-items:center;justify-content:center;
+    padding:0 10px;min-height:44px;color:#e3c69a;border:1px solid #675d4d;
+    border-radius:9px;white-space:nowrap;font-weight:750}
+  header a:hover{background:#353127}
+  .language-switch{margin-left:auto;border-color:#57554a}
+  main{height:calc(100dvh - 60px);
+    grid-template-columns:minmax(216px,236px) minmax(0,1fr) 238px;
+    min-height:0}
+  aside.library{background:#1f231f;border-right:1px solid var(--edge)}
+  .tools{gap:8px;padding:14px 12px 11px;background:#222621}
+  .library-heading{display:flex;align-items:center;justify-content:space-between;
+    padding:0 0 2px;color:var(--gold)}
+  .library-heading strong{font-size:10px;letter-spacing:.1em}
+  .library-heading span{font-size:10px;color:var(--muted)}
+  .tools input,.tools select{min-height:42px;padding:8px 11px;
+    border-radius:9px;border-color:#575c52;font-size:12px;background:#2b302b}
+  .tools input:focus-visible,.tools select:focus-visible{
+    outline:2px solid var(--gold);outline-offset:1px}
+  #cardList{padding:8px;scrollbar-width:thin}
+  .card-option{grid-template-columns:43px minmax(0,1fr);
+    grid-template-rows:auto auto;column-gap:10px;row-gap:3px;
+    min-height:62px;padding:7px 8px;border-radius:10px}
+  .card-option img{width:42px;height:49px;max-height:49px;grid-row:1 / span 2;
+    border-radius:3px}
+  .card-option b{font-size:11px;line-height:1.2;
+    display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;
+    overflow:hidden}
+  .card-option small{font-size:9px;line-height:1.25}
+  .card-option[aria-selected=true]{border-color:#c5a779;
+    background:#3b3e36;box-shadow:inset 3px 0 0 #dfbb88}
+  .card-option:focus-visible{outline:2px solid #e1bd88;outline-offset:-2px}
+  .stage{background:#1b2020;min-width:0}
+  .stage-head{min-height:66px;gap:8px;padding:10px 18px;
+    background:#1d211f;border-bottom:1px solid var(--edge)}
+  .stage-title{display:flex;flex:1;flex-direction:column;justify-content:center;
+    min-width:0;gap:3px}
+  .stage-eyebrow{font-size:9px;line-height:1.1;font-weight:850;
+    letter-spacing:.13em;color:#c7a977}
+  .stage-head h1{flex:initial;font-size:17px;line-height:1.25;letter-spacing:.015em}
+  .stage-head button{min-height:44px;padding:0 11px;border-radius:9px;
+    background:#30362f;color:#eae1d4;border-color:#666456;
+    font-size:11px}
+  .stage-head button:focus-visible{outline-offset:1px}
+  #stageCanvas{background:radial-gradient(ellipse at 50% 48%,
+    #303735 0%,#242a2a 48%,#191f20 100%)}
+  .stage-hint{top:14px;left:16px;font-size:9px;letter-spacing:.02em;
+    color:#c8c9c1;opacity:.82}
+  .card-view-toolbar{bottom:18px;gap:4px;padding:4px;
+    border-color:#6c706b;background:#222725ee;border-radius:12px;
+    box-shadow:0 9px 35px #0007}
+  .card-view-toolbar button{flex-basis:44px;min-width:44px;min-height:44px;
+    border-radius:8px;background:#383e3a;font-size:18px}
+  .card-view-toolbar #flipButton{min-width:100px;background:#d9b98c}
+  .stage-foot{min-height:30px;gap:8px;padding:8px 14px;
+    color:#b5b8af;background:#1a1e1c;border-color:var(--edge);
+    font-size:9px}
+  .stage-foot .provenance{max-width:58%}
+  .inspector-panel{display:flex;flex-direction:column;gap:0;
+    min-width:0;min-height:0;overflow-y:auto;padding:16px 16px 20px;
+    border-left:1px solid var(--edge);background:#1e221f;color:#ede6d9;
+    scrollbar-width:thin}
+  .inspector-kicker{display:flex;justify-content:space-between;
+    align-items:center;gap:8px;color:#cbae81;font-size:10px;
+    font-weight:850;letter-spacing:.08em}
+  #inspectorIndex{color:#c2bdad;font-variant-numeric:tabular-nums}
+  .inspector-identity{margin-top:16px;padding-bottom:16px;
+    border-bottom:1px solid var(--edge)}
+  #inspectorKind{font-size:10px;font-weight:850;letter-spacing:.06em;
+    color:#c8b49a}
+  #inspectorName{margin:7px 0 8px;font-size:16px;line-height:1.28;
+    letter-spacing:.01em;overflow-wrap:anywhere}
+  #inspectorMonster{font-size:10px;color:#a9ada4;letter-spacing:.05em}
+  .inspector-block{padding:17px 0;border-bottom:1px solid var(--edge)}
+  .inspector-label{display:block;font-size:10px;letter-spacing:.1em;
+    color:#cbae81;font-weight:850}
+  #inspectorRule{font-size:12px;line-height:1.65;color:#ddd8cd;
+    margin:10px 0 0;overflow-wrap:anywhere}
+  .inspector-stat{display:flex;justify-content:space-between;gap:8px;
+    align-items:flex-start;padding:11px 0;font-size:11px}
+  .inspector-stat span{color:#aeb1a8}
+  .inspector-stat strong{font-size:11px;font-weight:750;text-align:right}
+  .inspector-help{display:grid;gap:11px;margin-top:auto;padding-top:18px}
+  .inspector-help div{display:flex;align-items:center;gap:8px;
+    font-size:11px;color:#bfc2b7}
+  .inspector-help kbd{display:grid;place-items:center;min-width:29px;
+    height:27px;border:1px solid #79715d;background:#303630;
+    border-radius:6px;color:#efd5a7;font:750 11px system-ui}
+  @media(max-width:1180px){
+    main{grid-template-columns:minmax(205px,232px) minmax(0,1fr)}
+    .inspector-panel{display:none}
+  }
+  @media(max-width:760px){
+    header{height:52px;padding:0 8px;gap:6px}
+    .gallery-brand{gap:6px}
+    .gallery-mark{flex-basis:28px;width:28px;height:28px;font-size:18px}
+    .gallery-brand-copy{gap:0}
+    header strong{font-size:11px;letter-spacing:.01em}
+    header span{display:none}
+    header a{font-size:10px;padding:0 7px;border-color:transparent}
+    .language-switch{padding:1px}
+    main{height:calc(100dvh - 52px);display:flex;flex-direction:column}
+    aside.library{height:118px;min-height:118px;border:0;
+      border-bottom:1px solid var(--edge)}
+    .tools{display:flex;gap:6px;padding:6px 8px}
+    .library-heading{display:none}
+    .tools input{height:42px;min-height:42px;flex:1;font-size:16px}
+    .tools select{height:42px;min-height:42px;flex:0 0 134px;
+      width:134px;font-size:11px}
+    #cardList{padding:2px 8px 7px;gap:5px;scrollbar-width:none}
+    .card-option{min-width:145px;max-width:145px;height:60px;min-height:60px;
+      padding:4px 6px;column-gap:7px;grid-template-columns:38px minmax(0,1fr)}
+    .card-option img{width:36px;height:48px;max-height:48px}
+    .card-option b{font-size:10px}
+    .card-option small{font-size:9px}
+    .stage{flex:1;min-height:0}
+    .stage-head{min-height:59px;padding:7px 10px;gap:6px}
+    .stage-head h1{font-size:13px}
+    .stage-eyebrow{font-size:8px}
+    .stage-head button{padding:0 9px;font-size:10px}
+    #stageCanvas{min-height:220px}
+    .stage-hint{top:9px;left:10px;font-size:9px;max-width:calc(100% - 20px)}
+    .card-view-toolbar{bottom:10px;gap:3px;padding:4px}
+    .stage-foot{min-height:25px;padding:6px 9px;font-size:9px}
+    .stage-foot .provenance{display:none}
+  }
+  @media(max-width:350px){
+    header strong{font-size:10px}
+    .stage-head{padding-inline:7px}
+    .stage-head button{padding:0 7px}
+    .card-view-toolbar{max-width:calc(100% - 10px);gap:2px}
+    .card-view-toolbar button{flex-basis:44px;min-width:44px}
+    .card-view-toolbar #flipButton{min-width:90px}
+  }
+</style>
+</head>
+<body>
+<header><div class="gallery-brand"><span class="gallery-mark" aria-hidden="true">怪</span>
+  <div class="gallery-brand-copy"><strong>CARD ATELIER</strong><span id="gallerySubheading">98 thẻ vật lý 3D</span></div></div>
+  <div class="language-switch" role="group" aria-label="Ngôn ngữ / Language">
+    <button type="button" data-lang="vi" aria-pressed="true" aria-label="Tiếng Việt">VI</button>
+    <button type="button" data-lang="en" aria-pressed="false" aria-label="English">EN</button>
+  </div>
+  <a href="index.html" aria-label="Trở về bàn chơi" id="galleryBackLink">BÀN CHƠI</a>
+</header>
+<main>
+  <aside class="library" aria-label="Thư viện 98 thẻ">
+    <div class="tools">
+      <div class="library-heading"><strong id="galleryLibraryLabel">THƯ VIỆN THẺ</strong><span id="galleryLibraryCount">98 mẫu</span></div>
+      <input type="search" id="cardSearch" placeholder="Tìm thẻ…" aria-label="Tìm theo tên thẻ">
+      <select id="category" aria-label="Lọc loại thẻ">
+        <option value="all">TẤT CẢ · 98</option>
+        <option value="power">POWER · 37</option>
+        <option value="event">EVENT · 13</option>
+        <option value="evolution">EVOLUTION · 48</option>
+      </select>
+    </div>
+    <nav id="cardList" aria-label="Chọn thẻ 3D"></nav>
+  </aside>
+  <section class="stage" aria-label="Mô hình vật lý của lá bài 3D">
+    <div class="stage-head">
+      <div class="stage-title"><span class="stage-eyebrow" id="galleryStageLabel">VẬT THỂ · THẺ IN 3D</span>
+        <h1 id="cardName">LOADING…</h1></div>
+      <button id="rulesFocusButton" type="button" aria-label="Phóng to vùng luật in trên thẻ 3D" title="Đọc luật in trên thẻ">LUẬT +</button>
+      <button id="saveButton" type="button" aria-label="Xuất ảnh 3840 x 2160" title="Xuất hình đầy đủ">↓ 4K</button>
+    </div>
+    <div id="stageCanvas" tabindex="0"
+      aria-label="Lá bài 3D tương tác: kéo xoay, giữ Shift và kéo để dịch, cuộn hoặc chụm ngón tay để phóng to"
+      role="region">
+      <span class="stage-hint" id="stageHint">KÉO: XOAY · SHIFT+KÉO: DỜI · CHỤM: ZOOM · F: LẬT</span>
+      <div class="gallery-recovery" id="galleryRecovery" role="alert" hidden>
+        <strong>Không tải được trình xem thẻ 3D.</strong>
+        Chế độ 4K có thể bị giới hạn bởi GPU hoặc quá trình tải ảnh.
+        <div><a id="retryGalleryLight" href="?quality=preview">TẢI BẢN NHẸ</a>
+        <a href="index.html">VỀ BÀN CHƠI</a></div>
+      </div>
+      <div class="card-view-toolbar" role="toolbar" aria-label="Điều khiển lá bài 3D">
+        <button id="zoomOutButton" type="button" aria-label="Thu nhỏ thẻ" title="Thu nhỏ (−)">−</button>
+        <button id="zoomInButton" type="button" aria-label="Phóng to thẻ" title="Phóng to (+)">+</button>
+        <button id="fitButton" type="button" aria-label="Xem trọn mặt thẻ" title="Xem trọn thẻ (0)">⛶</button>
+        <button id="flipButton" type="button" aria-label="Lật mô hình thẻ" aria-pressed="false" title="Lật thẻ (F)">LẬT THẺ</button>
+        <button id="resetButton" type="button" aria-label="Trở lại góc camera ban đầu" title="Đặt lại góc (R)">↺</button>
+      </div>
+    </div>
+    <div class="stage-foot">
+      <span id="sceneInfo">Chọn thẻ để xem mô hình 3D</span>
+      <span class="provenance">VI: chỉ dịch luật, giữ tên và biểu tượng gốc · EN: bản in gốc. Artwork 4032 px nâng cỡ từ scan.</span>
+    </div>
+  </section>
+  <aside class="inspector-panel" aria-label="Thông tin chi tiết thẻ đang xem">
+    <div class="inspector-kicker"><span id="inspectorKicker">THẺ ĐANG XEM</span><span id="inspectorIndex">01 / 98</span></div>
+    <div class="inspector-identity">
+      <span id="inspectorKind">TIẾN HÓA</span>
+      <h2 id="inspectorName">—</h2>
+      <span id="inspectorMonster">—</span>
+    </div>
+    <div class="inspector-block">
+      <span class="inspector-label" id="inspectorRuleLabel">NỘI DUNG CƠ CHẾ</span>
+      <p id="inspectorRule">—</p>
+    </div>
+    <div class="inspector-block">
+      <span class="inspector-label" id="inspectorPrintLabel">THÔNG TIN BẢN IN</span>
+      <div class="inspector-stat"><span id="inspectorSurfaceLabel">Bề mặt</span><strong id="inspectorSurface">Giấy in 3D</strong></div>
+      <div class="inspector-stat"><span id="inspectorLanguageLabel">Ngôn ngữ</span><strong id="inspectorLanguage">VI · Luật / EN · Gốc</strong></div>
+      <div class="inspector-stat"><span id="inspectorResolutionLabel">Ảnh đang xem</span><strong id="inspectorResolution">4032px</strong></div>
+    </div>
+    <div class="inspector-help" aria-label="Phím điều khiển">
+      <span class="inspector-label" id="inspectorHelpLabel">THAO TÁC NHANH</span>
+      <div><kbd>F</kbd><span id="inspectorHelpFlip">Lật mặt thẻ</span></div>
+      <div><kbd>L</kbd><span id="inspectorHelpRead">Đọc phần luật in</span></div>
+      <div><kbd>0</kbd><span id="inspectorHelpFit">Xem toàn bộ mặt thẻ</span></div>
+    </div>
+  </aside>
+</main>
+<script type="module" src="./card3d-gallery.mjs"></script>
+<script>
+// A failed ES-module import or a never-resolving fetch would otherwise leave
+// "LOADING…" on Safari forever, because no module code can catch the error.
+// Keep the recovery links available even when WebGL never initializes.
+setTimeout(()=>{
+  if(document.documentElement.dataset.galleryReady==="true")return;
+  const recovery=document.querySelector("#galleryRecovery");
+  const url=new URL(location.href);
+  url.searchParams.set("quality","preview");
+  document.querySelector("#retryGalleryLight").href=url.href;
+  recovery.hidden=false;
+  document.querySelector("#cardName").textContent="KHÔNG TẢI ĐƯỢC THẺ";
+},12000);
+</script>
+</body>
+</html>

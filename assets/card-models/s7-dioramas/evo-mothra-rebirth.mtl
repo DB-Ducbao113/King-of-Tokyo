@@ -1,0 +1,62 @@
+# Diffuse PBR approximation for OBJ/MTL interchange
+# Model authored locally from real THREE geometry
+newmtl material_1
+Kd 0.266356 0.130136 0.076185
+Ks 0 0 0
+Ns 142
+d 1
+newmtl material_2
+Kd 0.514918 0.439657 0.258183
+Ks 0 0 0
+Ns 142
+d 1
+newmtl material_3
+Kd 0.679542 0.533276 0.351533
+Ks 0 0 0
+Ns 142
+d 1
+newmtl material_4
+Kd 0.254152 0.127438 0.056128
+Ks 0 0 0
+Ns 142
+d 1
+newmtl material_5
+Kd 0.693872 0.42869 0.138432
+Ks 0 0 0
+Ns 142
+d 1
+newmtl material_6
+Kd 0.122139 0.088656 0.057805
+Ks 0 0 0
+Ns 142
+d 1
+newmtl material_7
+Kd 0.215861 0.116971 0.074214
+Ks 0 0 0
+Ns 142
+d 1
+newmtl material_8
+Kd 0.473531 0.093059 0.074214
+Ks 0 0 0
+Ns 142
+d 1
+newmtl material_9
+Kd 0.274677 0.539479 0.097587
+Ks 0 0 0
+Ns 142
+d 1
+newmtl material_10
+Kd 0.887923 0.64448 0.327778
+Ks 0 0 0
+Ns 142
+d 1
+newmtl material_11
+Kd 0.693872 0.603827 0.401978
+Ks 0 0 0
+Ns 142
+d 1
+newmtl material_12
+Kd 0.14996 0.545724 0.341914
+Ks 0 0 0
+Ns 142
+d 1

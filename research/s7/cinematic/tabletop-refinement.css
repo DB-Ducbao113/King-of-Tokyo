@@ -1,0 +1,123 @@
+/* Player-first workstation refinement, benchmarked against tabletop controls.
+   4/8px rhythm; decorative glyphs 16–20px; actual touch targets >=44px.
+   Keep the board and clickable physical objects visually dominant. */
+@media (min-width:1180px) and (min-height:700px){
+  :root{--tabletop-tool-hit:44px;--tabletop-glyph:18px}
+  .quick-tools{
+    grid-template-columns:repeat(3,minmax(0,1fr));
+    grid-auto-flow:row;align-items:stretch;gap:6px;
+  }
+  .quick-tools .read-rulebook-link{
+    box-sizing:border-box;grid-column:1/-1;
+    position:static;width:100%;min-width:0;height:44px;
+    border-radius:8px;white-space:normal;
+    font-size:11px;letter-spacing:.035em;
+  }
+  .quick-tools button{
+    box-sizing:border-box;min-width:0;height:44px;
+    padding:4px 3px;gap:3px;border-radius:8px;
+  }
+  .quick-tools .control-glyph{width:var(--tabletop-glyph);height:var(--tabletop-glyph)}
+  .quick-tools .tool-label{font-size:10px;line-height:1.05}
+  .camera-tools{top:184px;right:18px}
+  .view-controls,.market-quick{top:184px;right:18px}
+  .roster-rail .player-entry{min-height:65px}
+  .desktop-scene-nav{min-height:48px}
+  .desktop-scene-nav button{min-height:44px}
+  .desktop-scene-nav .desktop-scene-title{font-size:10px}
+  .active-plate,.roster-rail,.quick-tools,.command-dock{
+    backdrop-filter:blur(6px);
+  }
+  .game-actions button[hidden],.s7-secondary button[hidden]{display:none!important}
+  .game-actions button:focus-visible,.quick-tools button:focus-visible,
+  .desktop-scene-nav button:focus-visible{
+    outline:2px solid #ffe1ad;outline-offset:2px;
+  }
+}
+@media (min-width:1180px) and (max-height:760px){
+  .command-dock{bottom:12px;max-height:calc(100dvh - 188px);padding:10px}
+  .desktop-dock-heading{margin-bottom:6px;padding-bottom:6px}
+  .command-dock .dice-controls{max-height:180px}
+  .roster-rail{min-height:180px;height:calc(100dvh - 375px)}
+}
+@media (max-width:767px){
+  .quick-tools .control-glyph{width:18px;height:18px}
+  .quick-tools button{min-width:44px;min-height:44px}
+  .game-actions button{min-height:44px}
+  .focus-controls button{min-height:44px}
+  .roster-rail .player-entry.active{
+    flex-basis:134px;min-width:134px;max-width:134px;
+  }
+  .player-entry .s7-player-heading strong{font-size:10px;line-height:1.25}
+  .player-entry.active .s7-player-heading strong{font-size:11px}
+  .player-entry .s7-stat,.player-entry.active .s7-stat{font-size:10px}
+  #actionHint{font-size:11px;line-height:1.3}
+  .top button:focus-visible,.quick-tools button:focus-visible,
+  .game-actions button:focus-visible{
+    outline:2px solid #ffdfaa;outline-offset:2px;
+  }
+}
+.home-return-link{
+  box-sizing:border-box;display:flex;align-items:center;justify-content:center;
+  min-height:44px;width:100%;padding:10px 12px;border-radius:8px;
+  border:1px solid #b08e6680;background:#352921;color:#f3ddbb;
+  font:850 11px/1.3 system-ui,sans-serif;letter-spacing:.04em;
+  text-decoration:none;text-align:center;
+}
+.home-return-link:hover{background:#4a3729;border-color:#e4bd87}
+.home-return-link:focus-visible{outline:2px solid #ffdfaa;outline-offset:2px}
+#victoryHomeLink{margin-top:8px;max-width:300px}
+.session-save-settings{margin:3px 0;padding:0 10px 10px;border:1px solid #a184606b;
+  border-radius:10px;background:#291f19}
+.session-save-settings summary{min-height:44px;display:flex;align-items:center;
+  font:850 11px/1.35 system-ui,sans-serif;letter-spacing:.04em;color:#f4d6a9;
+  cursor:pointer;list-style:revert}
+.session-save-settings summary:focus-visible{outline:2px solid #ffdfaa;outline-offset:2px}
+.session-save-settings #saveStatus{margin:0 0 10px;color:#d6c1a4;
+  font:600 12px/1.45 system-ui,sans-serif}
+.session-save-settings #saveStatus[data-state="error"]{color:#ffc6a9}
+.session-save-settings .session-save-actions{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px}
+.session-save-actions button{min-width:0;min-height:44px;border:1px solid #b38e64b0;
+  border-radius:8px;background:#453327;color:#f8e2c6;
+  font:750 11px/1.3 system-ui,sans-serif;cursor:pointer}
+.session-save-actions button:hover{background:#5a4130}
+.session-save-settings .s7-hint{margin:10px 0 0}
+.runtime-asset-recovery{
+  position:fixed;z-index:45;top:clamp(60px,12vh,130px);
+  left:50%;transform:translateX(-50%);width:min(420px,calc(100vw - 24px));
+  padding:16px;border:1px solid #d6ad76;border-radius:12px;
+  background:#2b201bee;box-shadow:0 12px 38px #120b08cb;color:#f8e6ca;
+  font:500 12px/1.5 system-ui,sans-serif;
+}
+.runtime-asset-recovery[hidden]{display:none!important}
+.runtime-asset-recovery strong{font-size:13px;letter-spacing:.04em}
+.runtime-asset-recovery p{margin:8px 0 13px;color:#e0c5a5}
+.runtime-asset-recovery div{display:flex;flex-wrap:wrap;gap:8px}
+.runtime-asset-recovery button,.runtime-asset-recovery a{
+  flex:1;display:flex;align-items:center;justify-content:center;min-height:44px;
+  padding:8px 10px;border:1px solid #d1ad7c;border-radius:8px;
+  background:#483324;color:#f8e4bf;text-decoration:none;
+  font:800 11px/1.3 system-ui,sans-serif;cursor:pointer;
+}
+/* Reading or inspecting a real 3D piece is a separate reversible view. A
+   pending tactical tray must yield to the direct-asset Return controls; on
+   Return the engine's unchanged decision becomes available again. */
+body[data-inspect-focus] #decisionDialog.choice-tray[open]{
+  visibility:hidden;pointer-events:none;
+}
+/* Short landscape leaves only ~200px for decisions. Committed event lines
+   remain in the accessible event log; the transient toast must not cover
+   either tactical option or its card-inspection link. */
+@media(max-height:500px) and (orientation:landscape){
+  .camera-tools .camera-pad{top:154px}
+  body:has(#decisionDialog[open]) .game-feedback .feedback-list{
+    visibility:hidden;pointer-events:none;
+  }
+  body:has(#decisionDialog[open]) .game-feedback .feedback-log-button{
+    position:relative;z-index:5;
+  }
+  .choice-tray[open]:has(.choice-card-option){
+    max-height:calc(100dvh - 105px - env(safe-area-inset-bottom));
+    overflow-y:auto;
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "name": "kaiju-tokyo-fan-prototype",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "serve": "python3 scripts/serve_game.py",
+    "serve:online": "node server/start.mjs",
+    "desktop:dev": "electron ."
+  },
+  "devDependencies": {
+    "electron": "^45.7.0"
+  },
+  "description": "Fan-made King of Tokyo / Godzilla tabletop prototype with local and online play",
+  "main": "desktop/main.cjs",
+  "engines": {
+    "node": ">=22.12.0"
+  }
+}

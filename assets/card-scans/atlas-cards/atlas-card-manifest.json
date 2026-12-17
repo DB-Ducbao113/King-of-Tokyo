@@ -1,0 +1,3824 @@
+[
+  {
+    "id": "energy-alpha-scavenger",
+    "name": "Alpha Scavenger",
+    "deck": "energy",
+    "card_type": "keep",
+    "cost": null,
+    "monster": null,
+    "source_mod": "https://steamcommunity.com/sharedfiles/filedetails/?id=3807095373",
+    "atlas_file": "research/references/tabletop-simulator/atlases/powerDeck.jpg",
+    "atlas_sha256": "6136c9f45ac367f560630753cc6d08bca3cd97aafc7f9d13f5b8ad77489eb8f9",
+    "grid": {
+      "columns": 10,
+      "rows": 5,
+      "row": 2,
+      "column": 1
+    },
+    "source_rect": [
+      736,
+      2058,
+      1472,
+      3088
+    ],
+    "rotation_corrected": false,
+    "source_native_pixels": [
+      736,
+      1030
+    ],
+    "native_lossless_png": "assets/card-scans/atlas-cards/native/energy-alpha-scavenger.png",
+    "derived_4k_webp": "assets/card-scans/atlas-cards/4k/energy-alpha-scavenger.webp",
+    "derived_dimensions": [
+      2881,
+      4032
+    ],
+    "source_native_4k": false,
+    "fully_flat_card_face": true,
+    "ready_for_release": false,
+    "provenance": "Publicly hosted community TTS tabletop-game scan. Rights for public reproduction not established.",
+    "visual_qa": "PENDING"
+  },
+  {
+    "id": "energy-ambulance",
+    "name": "Ambulance",
+    "deck": "energy",
+    "card_type": "keep",
+    "cost": null,
+    "monster": null,
+    "source_mod": "https://steamcommunity.com/sharedfiles/filedetails/?id=3807095373",
+    "atlas_file": "research/references/tabletop-simulator/atlases/powerDeck.jpg",
+    "atlas_sha256": "6136c9f45ac367f560630753cc6d08bca3cd97aafc7f9d13f5b8ad77489eb8f9",
+    "grid": {
+      "columns": 10,
+      "rows": 5,
+      "row": 3,
+      "column": 3
+    },
+    "source_rect": [
+      2208,
+      3088,
+      2944,
+      4117
+    ],
+    "rotation_corrected": false,
+    "source_native_pixels": [
+      736,
+      1029
+    ],
+    "native_lossless_png": "assets/card-scans/atlas-cards/native/energy-ambulance.png",
+    "derived_4k_webp": "assets/card-scans/atlas-cards/4k/energy-ambulance.webp",
+    "derived_dimensions": [
+      2884,
+      4032
+    ],
+    "source_native_4k": false,
+    "fully_flat_card_face": true,
+    "ready_for_release": false,
+    "provenance": "Publicly hosted community TTS tabletop-game scan. Rights for public reproduction not established.",
+    "visual_qa": "PENDING"
+  },
+  {
+    "id": "energy-and-action",
+    "name": "And... Action!",
+    "deck": "energy",
+    "card_type": "keep",
+    "cost": null,
+    "monster": null,
+    "source_mod": "https://steamcommunity.com/sharedfiles/filedetails/?id=3807095373",
+    "atlas_file": "research/references/tabletop-simulator/atlases/powerDeck.jpg",
+    "atlas_sha256": "6136c9f45ac367f560630753cc6d08bca3cd97aafc7f9d13f5b8ad77489eb8f9",
+    "grid": {
+      "columns": 10,
+      "rows": 5,
+      "row": 3,
+      "column": 2
+    },
+    "source_rect": [
+      1472,
+      3088,
+      2208,
+      4117
+    ],
+    "rotation_corrected": false,
+    "source_native_pixels": [
+      736,
+      1029
+    ],
+    "native_lossless_png": "assets/card-scans/atlas-cards/native/energy-and-action.png",
+    "derived_4k_webp": "assets/card-scans/atlas-cards/4k/energy-and-action.webp",
+    "derived_dimensions": [
+      2884,
+      4032
+    ],
+    "source_native_4k": false,
+    "fully_flat_card_face": true,
+    "ready_for_release": false,
+    "provenance": "Publicly hosted community TTS tabletop-game scan. Rights for public reproduction not established.",
+    "visual_qa": "PENDING"
+  },
+  {
+    "id": "energy-beak-and-talons",
+    "name": "Beak and Talons",
+    "deck": "energy",
+    "card_type": "keep",
+    "cost": null,
+    "monster": null,
+    "source_mod": "https://steamcommunity.com/sharedfiles/filedetails/?id=3807095373",
+    "atlas_file": "research/references/tabletop-simulator/atlases/powerDeck.jpg",
+    "atlas_sha256": "6136c9f45ac367f560630753cc6d08bca3cd97aafc7f9d13f5b8ad77489eb8f9",
+    "grid": {
+      "columns": 10,
+      "rows": 5,
+      "row": 0,
+      "column": 3
+    },
+    "source_rect": [
+      2208,
+      0,
+      2944,
+      1029
+    ],
+    "rotation_corrected": false,
+    "source_native_pixels": [
+      736,
+      1029
+    ],
+    "native_lossless_png": "assets/card-scans/atlas-cards/native/energy-beak-and-talons.png",
+    "derived_4k_webp": "assets/card-scans/atlas-cards/4k/energy-beak-and-talons.webp",
+    "derived_dimensions": [
+      2884,
+      4032
+    ],
+    "source_native_4k": false,
+    "fully_flat_card_face": true,
+    "ready_for_release": false,
+    "provenance": "Publicly hosted community TTS tabletop-game scan. Rights for public reproduction not established.",
+    "visual_qa": "PENDING"
+  },
+  {
+    "id": "energy-chronocure",
+    "name": "Chronocure",
+    "deck": "energy",
+    "card_type": "keep",
+    "cost": null,
+    "monster": null,
+    "source_mod": "https://steamcommunity.com/sharedfiles/filedetails/?id=3807095373",
+    "atlas_file": "research/references/tabletop-simulator/atlases/powerDeck.jpg",
+    "atlas_sha256": "6136c9f45ac367f560630753cc6d08bca3cd97aafc7f9d13f5b8ad77489eb8f9",
+    "grid": {
+      "columns": 10,
+      "rows": 5,
+      "row": 2,
+      "column": 2
+    },
+    "source_rect": [
+      1472,
+      2058,
+      2208,
+      3088
+    ],
+    "rotation_corrected": false,
+    "source_native_pixels": [
+      736,
+      1030
+    ],
+    "native_lossless_png": "assets/card-scans/atlas-cards/native/energy-chronocure.png",
+    "derived_4k_webp": "assets/card-scans/atlas-cards/4k/energy-chronocure.webp",
+    "derived_dimensions": [
+      2881,
+      4032
+    ],
+    "source_native_4k": false,
+    "fully_flat_card_face": true,
+    "ready_for_release": false,
+    "provenance": "Publicly hosted community TTS tabletop-game scan. Rights for public reproduction not established.",
+    "visual_qa": "PENDING"
+  },
+  {
+    "id": "energy-cross-attack-beam",
+    "name": "Cross Attack Beam",
+    "deck": "energy",
+    "card_type": "keep",
+    "cost": null,
+    "monster": null,
+    "source_mod": "https://steamcommunity.com/sharedfiles/filedetails/?id=3807095373",
+    "atlas_file": "research/references/tabletop-simulator/atlases/powerDeck.jpg",
+    "atlas_sha256": "6136c9f45ac367f560630753cc6d08bca3cd97aafc7f9d13f5b8ad77489eb8f9",
+    "grid": {
+      "columns": 10,
+      "rows": 5,
+      "row": 0,
+      "column": 7
+    },
+    "source_rect": [
+      5152,
+      0,
+      5888,
+      1029
+    ],
+    "rotation_corrected": false,
+    "source_native_pixels": [
+      736,
+      1029
+    ],
+    "native_lossless_png": "assets/card-scans/atlas-cards/native/energy-cross-attack-beam.png",
+    "derived_4k_webp": "assets/card-scans/atlas-cards/4k/energy-cross-attack-beam.webp",
+    "derived_dimensions": [
+      2884,
+      4032
+    ],
+    "source_native_4k": false,
+    "fully_flat_card_face": true,
+    "ready_for_release": false,
+    "provenance": "Publicly hosted community TTS tabletop-game scan. Rights for public reproduction not established.",
+    "visual_qa": "PENDING"
+  },
+  {
+    "id": "energy-easily-scared",
+    "name": "Easily Scared",
+    "deck": "energy",
+    "card_type": "discard",
+    "cost": null,
+    "monster": null,
+    "source_mod": "https://steamcommunity.com/sharedfiles/filedetails/?id=3807095373",
+    "atlas_file": "research/references/tabletop-simulator/atlases/powerDeck.jpg",
+    "atlas_sha256": "6136c9f45ac367f560630753cc6d08bca3cd97aafc7f9d13f5b8ad77489eb8f9",
+    "grid": {
+      "columns": 10,
+      "rows": 5,
+      "row": 3,
+      "column": 7
+    },
+    "source_rect": [
+      5152,
+      3088,
+      5888,
+      4117
+    ],
+    "rotation_corrected": false,
+    "source_native_pixels": [
+      736,
+      1029
+    ],
+    "native_lossless_png": "assets/card-scans/atlas-cards/native/energy-easily-scared.png",
+    "derived_4k_webp": "assets/card-scans/atlas-cards/4k/energy-easily-scared.webp",
+    "derived_dimensions": [
+      2884,
+      4032
+    ],
+    "source_native_4k": false,
+    "fully_flat_card_face": true,
+    "ready_for_release": false,
+    "provenance": "Publicly hosted community TTS tabletop-game scan. Rights for public reproduction not established.",
+    "visual_qa": "PENDING"
+  },
+  {
+    "id": "energy-energy-pulse",
+    "name": "Energy Pulse",
+    "deck": "energy",
+    "card_type": "keep",
+    "cost": null,
+    "monster": null,
+    "source_mod": "https://steamcommunity.com/sharedfiles/filedetails/?id=3807095373",
+    "atlas_file": "research/references/tabletop-simulator/atlases/powerDeck.jpg",
+    "atlas_sha256": "6136c9f45ac367f560630753cc6d08bca3cd97aafc7f9d13f5b8ad77489eb8f9",
+    "grid": {
+      "columns": 10,
+      "rows": 5,
+      "row": 0,
+      "column": 5
+    },
+    "source_rect": [
+      3680,
+      0,
+      4416,
+      1029
+    ],
+    "rotation_corrected": false,
+    "source_native_pixels": [
+      736,
+      1029
+    ],
+    "native_lossless_png": "assets/card-scans/atlas-cards/native/energy-energy-pulse.png",
+    "derived_4k_webp": "assets/card-scans/atlas-cards/4k/energy-energy-pulse.webp",
+    "derived_dimensions": [
+      2884,
+      4032
+    ],
+    "source_native_4k": false,
+    "fully_flat_card_face": true,
+    "ready_for_release": false,
+    "provenance": "Publicly hosted community TTS tabletop-game scan. Rights for public reproduction not established.",
+    "visual_qa": "PENDING"
+  },
+  {
+    "id": "energy-film-crew",
+    "name": "Film Crew",
+    "deck": "energy",
+    "card_type": "keep",
+    "cost": null,
+    "monster": null,
+    "source_mod": "https://steamcommunity.com/sharedfiles/filedetails/?id=3807095373",
+    "atlas_file": "research/references/tabletop-simulator/atlases/powerDeck.jpg",
+    "atlas_sha256": "6136c9f45ac367f560630753cc6d08bca3cd97aafc7f9d13f5b8ad77489eb8f9",
+    "grid": {
+      "columns": 10,
+      "rows": 5,
+      "row": 1,
+      "column": 4
+    },
+    "source_rect": [
+      2944,
+      1029,
+      3680,
+      2058
+    ],
+    "rotation_corrected": false,
+    "source_native_pixels": [
+      736,
+      1029
+    ],
+    "native_lossless_png": "assets/card-scans/atlas-cards/native/energy-film-crew.png",
+    "derived_4k_webp": "assets/card-scans/atlas-cards/4k/energy-film-crew.webp",
+    "derived_dimensions": [
+      2884,
+      4032
+    ],
+    "source_native_4k": false,
+    "fully_flat_card_face": true,
+    "ready_for_release": false,
+    "provenance": "Publicly hosted community TTS tabletop-game scan. Rights for public reproduction not established.",
+    "visual_qa": "PENDING"
+  },
+  {
+    "id": "energy-giant-brain",
+    "name": "Giant Brain",
+    "deck": "energy",
+    "card_type": "keep",
+    "cost": null,
+    "monster": null,
+    "source_mod": "https://steamcommunity.com/sharedfiles/filedetails/?id=3807095373",
+    "atlas_file": "research/references/tabletop-simulator/atlases/powerDeck.jpg",
+    "atlas_sha256": "6136c9f45ac367f560630753cc6d08bca3cd97aafc7f9d13f5b8ad77489eb8f9",
+    "grid": {
+      "columns": 10,
+      "rows": 5,
+      "row": 1,
+      "column": 5
+    },
+    "source_rect": [
+      3680,
+      1029,
+      4416,
+      2058
+    ],
+    "rotation_corrected": false,
+    "source_native_pixels": [
+      736,
+      1029
+    ],
+    "native_lossless_png": "assets/card-scans/atlas-cards/native/energy-giant-brain.png",
+    "derived_4k_webp": "assets/card-scans/atlas-cards/4k/energy-giant-brain.webp",
+    "derived_dimensions": [
+      2884,
+      4032
+    ],
+    "source_native_4k": false,
+    "fully_flat_card_face": true,
+    "ready_for_release": false,
+    "provenance": "Publicly hosted community TTS tabletop-game scan. Rights for public reproduction not established.",
+    "visual_qa": "PENDING"
+  },
+  {
+    "id": "energy-gravity-beams",
+    "name": "Gravity Beams",
+    "deck": "energy",
+    "card_type": "keep",
+    "cost": null,
+    "monster": null,
+    "source_mod": "https://steamcommunity.com/sharedfiles/filedetails/?id=3807095373",
+    "atlas_file": "research/references/tabletop-simulator/atlases/powerDeck.jpg",
+    "atlas_sha256": "6136c9f45ac367f560630753cc6d08bca3cd97aafc7f9d13f5b8ad77489eb8f9",
+    "grid": {
+      "columns": 10,
+      "rows": 5,
+      "row": 0,
+      "column": 4
+    },
+    "source_rect": [
+      2944,
+      0,
+      3680,
+      1029
+    ],
+    "rotation_corrected": false,
+    "source_native_pixels": [
+      736,
+      1029
+    ],
+    "native_lossless_png": "assets/card-scans/atlas-cards/native/energy-gravity-beams.png",
+    "derived_4k_webp": "assets/card-scans/atlas-cards/4k/energy-gravity-beams.webp",
+    "derived_dimensions": [
+      2884,
+      4032
+    ],
+    "source_native_4k": false,
+    "fully_flat_card_face": true,
+    "ready_for_release": false,
+    "provenance": "Publicly hosted community TTS tabletop-game scan. Rights for public reproduction not established.",
+    "visual_qa": "PENDING"
+  },
+  {
+    "id": "energy-heat-ray",
+    "name": "Heat Ray",
+    "deck": "energy",
+    "card_type": "keep",
+    "cost": null,
+    "monster": null,
+    "source_mod": "https://steamcommunity.com/sharedfiles/filedetails/?id=3807095373",
+    "atlas_file": "research/references/tabletop-simulator/atlases/powerDeck.jpg",
+    "atlas_sha256": "6136c9f45ac367f560630753cc6d08bca3cd97aafc7f9d13f5b8ad77489eb8f9",
+    "grid": {
+      "columns": 10,
+      "rows": 5,
+      "row": 2,
+      "column": 9
+    },
+    "source_rect": [
+      6624,
+      2058,
+      7360,
+      3088
+    ],
+    "rotation_corrected": false,
+    "source_native_pixels": [
+      736,
+      1030
+    ],
+    "native_lossless_png": "assets/card-scans/atlas-cards/native/energy-heat-ray.png",
+    "derived_4k_webp": "assets/card-scans/atlas-cards/4k/energy-heat-ray.webp",
+    "derived_dimensions": [
+      2881,
+      4032
+    ],
+    "source_native_4k": false,
+    "fully_flat_card_face": true,
+    "ready_for_release": false,
+    "provenance": "Publicly hosted community TTS tabletop-game scan. Rights for public reproduction not established.",
+    "visual_qa": "PENDING"
+  },
+  {
+    "id": "energy-hedrium-attack",
+    "name": "Hedrium Attack",
+    "deck": "energy",
+    "card_type": "discard",
+    "cost": null,
+    "monster": null,
+    "source_mod": "https://steamcommunity.com/sharedfiles/filedetails/?id=3807095373",
+    "atlas_file": "research/references/tabletop-simulator/atlases/powerDeck.jpg",
+    "atlas_sha256": "6136c9f45ac367f560630753cc6d08bca3cd97aafc7f9d13f5b8ad77489eb8f9",
+    "grid": {
+      "columns": 10,
+      "rows": 5,
+      "row": 3,
+      "column": 5
+    },
+    "source_rect": [
+      3680,
+      3088,
+      4416,
+      4117
+    ],
+    "rotation_corrected": false,
+    "source_native_pixels": [
+      736,
+      1029
+    ],
+    "native_lossless_png": "assets/card-scans/atlas-cards/native/energy-hedrium-attack.png",
+    "derived_4k_webp": "assets/card-scans/atlas-cards/4k/energy-hedrium-attack.webp",
+    "derived_dimensions": [
+      2884,
+      4032
+    ],
+    "source_native_4k": false,
+    "fully_flat_card_face": true,
+    "ready_for_release": false,
+    "provenance": "Publicly hosted community TTS tabletop-game scan. Rights for public reproduction not established.",
+    "visual_qa": "PENDING"
+  },
+  {
+    "id": "energy-magnetic-field",
+    "name": "Magnetic Field",
+    "deck": "energy",
+    "card_type": "keep",
+    "cost": null,
+    "monster": null,
+    "source_mod": "https://steamcommunity.com/sharedfiles/filedetails/?id=3807095373",
+    "atlas_file": "research/references/tabletop-simulator/atlases/powerDeck.jpg",
+    "atlas_sha256": "6136c9f45ac367f560630753cc6d08bca3cd97aafc7f9d13f5b8ad77489eb8f9",
+    "grid": {
+      "columns": 10,
+      "rows": 5,
+      "row": 1,
+      "column": 2
+    },
+    "source_rect": [
+      1472,
+      1029,
+      2208,
+      2058
+    ],
+    "rotation_corrected": false,
+    "source_native_pixels": [
+      736,
+      1029
+    ],
+    "native_lossless_png": "assets/card-scans/atlas-cards/native/energy-magnetic-field.png",
+    "derived_4k_webp": "assets/card-scans/atlas-cards/4k/energy-magnetic-field.webp",
+    "derived_dimensions": [
+      2884,
+      4032
+    ],
+    "source_native_4k": false,
+    "fully_flat_card_face": true,
+    "ready_for_release": false,
+    "provenance": "Publicly hosted community TTS tabletop-game scan. Rights for public reproduction not established.",
+    "visual_qa": "PENDING"
+  },
+  {
+    "id": "energy-mechanical-armageddon",
+    "name": "Mechanical Armageddon",
+    "deck": "energy",
+    "card_type": "keep",
+    "cost": null,
+    "monster": null,
+    "source_mod": "https://steamcommunity.com/sharedfiles/filedetails/?id=3807095373",
+    "atlas_file": "research/references/tabletop-simulator/atlases/powerDeck.jpg",
+    "atlas_sha256": "6136c9f45ac367f560630753cc6d08bca3cd97aafc7f9d13f5b8ad77489eb8f9",
+    "grid": {
+      "columns": 10,
+      "rows": 5,
+      "row": 2,
+      "column": 4
+    },
+    "source_rect": [
+      2944,
+      2058,
+      3680,
+      3088
+    ],
+    "rotation_corrected": false,
+    "source_native_pixels": [
+      736,
+      1030
+    ],
+    "native_lossless_png": "assets/card-scans/atlas-cards/native/energy-mechanical-armageddon.png",
+    "derived_4k_webp": "assets/card-scans/atlas-cards/4k/energy-mechanical-armageddon.webp",
+    "derived_dimensions": [
+      2881,
+      4032
+    ],
+    "source_native_4k": false,
+    "fully_flat_card_face": true,
+    "ready_for_release": false,
+    "provenance": "Publicly hosted community TTS tabletop-game scan. Rights for public reproduction not established.",
+    "visual_qa": "PENDING"
+  },
+  {
+    "id": "energy-metamorphosis",
+    "name": "Metamorphosis",
+    "deck": "energy",
+    "card_type": "keep",
+    "cost": null,
+    "monster": null,
+    "source_mod": "https://steamcommunity.com/sharedfiles/filedetails/?id=3807095373",
+    "atlas_file": "research/references/tabletop-simulator/atlases/powerDeck.jpg",
+    "atlas_sha256": "6136c9f45ac367f560630753cc6d08bca3cd97aafc7f9d13f5b8ad77489eb8f9",
+    "grid": {
+      "columns": 10,
+      "rows": 5,
+      "row": 3,
+      "column": 1
+    },
+    "source_rect": [
+      736,
+      3088,
+      1472,
+      4117
+    ],
+    "rotation_corrected": false,
+    "source_native_pixels": [
+      736,
+      1029
+    ],
+    "native_lossless_png": "assets/card-scans/atlas-cards/native/energy-metamorphosis.png",
+    "derived_4k_webp": "assets/card-scans/atlas-cards/4k/energy-metamorphosis.webp",
+    "derived_dimensions": [
+      2884,
+      4032
+    ],
+    "source_native_4k": false,
+    "fully_flat_card_face": true,
+    "ready_for_release": false,
+    "provenance": "Publicly hosted community TTS tabletop-game scan. Rights for public reproduction not established.",
+    "visual_qa": "PENDING"
+  },
+  {
+    "id": "energy-monstrous-nuance",
+    "name": "Monstrous Nuance",
+    "deck": "energy",
+    "card_type": "keep",
+    "cost": null,
+    "monster": null,
+    "source_mod": "https://steamcommunity.com/sharedfiles/filedetails/?id=3807095373",
+    "atlas_file": "research/references/tabletop-simulator/atlases/powerDeck.jpg",
+    "atlas_sha256": "6136c9f45ac367f560630753cc6d08bca3cd97aafc7f9d13f5b8ad77489eb8f9",
+    "grid": {
+      "columns": 10,
+      "rows": 5,
+      "row": 0,
+      "column": 6
+    },
+    "source_rect": [
+      4416,
+      0,
+      5152,
+      1029
+    ],
+    "rotation_corrected": false,
+    "source_native_pixels": [
+      736,
+      1029
+    ],
+    "native_lossless_png": "assets/card-scans/atlas-cards/native/energy-monstrous-nuance.png",
+    "derived_4k_webp": "assets/card-scans/atlas-cards/4k/energy-monstrous-nuance.webp",
+    "derived_dimensions": [
+      2884,
+      4032
+    ],
+    "source_native_4k": false,
+    "fully_flat_card_face": true,
+    "ready_for_release": false,
+    "provenance": "Publicly hosted community TTS tabletop-game scan. Rights for public reproduction not established.",
+    "visual_qa": "PENDING"
+  },
+  {
+    "id": "energy-neo-barrier",
+    "name": "Neo Barrier",
+    "deck": "energy",
+    "card_type": "discard",
+    "cost": null,
+    "monster": null,
+    "source_mod": "https://steamcommunity.com/sharedfiles/filedetails/?id=3807095373",
+    "atlas_file": "research/references/tabletop-simulator/atlases/powerDeck.jpg",
+    "atlas_sha256": "6136c9f45ac367f560630753cc6d08bca3cd97aafc7f9d13f5b8ad77489eb8f9",
+    "grid": {
+      "columns": 10,
+      "rows": 5,
+      "row": 3,
+      "column": 4
+    },
+    "source_rect": [
+      2944,
+      3088,
+      3680,
+      4117
+    ],
+    "rotation_corrected": false,
+    "source_native_pixels": [
+      736,
+      1029
+    ],
+    "native_lossless_png": "assets/card-scans/atlas-cards/native/energy-neo-barrier.png",
+    "derived_4k_webp": "assets/card-scans/atlas-cards/4k/energy-neo-barrier.webp",
+    "derived_dimensions": [
+      2884,
+      4032
+    ],
+    "source_native_4k": false,
+    "fully_flat_card_face": true,
+    "ready_for_release": false,
+    "provenance": "Publicly hosted community TTS tabletop-game scan. Rights for public reproduction not established.",
+    "visual_qa": "PENDING"
+  },
+  {
+    "id": "energy-omega-power-plant",
+    "name": "Omega Power Plant",
+    "deck": "energy",
+    "card_type": "keep",
+    "cost": null,
+    "monster": null,
+    "source_mod": "https://steamcommunity.com/sharedfiles/filedetails/?id=3807095373",
+    "atlas_file": "research/references/tabletop-simulator/atlases/powerDeck.jpg",
+    "atlas_sha256": "6136c9f45ac367f560630753cc6d08bca3cd97aafc7f9d13f5b8ad77489eb8f9",
+    "grid": {
+      "columns": 10,
+      "rows": 5,
+      "row": 0,
+      "column": 1
+    },
+    "source_rect": [
+      736,
+      0,
+      1472,
+      1029
+    ],
+    "rotation_corrected": false,
+    "source_native_pixels": [
+      736,
+      1029
+    ],
+    "native_lossless_png": "assets/card-scans/atlas-cards/native/energy-omega-power-plant.png",
+    "derived_4k_webp": "assets/card-scans/atlas-cards/4k/energy-omega-power-plant.webp",
+    "derived_dimensions": [
+      2884,
+      4032
+    ],
+    "source_native_4k": false,
+    "fully_flat_card_face": true,
+    "ready_for_release": false,
+    "provenance": "Publicly hosted community TTS tabletop-game scan. Rights for public reproduction not established.",
+    "visual_qa": "PENDING"
+  },
+  {
+    "id": "energy-omega-whip",
+    "name": "Omega Whip",
+    "deck": "energy",
+    "card_type": "keep",
+    "cost": null,
+    "monster": null,
+    "source_mod": "https://steamcommunity.com/sharedfiles/filedetails/?id=3807095373",
+    "atlas_file": "research/references/tabletop-simulator/atlases/powerDeck.jpg",
+    "atlas_sha256": "6136c9f45ac367f560630753cc6d08bca3cd97aafc7f9d13f5b8ad77489eb8f9",
+    "grid": {
+      "columns": 10,
+      "rows": 5,
+      "row": 0,
+      "column": 2
+    },
+    "source_rect": [
+      1472,
+      0,
+      2208,
+      1029
+    ],
+    "rotation_corrected": false,
+    "source_native_pixels": [
+      736,
+      1029
+    ],
+    "native_lossless_png": "assets/card-scans/atlas-cards/native/energy-omega-whip.png",
+    "derived_4k_webp": "assets/card-scans/atlas-cards/4k/energy-omega-whip.webp",
+    "derived_dimensions": [
+      2884,
+      4032
+    ],
+    "source_native_4k": false,
+    "fully_flat_card_face": true,
+    "ready_for_release": false,
+    "provenance": "Publicly hosted community TTS tabletop-game scan. Rights for public reproduction not established.",
+    "visual_qa": "PENDING"
+  },
+  {
+    "id": "energy-out-of-reach",
+    "name": "Out of Reach",
+    "deck": "energy",
+    "card_type": "keep",
+    "cost": null,
+    "monster": null,
+    "source_mod": "https://steamcommunity.com/sharedfiles/filedetails/?id=3807095373",
+    "atlas_file": "research/references/tabletop-simulator/atlases/powerDeck.jpg",
+    "atlas_sha256": "6136c9f45ac367f560630753cc6d08bca3cd97aafc7f9d13f5b8ad77489eb8f9",
+    "grid": {
+      "columns": 10,
+      "rows": 5,
+      "row": 1,
+      "column": 3
+    },
+    "source_rect": [
+      2208,
+      1029,
+      2944,
+      2058
+    ],
+    "rotation_corrected": false,
+    "source_native_pixels": [
+      736,
+      1029
+    ],
+    "native_lossless_png": "assets/card-scans/atlas-cards/native/energy-out-of-reach.png",
+    "derived_4k_webp": "assets/card-scans/atlas-cards/4k/energy-out-of-reach.webp",
+    "derived_dimensions": [
+      2884,
+      4032
+    ],
+    "source_native_4k": false,
+    "fully_flat_card_face": true,
+    "ready_for_release": false,
+    "provenance": "Publicly hosted community TTS tabletop-game scan. Rights for public reproduction not established.",
+    "visual_qa": "PENDING"
+  },
+  {
+    "id": "energy-pep-song",
+    "name": "Pep Song",
+    "deck": "energy",
+    "card_type": "keep",
+    "cost": null,
+    "monster": null,
+    "source_mod": "https://steamcommunity.com/sharedfiles/filedetails/?id=3807095373",
+    "atlas_file": "research/references/tabletop-simulator/atlases/powerDeck.jpg",
+    "atlas_sha256": "6136c9f45ac367f560630753cc6d08bca3cd97aafc7f9d13f5b8ad77489eb8f9",
+    "grid": {
+      "columns": 10,
+      "rows": 5,
+      "row": 1,
+      "column": 7
+    },
+    "source_rect": [
+      5152,
+      1029,
+      5888,
+      2058
+    ],
+    "rotation_corrected": false,
+    "source_native_pixels": [
+      736,
+      1029
+    ],
+    "native_lossless_png": "assets/card-scans/atlas-cards/native/energy-pep-song.png",
+    "derived_4k_webp": "assets/card-scans/atlas-cards/4k/energy-pep-song.webp",
+    "derived_dimensions": [
+      2884,
+      4032
+    ],
+    "source_native_4k": false,
+    "fully_flat_card_face": true,
+    "ready_for_release": false,
+    "provenance": "Publicly hosted community TTS tabletop-game scan. Rights for public reproduction not established.",
+    "visual_qa": "PENDING"
+  },
+  {
+    "id": "energy-predatory-nature",
+    "name": "Predatory Nature",
+    "deck": "energy",
+    "card_type": "keep",
+    "cost": null,
+    "monster": null,
+    "source_mod": "https://steamcommunity.com/sharedfiles/filedetails/?id=3807095373",
+    "atlas_file": "research/references/tabletop-simulator/atlases/powerDeck.jpg",
+    "atlas_sha256": "6136c9f45ac367f560630753cc6d08bca3cd97aafc7f9d13f5b8ad77489eb8f9",
+    "grid": {
+      "columns": 10,
+      "rows": 5,
+      "row": 0,
+      "column": 8
+    },
+    "source_rect": [
+      5888,
+      0,
+      6624,
+      1029
+    ],
+    "rotation_corrected": false,
+    "source_native_pixels": [
+      736,
+      1029
+    ],
+    "native_lossless_png": "assets/card-scans/atlas-cards/native/energy-predatory-nature.png",
+    "derived_4k_webp": "assets/card-scans/atlas-cards/4k/energy-predatory-nature.webp",
+    "derived_dimensions": [
+      2884,
+      4032
+    ],
+    "source_native_4k": false,
+    "fully_flat_card_face": true,
+    "ready_for_release": false,
+    "provenance": "Publicly hosted community TTS tabletop-game scan. Rights for public reproduction not established.",
+    "visual_qa": "PENDING"
+  },
+  {
+    "id": "energy-primal-roar",
+    "name": "Primal Roar",
+    "deck": "energy",
+    "card_type": "keep",
+    "cost": null,
+    "monster": null,
+    "source_mod": "https://steamcommunity.com/sharedfiles/filedetails/?id=3807095373",
+    "atlas_file": "research/references/tabletop-simulator/atlases/powerDeck.jpg",
+    "atlas_sha256": "6136c9f45ac367f560630753cc6d08bca3cd97aafc7f9d13f5b8ad77489eb8f9",
+    "grid": {
+      "columns": 10,
+      "rows": 5,
+      "row": 2,
+      "column": 8
+    },
+    "source_rect": [
+      5888,
+      2058,
+      6624,
+      3088
+    ],
+    "rotation_corrected": false,
+    "source_native_pixels": [
+      736,
+      1030
+    ],
+    "native_lossless_png": "assets/card-scans/atlas-cards/native/energy-primal-roar.png",
+    "derived_4k_webp": "assets/card-scans/atlas-cards/4k/energy-primal-roar.webp",
+    "derived_dimensions": [
+      2881,
+      4032
+    ],
+    "source_native_4k": false,
+    "fully_flat_card_face": true,
+    "ready_for_release": false,
+    "provenance": "Publicly hosted community TTS tabletop-game scan. Rights for public reproduction not established.",
+    "visual_qa": "PENDING"
+  },
+  {
+    "id": "energy-protective-barrier",
+    "name": "Protective Barrier",
+    "deck": "energy",
+    "card_type": "keep",
+    "cost": null,
+    "monster": null,
+    "source_mod": "https://steamcommunity.com/sharedfiles/filedetails/?id=3807095373",
+    "atlas_file": "research/references/tabletop-simulator/atlases/powerDeck.jpg",
+    "atlas_sha256": "6136c9f45ac367f560630753cc6d08bca3cd97aafc7f9d13f5b8ad77489eb8f9",
+    "grid": {
+      "columns": 10,
+      "rows": 5,
+      "row": 1,
+      "column": 6
+    },
+    "source_rect": [
+      4416,
+      1029,
+      5152,
+      2058
+    ],
+    "rotation_corrected": false,
+    "source_native_pixels": [
+      736,
+      1029
+    ],
+    "native_lossless_png": "assets/card-scans/atlas-cards/native/energy-protective-barrier.png",
+    "derived_4k_webp": "assets/card-scans/atlas-cards/4k/energy-protective-barrier.webp",
+    "derived_dimensions": [
+      2884,
+      4032
+    ],
+    "source_native_4k": false,
+    "fully_flat_card_face": true,
+    "ready_for_release": false,
+    "provenance": "Publicly hosted community TTS tabletop-game scan. Rights for public reproduction not established.",
+    "visual_qa": "PENDING"
+  },
+  {
+    "id": "energy-quantum-teleporter",
+    "name": "Quantum Teleporter",
+    "deck": "energy",
+    "card_type": "keep",
+    "cost": null,
+    "monster": null,
+    "source_mod": "https://steamcommunity.com/sharedfiles/filedetails/?id=3807095373",
+    "atlas_file": "research/references/tabletop-simulator/atlases/powerDeck.jpg",
+    "atlas_sha256": "6136c9f45ac367f560630753cc6d08bca3cd97aafc7f9d13f5b8ad77489eb8f9",
+    "grid": {
+      "columns": 10,
+      "rows": 5,
+      "row": 2,
+      "column": 5
+    },
+    "source_rect": [
+      3680,
+      2058,
+      4416,
+      3088
+    ],
+    "rotation_corrected": false,
+    "source_native_pixels": [
+      736,
+      1030
+    ],
+    "native_lossless_png": "assets/card-scans/atlas-cards/native/energy-quantum-teleporter.png",
+    "derived_4k_webp": "assets/card-scans/atlas-cards/4k/energy-quantum-teleporter.webp",
+    "derived_dimensions": [
+      2881,
+      4032
+    ],
+    "source_native_4k": false,
+    "fully_flat_card_face": true,
+    "ready_for_release": false,
+    "provenance": "Publicly hosted community TTS tabletop-game scan. Rights for public reproduction not established.",
+    "visual_qa": "PENDING"
+  },
+  {
+    "id": "energy-smoke-cannister",
+    "name": "Smoke Cannister",
+    "deck": "energy",
+    "card_type": "keep",
+    "cost": null,
+    "monster": null,
+    "source_mod": "https://steamcommunity.com/sharedfiles/filedetails/?id=3807095373",
+    "atlas_file": "research/references/tabletop-simulator/atlases/powerDeck.jpg",
+    "atlas_sha256": "6136c9f45ac367f560630753cc6d08bca3cd97aafc7f9d13f5b8ad77489eb8f9",
+    "grid": {
+      "columns": 10,
+      "rows": 5,
+      "row": 2,
+      "column": 0
+    },
+    "source_rect": [
+      0,
+      2058,
+      736,
+      3088
+    ],
+    "rotation_corrected": false,
+    "source_native_pixels": [
+      736,
+      1030
+    ],
+    "native_lossless_png": "assets/card-scans/atlas-cards/native/energy-smoke-cannister.png",
+    "derived_4k_webp": "assets/card-scans/atlas-cards/4k/energy-smoke-cannister.webp",
+    "derived_dimensions": [
+      2881,
+      4032
+    ],
+    "source_native_4k": false,
+    "fully_flat_card_face": true,
+    "ready_for_release": false,
+    "provenance": "Publicly hosted community TTS tabletop-game scan. Rights for public reproduction not established.",
+    "visual_qa": "PENDING"
+  },
+  {
+    "id": "energy-space-beams",
+    "name": "Space Beams",
+    "deck": "energy",
+    "card_type": "keep",
+    "cost": null,
+    "monster": null,
+    "source_mod": "https://steamcommunity.com/sharedfiles/filedetails/?id=3807095373",
+    "atlas_file": "research/references/tabletop-simulator/atlases/powerDeck.jpg",
+    "atlas_sha256": "6136c9f45ac367f560630753cc6d08bca3cd97aafc7f9d13f5b8ad77489eb8f9",
+    "grid": {
+      "columns": 10,
+      "rows": 5,
+      "row": 1,
+      "column": 8
+    },
+    "source_rect": [
+      5888,
+      1029,
+      6624,
+      2058
+    ],
+    "rotation_corrected": false,
+    "source_native_pixels": [
+      736,
+      1029
+    ],
+    "native_lossless_png": "assets/card-scans/atlas-cards/native/energy-space-beams.png",
+    "derived_4k_webp": "assets/card-scans/atlas-cards/4k/energy-space-beams.webp",
+    "derived_dimensions": [
+      2884,
+      4032
+    ],
+    "source_native_4k": false,
+    "fully_flat_card_face": true,
+    "ready_for_release": false,
+    "provenance": "Publicly hosted community TTS tabletop-game scan. Rights for public reproduction not established.",
+    "visual_qa": "PENDING"
+  },
+  {
+    "id": "energy-stasis-generator",
+    "name": "Stasis Generator",
+    "deck": "energy",
+    "card_type": "keep",
+    "cost": null,
+    "monster": null,
+    "source_mod": "https://steamcommunity.com/sharedfiles/filedetails/?id=3807095373",
+    "atlas_file": "research/references/tabletop-simulator/atlases/powerDeck.jpg",
+    "atlas_sha256": "6136c9f45ac367f560630753cc6d08bca3cd97aafc7f9d13f5b8ad77489eb8f9",
+    "grid": {
+      "columns": 10,
+      "rows": 5,
+      "row": 1,
+      "column": 9
+    },
+    "source_rect": [
+      6624,
+      1029,
+      7360,
+      2058
+    ],
+    "rotation_corrected": false,
+    "source_native_pixels": [
+      736,
+      1029
+    ],
+    "native_lossless_png": "assets/card-scans/atlas-cards/native/energy-stasis-generator.png",
+    "derived_4k_webp": "assets/card-scans/atlas-cards/4k/energy-stasis-generator.webp",
+    "derived_dimensions": [
+      2884,
+      4032
+    ],
+    "source_native_4k": false,
+    "fully_flat_card_face": true,
+    "ready_for_release": false,
+    "provenance": "Publicly hosted community TTS tabletop-game scan. Rights for public reproduction not established.",
+    "visual_qa": "PENDING"
+  },
+  {
+    "id": "energy-static-collector",
+    "name": "Static Collector",
+    "deck": "energy",
+    "card_type": "keep",
+    "cost": null,
+    "monster": null,
+    "source_mod": "https://steamcommunity.com/sharedfiles/filedetails/?id=3807095373",
+    "atlas_file": "research/references/tabletop-simulator/atlases/powerDeck.jpg",
+    "atlas_sha256": "6136c9f45ac367f560630753cc6d08bca3cd97aafc7f9d13f5b8ad77489eb8f9",
+    "grid": {
+      "columns": 10,
+      "rows": 5,
+      "row": 2,
+      "column": 3
+    },
+    "source_rect": [
+      2208,
+      2058,
+      2944,
+      3088
+    ],
+    "rotation_corrected": false,
+    "source_native_pixels": [
+      736,
+      1030
+    ],
+    "native_lossless_png": "assets/card-scans/atlas-cards/native/energy-static-collector.png",
+    "derived_4k_webp": "assets/card-scans/atlas-cards/4k/energy-static-collector.webp",
+    "derived_dimensions": [
+      2881,
+      4032
+    ],
+    "source_native_4k": false,
+    "fully_flat_card_face": true,
+    "ready_for_release": false,
+    "provenance": "Publicly hosted community TTS tabletop-game scan. Rights for public reproduction not established.",
+    "visual_qa": "PENDING"
+  },
+  {
+    "id": "energy-stink-cannister",
+    "name": "Stink Cannister",
+    "deck": "energy",
+    "card_type": "keep",
+    "cost": null,
+    "monster": null,
+    "source_mod": "https://steamcommunity.com/sharedfiles/filedetails/?id=3807095373",
+    "atlas_file": "research/references/tabletop-simulator/atlases/powerDeck.jpg",
+    "atlas_sha256": "6136c9f45ac367f560630753cc6d08bca3cd97aafc7f9d13f5b8ad77489eb8f9",
+    "grid": {
+      "columns": 10,
+      "rows": 5,
+      "row": 2,
+      "column": 7
+    },
+    "source_rect": [
+      5152,
+      2058,
+      5888,
+      3088
+    ],
+    "rotation_corrected": false,
+    "source_native_pixels": [
+      736,
+      1030
+    ],
+    "native_lossless_png": "assets/card-scans/atlas-cards/native/energy-stink-cannister.png",
+    "derived_4k_webp": "assets/card-scans/atlas-cards/4k/energy-stink-cannister.webp",
+    "derived_dimensions": [
+      2881,
+      4032
+    ],
+    "source_native_4k": false,
+    "fully_flat_card_face": true,
+    "ready_for_release": false,
+    "provenance": "Publicly hosted community TTS tabletop-game scan. Rights for public reproduction not established.",
+    "visual_qa": "PENDING"
+  },
+  {
+    "id": "energy-the-power-within",
+    "name": "The Power Within",
+    "deck": "energy",
+    "card_type": "discard",
+    "cost": null,
+    "monster": null,
+    "source_mod": "https://steamcommunity.com/sharedfiles/filedetails/?id=3807095373",
+    "atlas_file": "research/references/tabletop-simulator/atlases/powerDeck.jpg",
+    "atlas_sha256": "6136c9f45ac367f560630753cc6d08bca3cd97aafc7f9d13f5b8ad77489eb8f9",
+    "grid": {
+      "columns": 10,
+      "rows": 5,
+      "row": 3,
+      "column": 6
+    },
+    "source_rect": [
+      4416,
+      3088,
+      5152,
+      4117
+    ],
+    "rotation_corrected": false,
+    "source_native_pixels": [
+      736,
+      1029
+    ],
+    "native_lossless_png": "assets/card-scans/atlas-cards/native/energy-the-power-within.png",
+    "derived_4k_webp": "assets/card-scans/atlas-cards/4k/energy-the-power-within.webp",
+    "derived_dimensions": [
+      2884,
+      4032
+    ],
+    "source_native_4k": false,
+    "fully_flat_card_face": true,
+    "ready_for_release": false,
+    "provenance": "Publicly hosted community TTS tabletop-game scan. Rights for public reproduction not established.",
+    "visual_qa": "PENDING"
+  },
+  {
+    "id": "energy-tossing-cars",
+    "name": "Tossing Cars",
+    "deck": "energy",
+    "card_type": "keep",
+    "cost": null,
+    "monster": null,
+    "source_mod": "https://steamcommunity.com/sharedfiles/filedetails/?id=3807095373",
+    "atlas_file": "research/references/tabletop-simulator/atlases/powerDeck.jpg",
+    "atlas_sha256": "6136c9f45ac367f560630753cc6d08bca3cd97aafc7f9d13f5b8ad77489eb8f9",
+    "grid": {
+      "columns": 10,
+      "rows": 5,
+      "row": 1,
+      "column": 1
+    },
+    "source_rect": [
+      736,
+      1029,
+      1472,
+      2058
+    ],
+    "rotation_corrected": false,
+    "source_native_pixels": [
+      736,
+      1029
+    ],
+    "native_lossless_png": "assets/card-scans/atlas-cards/native/energy-tossing-cars.png",
+    "derived_4k_webp": "assets/card-scans/atlas-cards/4k/energy-tossing-cars.webp",
+    "derived_dimensions": [
+      2884,
+      4032
+    ],
+    "source_native_4k": false,
+    "fully_flat_card_face": true,
+    "ready_for_release": false,
+    "provenance": "Publicly hosted community TTS tabletop-game scan. Rights for public reproduction not established.",
+    "visual_qa": "PENDING"
+  },
+  {
+    "id": "energy-unstable-shape",
+    "name": "Unstable Shape",
+    "deck": "energy",
+    "card_type": "keep",
+    "cost": null,
+    "monster": null,
+    "source_mod": "https://steamcommunity.com/sharedfiles/filedetails/?id=3807095373",
+    "atlas_file": "research/references/tabletop-simulator/atlases/powerDeck.jpg",
+    "atlas_sha256": "6136c9f45ac367f560630753cc6d08bca3cd97aafc7f9d13f5b8ad77489eb8f9",
+    "grid": {
+      "columns": 10,
+      "rows": 5,
+      "row": 3,
+      "column": 0
+    },
+    "source_rect": [
+      0,
+      3088,
+      736,
+      4117
+    ],
+    "rotation_corrected": false,
+    "source_native_pixels": [
+      736,
+      1029
+    ],
+    "native_lossless_png": "assets/card-scans/atlas-cards/native/energy-unstable-shape.png",
+    "derived_4k_webp": "assets/card-scans/atlas-cards/4k/energy-unstable-shape.webp",
+    "derived_dimensions": [
+      2884,
+      4032
+    ],
+    "source_native_4k": false,
+    "fully_flat_card_face": true,
+    "ready_for_release": false,
+    "provenance": "Publicly hosted community TTS tabletop-game scan. Rights for public reproduction not established.",
+    "visual_qa": "PENDING"
+  },
+  {
+    "id": "energy-urban-remodeler",
+    "name": "Urban Remodeler",
+    "deck": "energy",
+    "card_type": "keep",
+    "cost": null,
+    "monster": null,
+    "source_mod": "https://steamcommunity.com/sharedfiles/filedetails/?id=3807095373",
+    "atlas_file": "research/references/tabletop-simulator/atlases/powerDeck.jpg",
+    "atlas_sha256": "6136c9f45ac367f560630753cc6d08bca3cd97aafc7f9d13f5b8ad77489eb8f9",
+    "grid": {
+      "columns": 10,
+      "rows": 5,
+      "row": 0,
+      "column": 9
+    },
+    "source_rect": [
+      6624,
+      0,
+      7360,
+      1029
+    ],
+    "rotation_corrected": false,
+    "source_native_pixels": [
+      736,
+      1029
+    ],
+    "native_lossless_png": "assets/card-scans/atlas-cards/native/energy-urban-remodeler.png",
+    "derived_4k_webp": "assets/card-scans/atlas-cards/4k/energy-urban-remodeler.webp",
+    "derived_dimensions": [
+      2884,
+      4032
+    ],
+    "source_native_4k": false,
+    "fully_flat_card_face": true,
+    "ready_for_release": false,
+    "provenance": "Publicly hosted community TTS tabletop-game scan. Rights for public reproduction not established.",
+    "visual_qa": "PENDING"
+  },
+  {
+    "id": "energy-wind-gust",
+    "name": "Wind Gust",
+    "deck": "energy",
+    "card_type": "keep",
+    "cost": null,
+    "monster": null,
+    "source_mod": "https://steamcommunity.com/sharedfiles/filedetails/?id=3807095373",
+    "atlas_file": "research/references/tabletop-simulator/atlases/powerDeck.jpg",
+    "atlas_sha256": "6136c9f45ac367f560630753cc6d08bca3cd97aafc7f9d13f5b8ad77489eb8f9",
+    "grid": {
+      "columns": 10,
+      "rows": 5,
+      "row": 2,
+      "column": 6
+    },
+    "source_rect": [
+      4416,
+      2058,
+      5152,
+      3088
+    ],
+    "rotation_corrected": false,
+    "source_native_pixels": [
+      736,
+      1030
+    ],
+    "native_lossless_png": "assets/card-scans/atlas-cards/native/energy-wind-gust.png",
+    "derived_4k_webp": "assets/card-scans/atlas-cards/4k/energy-wind-gust.webp",
+    "derived_dimensions": [
+      2881,
+      4032
+    ],
+    "source_native_4k": false,
+    "fully_flat_card_face": true,
+    "ready_for_release": false,
+    "provenance": "Publicly hosted community TTS tabletop-game scan. Rights for public reproduction not established.",
+    "visual_qa": "PENDING"
+  },
+  {
+    "id": "energy-wings",
+    "name": "Wings",
+    "deck": "energy",
+    "card_type": "keep",
+    "cost": null,
+    "monster": null,
+    "source_mod": "https://steamcommunity.com/sharedfiles/filedetails/?id=3807095373",
+    "atlas_file": "research/references/tabletop-simulator/atlases/powerDeck.jpg",
+    "atlas_sha256": "6136c9f45ac367f560630753cc6d08bca3cd97aafc7f9d13f5b8ad77489eb8f9",
+    "grid": {
+      "columns": 10,
+      "rows": 5,
+      "row": 1,
+      "column": 0
+    },
+    "source_rect": [
+      0,
+      1029,
+      736,
+      2058
+    ],
+    "rotation_corrected": false,
+    "source_native_pixels": [
+      736,
+      1029
+    ],
+    "native_lossless_png": "assets/card-scans/atlas-cards/native/energy-wings.png",
+    "derived_4k_webp": "assets/card-scans/atlas-cards/4k/energy-wings.webp",
+    "derived_dimensions": [
+      2884,
+      4032
+    ],
+    "source_native_4k": false,
+    "fully_flat_card_face": true,
+    "ready_for_release": false,
+    "provenance": "Publicly hosted community TTS tabletop-game scan. Rights for public reproduction not established.",
+    "visual_qa": "PENDING"
+  },
+  {
+    "id": "event-aggravating-drones",
+    "name": "Aggravating Drones",
+    "deck": "event",
+    "card_type": "event",
+    "cost": null,
+    "monster": null,
+    "source_mod": "https://steamcommunity.com/sharedfiles/filedetails/?id=3807095373",
+    "atlas_file": "research/references/tabletop-simulator/atlases/powerDeck.jpg",
+    "atlas_sha256": "6136c9f45ac367f560630753cc6d08bca3cd97aafc7f9d13f5b8ad77489eb8f9",
+    "grid": {
+      "columns": 10,
+      "rows": 5,
+      "row": 4,
+      "column": 7
+    },
+    "source_rect": [
+      5152,
+      4117,
+      5888,
+      5146
+    ],
+    "rotation_corrected": true,
+    "source_native_pixels": [
+      1029,
+      736
+    ],
+    "native_lossless_png": "assets/card-scans/atlas-cards/native/event-aggravating-drones.png",
+    "derived_4k_webp": "assets/card-scans/atlas-cards/4k/event-aggravating-drones.webp",
+    "derived_dimensions": [
+      4032,
+      2884
+    ],
+    "source_native_4k": false,
+    "fully_flat_card_face": true,
+    "ready_for_release": false,
+    "provenance": "Publicly hosted community TTS tabletop-game scan. Rights for public reproduction not established.",
+    "visual_qa": "PENDING"
+  },
+  {
+    "id": "event-blinding-spotlights",
+    "name": "Blinding Spotlights",
+    "deck": "event",
+    "card_type": "event",
+    "cost": null,
+    "monster": null,
+    "source_mod": "https://steamcommunity.com/sharedfiles/filedetails/?id=3807095373",
+    "atlas_file": "research/references/tabletop-simulator/atlases/powerDeck.jpg",
+    "atlas_sha256": "6136c9f45ac367f560630753cc6d08bca3cd97aafc7f9d13f5b8ad77489eb8f9",
+    "grid": {
+      "columns": 10,
+      "rows": 5,
+      "row": 4,
+      "column": 8
+    },
+    "source_rect": [
+      5888,
+      4117,
+      6624,
+      5146
+    ],
+    "rotation_corrected": true,
+    "source_native_pixels": [
+      1029,
+      736
+    ],
+    "native_lossless_png": "assets/card-scans/atlas-cards/native/event-blinding-spotlights.png",
+    "derived_4k_webp": "assets/card-scans/atlas-cards/4k/event-blinding-spotlights.webp",
+    "derived_dimensions": [
+      4032,
+      2884
+    ],
+    "source_native_4k": false,
+    "fully_flat_card_face": true,
+    "ready_for_release": false,
+    "provenance": "Publicly hosted community TTS tabletop-game scan. Rights for public reproduction not established.",
+    "visual_qa": "PENDING"
+  },
+  {
+    "id": "event-circe-s-mutation",
+    "name": "Circe's Mutation",
+    "deck": "event",
+    "card_type": "event",
+    "cost": null,
+    "monster": null,
+    "source_mod": "https://steamcommunity.com/sharedfiles/filedetails/?id=3807095373",
+    "atlas_file": "research/references/tabletop-simulator/atlases/powerDeck.jpg",
+    "atlas_sha256": "6136c9f45ac367f560630753cc6d08bca3cd97aafc7f9d13f5b8ad77489eb8f9",
+    "grid": {
+      "columns": 10,
+      "rows": 5,
+      "row": 4,
+      "column": 3
+    },
+    "source_rect": [
+      2208,
+      4117,
+      2944,
+      5146
+    ],
+    "rotation_corrected": true,
+    "source_native_pixels": [
+      1029,
+      736
+    ],
+    "native_lossless_png": "assets/card-scans/atlas-cards/native/event-circe-s-mutation.png",
+    "derived_4k_webp": "assets/card-scans/atlas-cards/4k/event-circe-s-mutation.webp",
+    "derived_dimensions": [
+      4032,
+      2884
+    ],
+    "source_native_4k": false,
+    "fully_flat_card_face": true,
+    "ready_for_release": false,
+    "provenance": "Publicly hosted community TTS tabletop-game scan. Rights for public reproduction not established.",
+    "visual_qa": "PENDING"
+  },
+  {
+    "id": "event-city-alarms",
+    "name": "City Alarms",
+    "deck": "event",
+    "card_type": "event",
+    "cost": null,
+    "monster": null,
+    "source_mod": "https://steamcommunity.com/sharedfiles/filedetails/?id=3807095373",
+    "atlas_file": "research/references/tabletop-simulator/atlases/powerDeck.jpg",
+    "atlas_sha256": "6136c9f45ac367f560630753cc6d08bca3cd97aafc7f9d13f5b8ad77489eb8f9",
+    "grid": {
+      "columns": 10,
+      "rows": 5,
+      "row": 0,
+      "column": 0
+    },
+    "source_rect": [
+      0,
+      0,
+      736,
+      1029
+    ],
+    "rotation_corrected": true,
+    "source_native_pixels": [
+      1029,
+      736
+    ],
+    "native_lossless_png": "assets/card-scans/atlas-cards/native/event-city-alarms.png",
+    "derived_4k_webp": "assets/card-scans/atlas-cards/4k/event-city-alarms.webp",
+    "derived_dimensions": [
+      4032,
+      2884
+    ],
+    "source_native_4k": false,
+    "fully_flat_card_face": true,
+    "ready_for_release": false,
+    "provenance": "Publicly hosted community TTS tabletop-game scan. Rights for public reproduction not established.",
+    "visual_qa": "PENDING"
+  },
+  {
+    "id": "event-city-in-flames",
+    "name": "City in Flames",
+    "deck": "event",
+    "card_type": "event",
+    "cost": null,
+    "monster": null,
+    "source_mod": "https://steamcommunity.com/sharedfiles/filedetails/?id=3807095373",
+    "atlas_file": "research/references/tabletop-simulator/atlases/powerDeck.jpg",
+    "atlas_sha256": "6136c9f45ac367f560630753cc6d08bca3cd97aafc7f9d13f5b8ad77489eb8f9",
+    "grid": {
+      "columns": 10,
+      "rows": 5,
+      "row": 4,
+      "column": 9
+    },
+    "source_rect": [
+      6624,
+      4117,
+      7360,
+      5146
+    ],
+    "rotation_corrected": true,
+    "source_native_pixels": [
+      1029,
+      736
+    ],
+    "native_lossless_png": "assets/card-scans/atlas-cards/native/event-city-in-flames.png",
+    "derived_4k_webp": "assets/card-scans/atlas-cards/4k/event-city-in-flames.webp",
+    "derived_dimensions": [
+      4032,
+      2884
+    ],
+    "source_native_4k": false,
+    "fully_flat_card_face": true,
+    "ready_for_release": false,
+    "provenance": "Publicly hosted community TTS tabletop-game scan. Rights for public reproduction not established.",
+    "visual_qa": "PENDING"
+  },
+  {
+    "id": "event-dark-miasma",
+    "name": "Dark Miasma",
+    "deck": "event",
+    "card_type": "event",
+    "cost": null,
+    "monster": null,
+    "source_mod": "https://steamcommunity.com/sharedfiles/filedetails/?id=3807095373",
+    "atlas_file": "research/references/tabletop-simulator/atlases/powerDeck.jpg",
+    "atlas_sha256": "6136c9f45ac367f560630753cc6d08bca3cd97aafc7f9d13f5b8ad77489eb8f9",
+    "grid": {
+      "columns": 10,
+      "rows": 5,
+      "row": 4,
+      "column": 6
+    },
+    "source_rect": [
+      4416,
+      4117,
+      5152,
+      5146
+    ],
+    "rotation_corrected": true,
+    "source_native_pixels": [
+      1029,
+      736
+    ],
+    "native_lossless_png": "assets/card-scans/atlas-cards/native/event-dark-miasma.png",
+    "derived_4k_webp": "assets/card-scans/atlas-cards/4k/event-dark-miasma.webp",
+    "derived_dimensions": [
+      4032,
+      2884
+    ],
+    "source_native_4k": false,
+    "fully_flat_card_face": true,
+    "ready_for_release": false,
+    "provenance": "Publicly hosted community TTS tabletop-game scan. Rights for public reproduction not established.",
+    "visual_qa": "PENDING"
+  },
+  {
+    "id": "event-electrical-phenomenon",
+    "name": "Electrical Phenomenon",
+    "deck": "event",
+    "card_type": "event",
+    "cost": null,
+    "monster": null,
+    "source_mod": "https://steamcommunity.com/sharedfiles/filedetails/?id=3807095373",
+    "atlas_file": "research/references/tabletop-simulator/atlases/powerDeck.jpg",
+    "atlas_sha256": "6136c9f45ac367f560630753cc6d08bca3cd97aafc7f9d13f5b8ad77489eb8f9",
+    "grid": {
+      "columns": 10,
+      "rows": 5,
+      "row": 4,
+      "column": 0
+    },
+    "source_rect": [
+      0,
+      4117,
+      736,
+      5146
+    ],
+    "rotation_corrected": true,
+    "source_native_pixels": [
+      1029,
+      736
+    ],
+    "native_lossless_png": "assets/card-scans/atlas-cards/native/event-electrical-phenomenon.png",
+    "derived_4k_webp": "assets/card-scans/atlas-cards/4k/event-electrical-phenomenon.webp",
+    "derived_dimensions": [
+      4032,
+      2884
+    ],
+    "source_native_4k": false,
+    "fully_flat_card_face": true,
+    "ready_for_release": false,
+    "provenance": "Publicly hosted community TTS tabletop-game scan. Rights for public reproduction not established.",
+    "visual_qa": "PENDING"
+  },
+  {
+    "id": "event-freezing-rain",
+    "name": "Freezing Rain",
+    "deck": "event",
+    "card_type": "event",
+    "cost": null,
+    "monster": null,
+    "source_mod": "https://steamcommunity.com/sharedfiles/filedetails/?id=3807095373",
+    "atlas_file": "research/references/tabletop-simulator/atlases/powerDeck.jpg",
+    "atlas_sha256": "6136c9f45ac367f560630753cc6d08bca3cd97aafc7f9d13f5b8ad77489eb8f9",
+    "grid": {
+      "columns": 10,
+      "rows": 5,
+      "row": 3,
+      "column": 9
+    },
+    "source_rect": [
+      6624,
+      3088,
+      7360,
+      4117
+    ],
+    "rotation_corrected": true,
+    "source_native_pixels": [
+      1029,
+      736
+    ],
+    "native_lossless_png": "assets/card-scans/atlas-cards/native/event-freezing-rain.png",
+    "derived_4k_webp": "assets/card-scans/atlas-cards/4k/event-freezing-rain.webp",
+    "derived_dimensions": [
+      4032,
+      2884
+    ],
+    "source_native_4k": false,
+    "fully_flat_card_face": true,
+    "ready_for_release": false,
+    "provenance": "Publicly hosted community TTS tabletop-game scan. Rights for public reproduction not established.",
+    "visual_qa": "PENDING"
+  },
+  {
+    "id": "event-giant-nets",
+    "name": "Giant Nets",
+    "deck": "event",
+    "card_type": "event",
+    "cost": null,
+    "monster": null,
+    "source_mod": "https://steamcommunity.com/sharedfiles/filedetails/?id=3807095373",
+    "atlas_file": "research/references/tabletop-simulator/atlases/powerDeck.jpg",
+    "atlas_sha256": "6136c9f45ac367f560630753cc6d08bca3cd97aafc7f9d13f5b8ad77489eb8f9",
+    "grid": {
+      "columns": 10,
+      "rows": 5,
+      "row": 4,
+      "column": 5
+    },
+    "source_rect": [
+      3680,
+      4117,
+      4416,
+      5146
+    ],
+    "rotation_corrected": true,
+    "source_native_pixels": [
+      1029,
+      736
+    ],
+    "native_lossless_png": "assets/card-scans/atlas-cards/native/event-giant-nets.png",
+    "derived_4k_webp": "assets/card-scans/atlas-cards/4k/event-giant-nets.webp",
+    "derived_dimensions": [
+      4032,
+      2884
+    ],
+    "source_native_4k": false,
+    "fully_flat_card_face": true,
+    "ready_for_release": false,
+    "provenance": "Publicly hosted community TTS tabletop-game scan. Rights for public reproduction not established.",
+    "visual_qa": "PENDING"
+  },
+  {
+    "id": "event-national-guard",
+    "name": "National Guard",
+    "deck": "event",
+    "card_type": "event",
+    "cost": null,
+    "monster": null,
+    "source_mod": "https://steamcommunity.com/sharedfiles/filedetails/?id=3807095373",
+    "atlas_file": "research/references/tabletop-simulator/atlases/powerDeck.jpg",
+    "atlas_sha256": "6136c9f45ac367f560630753cc6d08bca3cd97aafc7f9d13f5b8ad77489eb8f9",
+    "grid": {
+      "columns": 10,
+      "rows": 5,
+      "row": 4,
+      "column": 2
+    },
+    "source_rect": [
+      1472,
+      4117,
+      2208,
+      5146
+    ],
+    "rotation_corrected": true,
+    "source_native_pixels": [
+      1029,
+      736
+    ],
+    "native_lossless_png": "assets/card-scans/atlas-cards/native/event-national-guard.png",
+    "derived_4k_webp": "assets/card-scans/atlas-cards/4k/event-national-guard.webp",
+    "derived_dimensions": [
+      4032,
+      2884
+    ],
+    "source_native_4k": false,
+    "fully_flat_card_face": true,
+    "ready_for_release": false,
+    "provenance": "Publicly hosted community TTS tabletop-game scan. Rights for public reproduction not established.",
+    "visual_qa": "PENDING"
+  },
+  {
+    "id": "event-satellite-dish",
+    "name": "Satellite Dish",
+    "deck": "event",
+    "card_type": "event",
+    "cost": null,
+    "monster": null,
+    "source_mod": "https://steamcommunity.com/sharedfiles/filedetails/?id=3807095373",
+    "atlas_file": "research/references/tabletop-simulator/atlases/powerDeck.jpg",
+    "atlas_sha256": "6136c9f45ac367f560630753cc6d08bca3cd97aafc7f9d13f5b8ad77489eb8f9",
+    "grid": {
+      "columns": 10,
+      "rows": 5,
+      "row": 3,
+      "column": 8
+    },
+    "source_rect": [
+      5888,
+      3088,
+      6624,
+      4117
+    ],
+    "rotation_corrected": true,
+    "source_native_pixels": [
+      1029,
+      736
+    ],
+    "native_lossless_png": "assets/card-scans/atlas-cards/native/event-satellite-dish.png",
+    "derived_4k_webp": "assets/card-scans/atlas-cards/4k/event-satellite-dish.webp",
+    "derived_dimensions": [
+      4032,
+      2884
+    ],
+    "source_native_4k": false,
+    "fully_flat_card_face": true,
+    "ready_for_release": false,
+    "provenance": "Publicly hosted community TTS tabletop-game scan. Rights for public reproduction not established.",
+    "visual_qa": "PENDING"
+  },
+  {
+    "id": "event-super-soldiers",
+    "name": "Super Soldiers",
+    "deck": "event",
+    "card_type": "event",
+    "cost": null,
+    "monster": null,
+    "source_mod": "https://steamcommunity.com/sharedfiles/filedetails/?id=3807095373",
+    "atlas_file": "research/references/tabletop-simulator/atlases/powerDeck.jpg",
+    "atlas_sha256": "6136c9f45ac367f560630753cc6d08bca3cd97aafc7f9d13f5b8ad77489eb8f9",
+    "grid": {
+      "columns": 10,
+      "rows": 5,
+      "row": 4,
+      "column": 4
+    },
+    "source_rect": [
+      2944,
+      4117,
+      3680,
+      5146
+    ],
+    "rotation_corrected": true,
+    "source_native_pixels": [
+      1029,
+      736
+    ],
+    "native_lossless_png": "assets/card-scans/atlas-cards/native/event-super-soldiers.png",
+    "derived_4k_webp": "assets/card-scans/atlas-cards/4k/event-super-soldiers.webp",
+    "derived_dimensions": [
+      4032,
+      2884
+    ],
+    "source_native_4k": false,
+    "fully_flat_card_face": true,
+    "ready_for_release": false,
+    "provenance": "Publicly hosted community TTS tabletop-game scan. Rights for public reproduction not established.",
+    "visual_qa": "PENDING"
+  },
+  {
+    "id": "event-type-66-maser-beam-tank",
+    "name": "Type-66 Maser Beam Tank",
+    "deck": "event",
+    "card_type": "event",
+    "cost": null,
+    "monster": null,
+    "source_mod": "https://steamcommunity.com/sharedfiles/filedetails/?id=3807095373",
+    "atlas_file": "research/references/tabletop-simulator/atlases/powerDeck.jpg",
+    "atlas_sha256": "6136c9f45ac367f560630753cc6d08bca3cd97aafc7f9d13f5b8ad77489eb8f9",
+    "grid": {
+      "columns": 10,
+      "rows": 5,
+      "row": 4,
+      "column": 1
+    },
+    "source_rect": [
+      736,
+      4117,
+      1472,
+      5146
+    ],
+    "rotation_corrected": true,
+    "source_native_pixels": [
+      1029,
+      736
+    ],
+    "native_lossless_png": "assets/card-scans/atlas-cards/native/event-type-66-maser-beam-tank.png",
+    "derived_4k_webp": "assets/card-scans/atlas-cards/4k/event-type-66-maser-beam-tank.webp",
+    "derived_dimensions": [
+      4032,
+      2884
+    ],
+    "source_native_4k": false,
+    "fully_flat_card_face": true,
+    "ready_for_release": false,
+    "provenance": "Publicly hosted community TTS tabletop-game scan. Rights for public reproduction not established.",
+    "visual_qa": "PENDING"
+  },
+  {
+    "id": "evo-ghidorah-3-headed",
+    "name": "3 Headed",
+    "deck": "evolution",
+    "card_type": "permanent",
+    "cost": null,
+    "monster": "ghidorah",
+    "source_mod": "https://steamcommunity.com/sharedfiles/filedetails/?id=3807095373",
+    "atlas_file": "research/references/tabletop-simulator/atlases/ghidorahPU.jpg",
+    "atlas_sha256": "50a997c5790349afeefe7626d74e5b1396e8e0fa2dac683b2642edc107704668",
+    "grid": {
+      "columns": 4,
+      "rows": 2,
+      "row": 0,
+      "column": 0
+    },
+    "source_rect": [
+      0,
+      0,
+      820,
+      827
+    ],
+    "rotation_corrected": false,
+    "source_native_pixels": [
+      820,
+      827
+    ],
+    "native_lossless_png": "assets/card-scans/atlas-cards/native/evo-ghidorah-3-headed.png",
+    "derived_4k_webp": "assets/card-scans/atlas-cards/4k/evo-ghidorah-3-headed.webp",
+    "derived_dimensions": [
+      3998,
+      4032
+    ],
+    "source_native_4k": false,
+    "fully_flat_card_face": true,
+    "ready_for_release": false,
+    "provenance": "Publicly hosted community TTS tabletop-game scan. Rights for public reproduction not established.",
+    "visual_qa": "PENDING"
+  },
+  {
+    "id": "evo-ghidorah-cunning-plan",
+    "name": "Cunning Plan",
+    "deck": "evolution",
+    "card_type": "temporary",
+    "cost": null,
+    "monster": "ghidorah",
+    "source_mod": "https://steamcommunity.com/sharedfiles/filedetails/?id=3807095373",
+    "atlas_file": "research/references/tabletop-simulator/atlases/ghidorahPU.jpg",
+    "atlas_sha256": "50a997c5790349afeefe7626d74e5b1396e8e0fa2dac683b2642edc107704668",
+    "grid": {
+      "columns": 4,
+      "rows": 2,
+      "row": 1,
+      "column": 3
+    },
+    "source_rect": [
+      2460,
+      827,
+      3280,
+      1654
+    ],
+    "rotation_corrected": false,
+    "source_native_pixels": [
+      820,
+      827
+    ],
+    "native_lossless_png": "assets/card-scans/atlas-cards/native/evo-ghidorah-cunning-plan.png",
+    "derived_4k_webp": "assets/card-scans/atlas-cards/4k/evo-ghidorah-cunning-plan.webp",
+    "derived_dimensions": [
+      3998,
+      4032
+    ],
+    "source_native_4k": false,
+    "fully_flat_card_face": true,
+    "ready_for_release": false,
+    "provenance": "Publicly hosted community TTS tabletop-game scan. Rights for public reproduction not established.",
+    "visual_qa": "PENDING"
+  },
+  {
+    "id": "evo-ghidorah-from-another-world",
+    "name": "From Another World",
+    "deck": "evolution",
+    "card_type": "temporary",
+    "cost": null,
+    "monster": "ghidorah",
+    "source_mod": "https://steamcommunity.com/sharedfiles/filedetails/?id=3807095373",
+    "atlas_file": "research/references/tabletop-simulator/atlases/ghidorahPU.jpg",
+    "atlas_sha256": "50a997c5790349afeefe7626d74e5b1396e8e0fa2dac683b2642edc107704668",
+    "grid": {
+      "columns": 4,
+      "rows": 2,
+      "row": 1,
+      "column": 2
+    },
+    "source_rect": [
+      1640,
+      827,
+      2460,
+      1654
+    ],
+    "rotation_corrected": false,
+    "source_native_pixels": [
+      820,
+      827
+    ],
+    "native_lossless_png": "assets/card-scans/atlas-cards/native/evo-ghidorah-from-another-world.png",
+    "derived_4k_webp": "assets/card-scans/atlas-cards/4k/evo-ghidorah-from-another-world.webp",
+    "derived_dimensions": [
+      3998,
+      4032
+    ],
+    "source_native_4k": false,
+    "fully_flat_card_face": true,
+    "ready_for_release": false,
+    "provenance": "Publicly hosted community TTS tabletop-game scan. Rights for public reproduction not established.",
+    "visual_qa": "PENDING"
+  },
+  {
+    "id": "evo-ghidorah-ghidorah-wings",
+    "name": "Ghidorah Wings",
+    "deck": "evolution",
+    "card_type": "permanent",
+    "cost": null,
+    "monster": "ghidorah",
+    "source_mod": "https://steamcommunity.com/sharedfiles/filedetails/?id=3807095373",
+    "atlas_file": "research/references/tabletop-simulator/atlases/ghidorahPU.jpg",
+    "atlas_sha256": "50a997c5790349afeefe7626d74e5b1396e8e0fa2dac683b2642edc107704668",
+    "grid": {
+      "columns": 4,
+      "rows": 2,
+      "row": 0,
+      "column": 2
+    },
+    "source_rect": [
+      1640,
+      0,
+      2460,
+      827
+    ],
+    "rotation_corrected": false,
+    "source_native_pixels": [
+      820,
+      827
+    ],
+    "native_lossless_png": "assets/card-scans/atlas-cards/native/evo-ghidorah-ghidorah-wings.png",
+    "derived_4k_webp": "assets/card-scans/atlas-cards/4k/evo-ghidorah-ghidorah-wings.webp",
+    "derived_dimensions": [
+      3998,
+      4032
+    ],
+    "source_native_4k": false,
+    "fully_flat_card_face": true,
+    "ready_for_release": false,
+    "provenance": "Publicly hosted community TTS tabletop-game scan. Rights for public reproduction not established.",
+    "visual_qa": "PENDING"
+  },
+  {
+    "id": "evo-ghidorah-gravity-beam",
+    "name": "Gravity Beam",
+    "deck": "evolution",
+    "card_type": "permanent",
+    "cost": null,
+    "monster": "ghidorah",
+    "source_mod": "https://steamcommunity.com/sharedfiles/filedetails/?id=3807095373",
+    "atlas_file": "research/references/tabletop-simulator/atlases/ghidorahPU.jpg",
+    "atlas_sha256": "50a997c5790349afeefe7626d74e5b1396e8e0fa2dac683b2642edc107704668",
+    "grid": {
+      "columns": 4,
+      "rows": 2,
+      "row": 0,
+      "column": 3
+    },
+    "source_rect": [
+      2460,
+      0,
+      3280,
+      827
+    ],
+    "rotation_corrected": false,
+    "source_native_pixels": [
+      820,
+      827
+    ],
+    "native_lossless_png": "assets/card-scans/atlas-cards/native/evo-ghidorah-gravity-beam.png",
+    "derived_4k_webp": "assets/card-scans/atlas-cards/4k/evo-ghidorah-gravity-beam.webp",
+    "derived_dimensions": [
+      3998,
+      4032
+    ],
+    "source_native_4k": false,
+    "fully_flat_card_face": true,
+    "ready_for_release": false,
+    "provenance": "Publicly hosted community TTS tabletop-game scan. Rights for public reproduction not established.",
+    "visual_qa": "PENDING"
+  },
+  {
+    "id": "evo-ghidorah-gravity-flux",
+    "name": "Gravity Flux",
+    "deck": "evolution",
+    "card_type": "permanent",
+    "cost": null,
+    "monster": "ghidorah",
+    "source_mod": "https://steamcommunity.com/sharedfiles/filedetails/?id=3807095373",
+    "atlas_file": "research/references/tabletop-simulator/atlases/ghidorahPU.jpg",
+    "atlas_sha256": "50a997c5790349afeefe7626d74e5b1396e8e0fa2dac683b2642edc107704668",
+    "grid": {
+      "columns": 4,
+      "rows": 2,
+      "row": 1,
+      "column": 1
+    },
+    "source_rect": [
+      820,
+      827,
+      1640,
+      1654
+    ],
+    "rotation_corrected": false,
+    "source_native_pixels": [
+      820,
+      827
+    ],
+    "native_lossless_png": "assets/card-scans/atlas-cards/native/evo-ghidorah-gravity-flux.png",
+    "derived_4k_webp": "assets/card-scans/atlas-cards/4k/evo-ghidorah-gravity-flux.webp",
+    "derived_dimensions": [
+      3998,
+      4032
+    ],
+    "source_native_4k": false,
+    "fully_flat_card_face": true,
+    "ready_for_release": false,
+    "provenance": "Publicly hosted community TTS tabletop-game scan. Rights for public reproduction not established.",
+    "visual_qa": "PENDING"
+  },
+  {
+    "id": "evo-ghidorah-monster-zero",
+    "name": "Monster Zero",
+    "deck": "evolution",
+    "card_type": "permanent",
+    "cost": null,
+    "monster": "ghidorah",
+    "source_mod": "https://steamcommunity.com/sharedfiles/filedetails/?id=3807095373",
+    "atlas_file": "research/references/tabletop-simulator/atlases/ghidorahPU.jpg",
+    "atlas_sha256": "50a997c5790349afeefe7626d74e5b1396e8e0fa2dac683b2642edc107704668",
+    "grid": {
+      "columns": 4,
+      "rows": 2,
+      "row": 0,
+      "column": 1
+    },
+    "source_rect": [
+      820,
+      0,
+      1640,
+      827
+    ],
+    "rotation_corrected": false,
+    "source_native_pixels": [
+      820,
+      827
+    ],
+    "native_lossless_png": "assets/card-scans/atlas-cards/native/evo-ghidorah-monster-zero.png",
+    "derived_4k_webp": "assets/card-scans/atlas-cards/4k/evo-ghidorah-monster-zero.webp",
+    "derived_dimensions": [
+      3998,
+      4032
+    ],
+    "source_native_4k": false,
+    "fully_flat_card_face": true,
+    "ready_for_release": false,
+    "provenance": "Publicly hosted community TTS tabletop-game scan. Rights for public reproduction not established.",
+    "visual_qa": "PENDING"
+  },
+  {
+    "id": "evo-ghidorah-stomp-from-above",
+    "name": "Stomp From Above",
+    "deck": "evolution",
+    "card_type": "temporary",
+    "cost": null,
+    "monster": "ghidorah",
+    "source_mod": "https://steamcommunity.com/sharedfiles/filedetails/?id=3807095373",
+    "atlas_file": "research/references/tabletop-simulator/atlases/ghidorahPU.jpg",
+    "atlas_sha256": "50a997c5790349afeefe7626d74e5b1396e8e0fa2dac683b2642edc107704668",
+    "grid": {
+      "columns": 4,
+      "rows": 2,
+      "row": 1,
+      "column": 0
+    },
+    "source_rect": [
+      0,
+      827,
+      820,
+      1654
+    ],
+    "rotation_corrected": false,
+    "source_native_pixels": [
+      820,
+      827
+    ],
+    "native_lossless_png": "assets/card-scans/atlas-cards/native/evo-ghidorah-stomp-from-above.png",
+    "derived_4k_webp": "assets/card-scans/atlas-cards/4k/evo-ghidorah-stomp-from-above.webp",
+    "derived_dimensions": [
+      3998,
+      4032
+    ],
+    "source_native_4k": false,
+    "fully_flat_card_face": true,
+    "ready_for_release": false,
+    "provenance": "Publicly hosted community TTS tabletop-game scan. Rights for public reproduction not established.",
+    "visual_qa": "PENDING"
+  },
+  {
+    "id": "evo-godzilla-amphibious",
+    "name": "Amphibious",
+    "deck": "evolution",
+    "card_type": null,
+    "cost": null,
+    "monster": "godzilla",
+    "source_mod": "https://steamcommunity.com/sharedfiles/filedetails/?id=3807095373",
+    "atlas_file": "research/references/tabletop-simulator/atlases/godzillaPU.jpg",
+    "atlas_sha256": "2c2dadd1f7827c18504bb562490ba12500b21b4332347be17571c0cb08880e9b",
+    "grid": {
+      "columns": 4,
+      "rows": 2,
+      "row": 0,
+      "column": 2
+    },
+    "source_rect": [
+      1640,
+      0,
+      2460,
+      827
+    ],
+    "rotation_corrected": false,
+    "source_native_pixels": [
+      820,
+      827
+    ],
+    "native_lossless_png": "assets/card-scans/atlas-cards/native/evo-godzilla-amphibious.png",
+    "derived_4k_webp": "assets/card-scans/atlas-cards/4k/evo-godzilla-amphibious.webp",
+    "derived_dimensions": [
+      3998,
+      4032
+    ],
+    "source_native_4k": false,
+    "fully_flat_card_face": true,
+    "ready_for_release": false,
+    "provenance": "Publicly hosted community TTS tabletop-game scan. Rights for public reproduction not established.",
+    "visual_qa": "PENDING"
+  },
+  {
+    "id": "evo-godzilla-cultural-ambassador",
+    "name": "Cultural Ambassador",
+    "deck": "evolution",
+    "card_type": null,
+    "cost": null,
+    "monster": "godzilla",
+    "source_mod": "https://steamcommunity.com/sharedfiles/filedetails/?id=3807095373",
+    "atlas_file": "research/references/tabletop-simulator/atlases/godzillaPU.jpg",
+    "atlas_sha256": "2c2dadd1f7827c18504bb562490ba12500b21b4332347be17571c0cb08880e9b",
+    "grid": {
+      "columns": 4,
+      "rows": 2,
+      "row": 1,
+      "column": 0
+    },
+    "source_rect": [
+      0,
+      827,
+      820,
+      1654
+    ],
+    "rotation_corrected": false,
+    "source_native_pixels": [
+      820,
+      827
+    ],
+    "native_lossless_png": "assets/card-scans/atlas-cards/native/evo-godzilla-cultural-ambassador.png",
+    "derived_4k_webp": "assets/card-scans/atlas-cards/4k/evo-godzilla-cultural-ambassador.webp",
+    "derived_dimensions": [
+      3998,
+      4032
+    ],
+    "source_native_4k": false,
+    "fully_flat_card_face": true,
+    "ready_for_release": false,
+    "provenance": "Publicly hosted community TTS tabletop-game scan. Rights for public reproduction not established.",
+    "visual_qa": "PENDING"
+  },
+  {
+    "id": "evo-godzilla-hand-to-hand",
+    "name": "Hand to Hand",
+    "deck": "evolution",
+    "card_type": null,
+    "cost": null,
+    "monster": "godzilla",
+    "source_mod": "https://steamcommunity.com/sharedfiles/filedetails/?id=3807095373",
+    "atlas_file": "research/references/tabletop-simulator/atlases/godzillaPU.jpg",
+    "atlas_sha256": "2c2dadd1f7827c18504bb562490ba12500b21b4332347be17571c0cb08880e9b",
+    "grid": {
+      "columns": 4,
+      "rows": 2,
+      "row": 1,
+      "column": 2
+    },
+    "source_rect": [
+      1640,
+      827,
+      2460,
+      1654
+    ],
+    "rotation_corrected": false,
+    "source_native_pixels": [
+      820,
+      827
+    ],
+    "native_lossless_png": "assets/card-scans/atlas-cards/native/evo-godzilla-hand-to-hand.png",
+    "derived_4k_webp": "assets/card-scans/atlas-cards/4k/evo-godzilla-hand-to-hand.webp",
+    "derived_dimensions": [
+      3998,
+      4032
+    ],
+    "source_native_4k": false,
+    "fully_flat_card_face": true,
+    "ready_for_release": false,
+    "provenance": "Publicly hosted community TTS tabletop-game scan. Rights for public reproduction not established.",
+    "visual_qa": "PENDING"
+  },
+  {
+    "id": "evo-godzilla-heat-ray",
+    "name": "Heat Ray",
+    "deck": "evolution",
+    "card_type": null,
+    "cost": null,
+    "monster": "godzilla",
+    "source_mod": "https://steamcommunity.com/sharedfiles/filedetails/?id=3807095373",
+    "atlas_file": "research/references/tabletop-simulator/atlases/godzillaPU.jpg",
+    "atlas_sha256": "2c2dadd1f7827c18504bb562490ba12500b21b4332347be17571c0cb08880e9b",
+    "grid": {
+      "columns": 4,
+      "rows": 2,
+      "row": 0,
+      "column": 1
+    },
+    "source_rect": [
+      820,
+      0,
+      1640,
+      827
+    ],
+    "rotation_corrected": false,
+    "source_native_pixels": [
+      820,
+      827
+    ],
+    "native_lossless_png": "assets/card-scans/atlas-cards/native/evo-godzilla-heat-ray.png",
+    "derived_4k_webp": "assets/card-scans/atlas-cards/4k/evo-godzilla-heat-ray.webp",
+    "derived_dimensions": [
+      3998,
+      4032
+    ],
+    "source_native_4k": false,
+    "fully_flat_card_face": true,
+    "ready_for_release": false,
+    "provenance": "Publicly hosted community TTS tabletop-game scan. Rights for public reproduction not established.",
+    "visual_qa": "PENDING"
+  },
+  {
+    "id": "evo-godzilla-it-learns",
+    "name": "It Learns",
+    "deck": "evolution",
+    "card_type": null,
+    "cost": null,
+    "monster": "godzilla",
+    "source_mod": "https://steamcommunity.com/sharedfiles/filedetails/?id=3807095373",
+    "atlas_file": "research/references/tabletop-simulator/atlases/godzillaPU.jpg",
+    "atlas_sha256": "2c2dadd1f7827c18504bb562490ba12500b21b4332347be17571c0cb08880e9b",
+    "grid": {
+      "columns": 4,
+      "rows": 2,
+      "row": 1,
+      "column": 3
+    },
+    "source_rect": [
+      2460,
+      827,
+      3280,
+      1654
+    ],
+    "rotation_corrected": false,
+    "source_native_pixels": [
+      820,
+      827
+    ],
+    "native_lossless_png": "assets/card-scans/atlas-cards/native/evo-godzilla-it-learns.png",
+    "derived_4k_webp": "assets/card-scans/atlas-cards/4k/evo-godzilla-it-learns.webp",
+    "derived_dimensions": [
+      3998,
+      4032
+    ],
+    "source_native_4k": false,
+    "fully_flat_card_face": true,
+    "ready_for_release": false,
+    "provenance": "Publicly hosted community TTS tabletop-game scan. Rights for public reproduction not established.",
+    "visual_qa": "PENDING"
+  },
+  {
+    "id": "evo-godzilla-king-of-monsters",
+    "name": "King of Monsters",
+    "deck": "evolution",
+    "card_type": null,
+    "cost": null,
+    "monster": "godzilla",
+    "source_mod": "https://steamcommunity.com/sharedfiles/filedetails/?id=3807095373",
+    "atlas_file": "research/references/tabletop-simulator/atlases/godzillaPU.jpg",
+    "atlas_sha256": "2c2dadd1f7827c18504bb562490ba12500b21b4332347be17571c0cb08880e9b",
+    "grid": {
+      "columns": 4,
+      "rows": 2,
+      "row": 1,
+      "column": 1
+    },
+    "source_rect": [
+      820,
+      827,
+      1640,
+      1654
+    ],
+    "rotation_corrected": false,
+    "source_native_pixels": [
+      820,
+      827
+    ],
+    "native_lossless_png": "assets/card-scans/atlas-cards/native/evo-godzilla-king-of-monsters.png",
+    "derived_4k_webp": "assets/card-scans/atlas-cards/4k/evo-godzilla-king-of-monsters.webp",
+    "derived_dimensions": [
+      3998,
+      4032
+    ],
+    "source_native_4k": false,
+    "fully_flat_card_face": true,
+    "ready_for_release": false,
+    "provenance": "Publicly hosted community TTS tabletop-game scan. Rights for public reproduction not established.",
+    "visual_qa": "PENDING"
+  },
+  {
+    "id": "evo-godzilla-regeneration",
+    "name": "Regeneration",
+    "deck": "evolution",
+    "card_type": null,
+    "cost": null,
+    "monster": "godzilla",
+    "source_mod": "https://steamcommunity.com/sharedfiles/filedetails/?id=3807095373",
+    "atlas_file": "research/references/tabletop-simulator/atlases/godzillaPU.jpg",
+    "atlas_sha256": "2c2dadd1f7827c18504bb562490ba12500b21b4332347be17571c0cb08880e9b",
+    "grid": {
+      "columns": 4,
+      "rows": 2,
+      "row": 0,
+      "column": 0
+    },
+    "source_rect": [
+      0,
+      0,
+      820,
+      827
+    ],
+    "rotation_corrected": false,
+    "source_native_pixels": [
+      820,
+      827
+    ],
+    "native_lossless_png": "assets/card-scans/atlas-cards/native/evo-godzilla-regeneration.png",
+    "derived_4k_webp": "assets/card-scans/atlas-cards/4k/evo-godzilla-regeneration.webp",
+    "derived_dimensions": [
+      3998,
+      4032
+    ],
+    "source_native_4k": false,
+    "fully_flat_card_face": true,
+    "ready_for_release": false,
+    "provenance": "Publicly hosted community TTS tabletop-game scan. Rights for public reproduction not established.",
+    "visual_qa": "PENDING"
+  },
+  {
+    "id": "evo-godzilla-rugged-armor",
+    "name": "Rugged Armor",
+    "deck": "evolution",
+    "card_type": null,
+    "cost": null,
+    "monster": "godzilla",
+    "source_mod": "https://steamcommunity.com/sharedfiles/filedetails/?id=3807095373",
+    "atlas_file": "research/references/tabletop-simulator/atlases/godzillaPU.jpg",
+    "atlas_sha256": "2c2dadd1f7827c18504bb562490ba12500b21b4332347be17571c0cb08880e9b",
+    "grid": {
+      "columns": 4,
+      "rows": 2,
+      "row": 0,
+      "column": 3
+    },
+    "source_rect": [
+      2460,
+      0,
+      3280,
+      827
+    ],
+    "rotation_corrected": false,
+    "source_native_pixels": [
+      820,
+      827
+    ],
+    "native_lossless_png": "assets/card-scans/atlas-cards/native/evo-godzilla-rugged-armor.png",
+    "derived_4k_webp": "assets/card-scans/atlas-cards/4k/evo-godzilla-rugged-armor.webp",
+    "derived_dimensions": [
+      3998,
+      4032
+    ],
+    "source_native_4k": false,
+    "fully_flat_card_face": true,
+    "ready_for_release": false,
+    "provenance": "Publicly hosted community TTS tabletop-game scan. Rights for public reproduction not established.",
+    "visual_qa": "PENDING"
+  },
+  {
+    "id": "evo-hedorah-amorphous",
+    "name": "Amorphous",
+    "deck": "evolution",
+    "card_type": "permanent",
+    "cost": null,
+    "monster": "hedorah",
+    "source_mod": "https://steamcommunity.com/sharedfiles/filedetails/?id=3807095373",
+    "atlas_file": "research/references/tabletop-simulator/atlases/hedorahPU.jpg",
+    "atlas_sha256": "67a4a5834a84691d6323521d22c23a35598c454495ec60ef7b950c830839808c",
+    "grid": {
+      "columns": 4,
+      "rows": 2,
+      "row": 0,
+      "column": 1
+    },
+    "source_rect": [
+      820,
+      0,
+      1640,
+      827
+    ],
+    "rotation_corrected": false,
+    "source_native_pixels": [
+      820,
+      827
+    ],
+    "native_lossless_png": "assets/card-scans/atlas-cards/native/evo-hedorah-amorphous.png",
+    "derived_4k_webp": "assets/card-scans/atlas-cards/4k/evo-hedorah-amorphous.webp",
+    "derived_dimensions": [
+      3998,
+      4032
+    ],
+    "source_native_4k": false,
+    "fully_flat_card_face": true,
+    "ready_for_release": false,
+    "provenance": "Publicly hosted community TTS tabletop-game scan. Rights for public reproduction not established.",
+    "visual_qa": "PENDING"
+  },
+  {
+    "id": "evo-hedorah-cat-eyes",
+    "name": "Cat Eyes",
+    "deck": "evolution",
+    "card_type": "permanent",
+    "cost": null,
+    "monster": "hedorah",
+    "source_mod": "https://steamcommunity.com/sharedfiles/filedetails/?id=3807095373",
+    "atlas_file": "research/references/tabletop-simulator/atlases/hedorahPU.jpg",
+    "atlas_sha256": "67a4a5834a84691d6323521d22c23a35598c454495ec60ef7b950c830839808c",
+    "grid": {
+      "columns": 4,
+      "rows": 2,
+      "row": 0,
+      "column": 0
+    },
+    "source_rect": [
+      0,
+      0,
+      820,
+      827
+    ],
+    "rotation_corrected": false,
+    "source_native_pixels": [
+      820,
+      827
+    ],
+    "native_lossless_png": "assets/card-scans/atlas-cards/native/evo-hedorah-cat-eyes.png",
+    "derived_4k_webp": "assets/card-scans/atlas-cards/4k/evo-hedorah-cat-eyes.webp",
+    "derived_dimensions": [
+      3998,
+      4032
+    ],
+    "source_native_4k": false,
+    "fully_flat_card_face": true,
+    "ready_for_release": false,
+    "provenance": "Publicly hosted community TTS tabletop-game scan. Rights for public reproduction not established.",
+    "visual_qa": "PENDING"
+  },
+  {
+    "id": "evo-hedorah-filth-eater",
+    "name": "Filth Eater",
+    "deck": "evolution",
+    "card_type": "permanent",
+    "cost": null,
+    "monster": "hedorah",
+    "source_mod": "https://steamcommunity.com/sharedfiles/filedetails/?id=3807095373",
+    "atlas_file": "research/references/tabletop-simulator/atlases/hedorahPU.jpg",
+    "atlas_sha256": "67a4a5834a84691d6323521d22c23a35598c454495ec60ef7b950c830839808c",
+    "grid": {
+      "columns": 4,
+      "rows": 2,
+      "row": 0,
+      "column": 3
+    },
+    "source_rect": [
+      2460,
+      0,
+      3280,
+      827
+    ],
+    "rotation_corrected": false,
+    "source_native_pixels": [
+      820,
+      827
+    ],
+    "native_lossless_png": "assets/card-scans/atlas-cards/native/evo-hedorah-filth-eater.png",
+    "derived_4k_webp": "assets/card-scans/atlas-cards/4k/evo-hedorah-filth-eater.webp",
+    "derived_dimensions": [
+      3998,
+      4032
+    ],
+    "source_native_4k": false,
+    "fully_flat_card_face": true,
+    "ready_for_release": false,
+    "provenance": "Publicly hosted community TTS tabletop-game scan. Rights for public reproduction not established.",
+    "visual_qa": "PENDING"
+  },
+  {
+    "id": "evo-hedorah-flooded-streets",
+    "name": "Flooded Streets",
+    "deck": "evolution",
+    "card_type": "permanent",
+    "cost": null,
+    "monster": "hedorah",
+    "source_mod": "https://steamcommunity.com/sharedfiles/filedetails/?id=3807095373",
+    "atlas_file": "research/references/tabletop-simulator/atlases/hedorahPU.jpg",
+    "atlas_sha256": "67a4a5834a84691d6323521d22c23a35598c454495ec60ef7b950c830839808c",
+    "grid": {
+      "columns": 4,
+      "rows": 2,
+      "row": 1,
+      "column": 2
+    },
+    "source_rect": [
+      1640,
+      827,
+      2460,
+      1654
+    ],
+    "rotation_corrected": false,
+    "source_native_pixels": [
+      820,
+      827
+    ],
+    "native_lossless_png": "assets/card-scans/atlas-cards/native/evo-hedorah-flooded-streets.png",
+    "derived_4k_webp": "assets/card-scans/atlas-cards/4k/evo-hedorah-flooded-streets.webp",
+    "derived_dimensions": [
+      3998,
+      4032
+    ],
+    "source_native_4k": false,
+    "fully_flat_card_face": true,
+    "ready_for_release": false,
+    "provenance": "Publicly hosted community TTS tabletop-game scan. Rights for public reproduction not established.",
+    "visual_qa": "PENDING"
+  },
+  {
+    "id": "evo-hedorah-from-orion",
+    "name": "From Orion",
+    "deck": "evolution",
+    "card_type": "temporary",
+    "cost": null,
+    "monster": "hedorah",
+    "source_mod": "https://steamcommunity.com/sharedfiles/filedetails/?id=3807095373",
+    "atlas_file": "research/references/tabletop-simulator/atlases/hedorahPU.jpg",
+    "atlas_sha256": "67a4a5834a84691d6323521d22c23a35598c454495ec60ef7b950c830839808c",
+    "grid": {
+      "columns": 4,
+      "rows": 2,
+      "row": 1,
+      "column": 1
+    },
+    "source_rect": [
+      820,
+      827,
+      1640,
+      1654
+    ],
+    "rotation_corrected": false,
+    "source_native_pixels": [
+      820,
+      827
+    ],
+    "native_lossless_png": "assets/card-scans/atlas-cards/native/evo-hedorah-from-orion.png",
+    "derived_4k_webp": "assets/card-scans/atlas-cards/4k/evo-hedorah-from-orion.webp",
+    "derived_dimensions": [
+      3998,
+      4032
+    ],
+    "source_native_4k": false,
+    "fully_flat_card_face": true,
+    "ready_for_release": false,
+    "provenance": "Publicly hosted community TTS tabletop-game scan. Rights for public reproduction not established.",
+    "visual_qa": "PENDING"
+  },
+  {
+    "id": "evo-hedorah-pollution-spray",
+    "name": "Pollution Spray",
+    "deck": "evolution",
+    "card_type": "permanent",
+    "cost": null,
+    "monster": "hedorah",
+    "source_mod": "https://steamcommunity.com/sharedfiles/filedetails/?id=3807095373",
+    "atlas_file": "research/references/tabletop-simulator/atlases/hedorahPU.jpg",
+    "atlas_sha256": "67a4a5834a84691d6323521d22c23a35598c454495ec60ef7b950c830839808c",
+    "grid": {
+      "columns": 4,
+      "rows": 2,
+      "row": 0,
+      "column": 2
+    },
+    "source_rect": [
+      1640,
+      0,
+      2460,
+      827
+    ],
+    "rotation_corrected": false,
+    "source_native_pixels": [
+      820,
+      827
+    ],
+    "native_lossless_png": "assets/card-scans/atlas-cards/native/evo-hedorah-pollution-spray.png",
+    "derived_4k_webp": "assets/card-scans/atlas-cards/4k/evo-hedorah-pollution-spray.webp",
+    "derived_dimensions": [
+      3998,
+      4032
+    ],
+    "source_native_4k": false,
+    "fully_flat_card_face": true,
+    "ready_for_release": false,
+    "provenance": "Publicly hosted community TTS tabletop-game scan. Rights for public reproduction not established.",
+    "visual_qa": "PENDING"
+  },
+  {
+    "id": "evo-hedorah-sludge",
+    "name": "Sludge",
+    "deck": "evolution",
+    "card_type": "temporary",
+    "cost": null,
+    "monster": "hedorah",
+    "source_mod": "https://steamcommunity.com/sharedfiles/filedetails/?id=3807095373",
+    "atlas_file": "research/references/tabletop-simulator/atlases/hedorahPU.jpg",
+    "atlas_sha256": "67a4a5834a84691d6323521d22c23a35598c454495ec60ef7b950c830839808c",
+    "grid": {
+      "columns": 4,
+      "rows": 2,
+      "row": 1,
+      "column": 0
+    },
+    "source_rect": [
+      0,
+      827,
+      820,
+      1654
+    ],
+    "rotation_corrected": false,
+    "source_native_pixels": [
+      820,
+      827
+    ],
+    "native_lossless_png": "assets/card-scans/atlas-cards/native/evo-hedorah-sludge.png",
+    "derived_4k_webp": "assets/card-scans/atlas-cards/4k/evo-hedorah-sludge.webp",
+    "derived_dimensions": [
+      3998,
+      4032
+    ],
+    "source_native_4k": false,
+    "fully_flat_card_face": true,
+    "ready_for_release": false,
+    "provenance": "Publicly hosted community TTS tabletop-game scan. Rights for public reproduction not established.",
+    "visual_qa": "PENDING"
+  },
+  {
+    "id": "evo-hedorah-wires-in-the-city",
+    "name": "Wires in the City",
+    "deck": "evolution",
+    "card_type": "temporary",
+    "cost": null,
+    "monster": "hedorah",
+    "source_mod": "https://steamcommunity.com/sharedfiles/filedetails/?id=3807095373",
+    "atlas_file": "research/references/tabletop-simulator/atlases/hedorahPU.jpg",
+    "atlas_sha256": "67a4a5834a84691d6323521d22c23a35598c454495ec60ef7b950c830839808c",
+    "grid": {
+      "columns": 4,
+      "rows": 2,
+      "row": 1,
+      "column": 3
+    },
+    "source_rect": [
+      2460,
+      827,
+      3280,
+      1654
+    ],
+    "rotation_corrected": false,
+    "source_native_pixels": [
+      820,
+      827
+    ],
+    "native_lossless_png": "assets/card-scans/atlas-cards/native/evo-hedorah-wires-in-the-city.png",
+    "derived_4k_webp": "assets/card-scans/atlas-cards/4k/evo-hedorah-wires-in-the-city.webp",
+    "derived_dimensions": [
+      3998,
+      4032
+    ],
+    "source_native_4k": false,
+    "fully_flat_card_face": true,
+    "ready_for_release": false,
+    "provenance": "Publicly hosted community TTS tabletop-game scan. Rights for public reproduction not established.",
+    "visual_qa": "PENDING"
+  },
+  {
+    "id": "evo-mechagodzilla-absolute-zero-cannon",
+    "name": "Absolute Zero Cannon",
+    "deck": "evolution",
+    "card_type": "permanent",
+    "cost": null,
+    "monster": "mechagodzilla",
+    "source_mod": "https://steamcommunity.com/sharedfiles/filedetails/?id=3807095373",
+    "atlas_file": "research/references/tabletop-simulator/atlases/mechaPU.jpg",
+    "atlas_sha256": "1813d831ce78d27f85526f09962afd67c2038baffb2d1abcd18326473d2a9129",
+    "grid": {
+      "columns": 4,
+      "rows": 2,
+      "row": 0,
+      "column": 0
+    },
+    "source_rect": [
+      0,
+      0,
+      820,
+      827
+    ],
+    "rotation_corrected": false,
+    "source_native_pixels": [
+      820,
+      827
+    ],
+    "native_lossless_png": "assets/card-scans/atlas-cards/native/evo-mechagodzilla-absolute-zero-cannon.png",
+    "derived_4k_webp": "assets/card-scans/atlas-cards/4k/evo-mechagodzilla-absolute-zero-cannon.webp",
+    "derived_dimensions": [
+      3998,
+      4032
+    ],
+    "source_native_4k": false,
+    "fully_flat_card_face": true,
+    "ready_for_release": false,
+    "provenance": "Publicly hosted community TTS tabletop-game scan. Rights for public reproduction not established.",
+    "visual_qa": "PENDING"
+  },
+  {
+    "id": "evo-mechagodzilla-airlift",
+    "name": "Airlift",
+    "deck": "evolution",
+    "card_type": "temporary",
+    "cost": null,
+    "monster": "mechagodzilla",
+    "source_mod": "https://steamcommunity.com/sharedfiles/filedetails/?id=3807095373",
+    "atlas_file": "research/references/tabletop-simulator/atlases/mechaPU.jpg",
+    "atlas_sha256": "1813d831ce78d27f85526f09962afd67c2038baffb2d1abcd18326473d2a9129",
+    "grid": {
+      "columns": 4,
+      "rows": 2,
+      "row": 1,
+      "column": 1
+    },
+    "source_rect": [
+      820,
+      827,
+      1640,
+      1654
+    ],
+    "rotation_corrected": false,
+    "source_native_pixels": [
+      820,
+      827
+    ],
+    "native_lossless_png": "assets/card-scans/atlas-cards/native/evo-mechagodzilla-airlift.png",
+    "derived_4k_webp": "assets/card-scans/atlas-cards/4k/evo-mechagodzilla-airlift.webp",
+    "derived_dimensions": [
+      3998,
+      4032
+    ],
+    "source_native_4k": false,
+    "fully_flat_card_face": true,
+    "ready_for_release": false,
+    "provenance": "Publicly hosted community TTS tabletop-game scan. Rights for public reproduction not established.",
+    "visual_qa": "PENDING"
+  },
+  {
+    "id": "evo-mechagodzilla-built-for-defense",
+    "name": "Built for Defense",
+    "deck": "evolution",
+    "card_type": "permanent",
+    "cost": null,
+    "monster": "mechagodzilla",
+    "source_mod": "https://steamcommunity.com/sharedfiles/filedetails/?id=3807095373",
+    "atlas_file": "research/references/tabletop-simulator/atlases/mechaPU.jpg",
+    "atlas_sha256": "1813d831ce78d27f85526f09962afd67c2038baffb2d1abcd18326473d2a9129",
+    "grid": {
+      "columns": 4,
+      "rows": 2,
+      "row": 1,
+      "column": 2
+    },
+    "source_rect": [
+      1640,
+      827,
+      2460,
+      1654
+    ],
+    "rotation_corrected": false,
+    "source_native_pixels": [
+      820,
+      827
+    ],
+    "native_lossless_png": "assets/card-scans/atlas-cards/native/evo-mechagodzilla-built-for-defense.png",
+    "derived_4k_webp": "assets/card-scans/atlas-cards/4k/evo-mechagodzilla-built-for-defense.webp",
+    "derived_dimensions": [
+      3998,
+      4032
+    ],
+    "source_native_4k": false,
+    "fully_flat_card_face": true,
+    "ready_for_release": false,
+    "provenance": "Publicly hosted community TTS tabletop-game scan. Rights for public reproduction not established.",
+    "visual_qa": "PENDING"
+  },
+  {
+    "id": "evo-mechagodzilla-doesn-t-need-to-hide",
+    "name": "Doesn't Need to Hide",
+    "deck": "evolution",
+    "card_type": "temporary",
+    "cost": null,
+    "monster": "mechagodzilla",
+    "source_mod": "https://steamcommunity.com/sharedfiles/filedetails/?id=3807095373",
+    "atlas_file": "research/references/tabletop-simulator/atlases/mechaPU.jpg",
+    "atlas_sha256": "1813d831ce78d27f85526f09962afd67c2038baffb2d1abcd18326473d2a9129",
+    "grid": {
+      "columns": 4,
+      "rows": 2,
+      "row": 1,
+      "column": 3
+    },
+    "source_rect": [
+      2460,
+      827,
+      3280,
+      1654
+    ],
+    "rotation_corrected": false,
+    "source_native_pixels": [
+      820,
+      827
+    ],
+    "native_lossless_png": "assets/card-scans/atlas-cards/native/evo-mechagodzilla-doesn-t-need-to-hide.png",
+    "derived_4k_webp": "assets/card-scans/atlas-cards/4k/evo-mechagodzilla-doesn-t-need-to-hide.webp",
+    "derived_dimensions": [
+      3998,
+      4032
+    ],
+    "source_native_4k": false,
+    "fully_flat_card_face": true,
+    "ready_for_release": false,
+    "provenance": "Publicly hosted community TTS tabletop-game scan. Rights for public reproduction not established.",
+    "visual_qa": "PENDING"
+  },
+  {
+    "id": "evo-mechagodzilla-heavily-armed",
+    "name": "Heavily Armed",
+    "deck": "evolution",
+    "card_type": "temporary",
+    "cost": null,
+    "monster": "mechagodzilla",
+    "source_mod": "https://steamcommunity.com/sharedfiles/filedetails/?id=3807095373",
+    "atlas_file": "research/references/tabletop-simulator/atlases/mechaPU.jpg",
+    "atlas_sha256": "1813d831ce78d27f85526f09962afd67c2038baffb2d1abcd18326473d2a9129",
+    "grid": {
+      "columns": 4,
+      "rows": 2,
+      "row": 1,
+      "column": 0
+    },
+    "source_rect": [
+      0,
+      827,
+      820,
+      1654
+    ],
+    "rotation_corrected": false,
+    "source_native_pixels": [
+      820,
+      827
+    ],
+    "native_lossless_png": "assets/card-scans/atlas-cards/native/evo-mechagodzilla-heavily-armed.png",
+    "derived_4k_webp": "assets/card-scans/atlas-cards/4k/evo-mechagodzilla-heavily-armed.webp",
+    "derived_dimensions": [
+      3998,
+      4032
+    ],
+    "source_native_4k": false,
+    "fully_flat_card_face": true,
+    "ready_for_release": false,
+    "provenance": "Publicly hosted community TTS tabletop-game scan. Rights for public reproduction not established.",
+    "visual_qa": "PENDING"
+  },
+  {
+    "id": "evo-mechagodzilla-internal-reactor",
+    "name": "Internal Reactor",
+    "deck": "evolution",
+    "card_type": "permanent",
+    "cost": null,
+    "monster": "mechagodzilla",
+    "source_mod": "https://steamcommunity.com/sharedfiles/filedetails/?id=3807095373",
+    "atlas_file": "research/references/tabletop-simulator/atlases/mechaPU.jpg",
+    "atlas_sha256": "1813d831ce78d27f85526f09962afd67c2038baffb2d1abcd18326473d2a9129",
+    "grid": {
+      "columns": 4,
+      "rows": 2,
+      "row": 0,
+      "column": 3
+    },
+    "source_rect": [
+      2460,
+      0,
+      3280,
+      827
+    ],
+    "rotation_corrected": false,
+    "source_native_pixels": [
+      820,
+      827
+    ],
+    "native_lossless_png": "assets/card-scans/atlas-cards/native/evo-mechagodzilla-internal-reactor.png",
+    "derived_4k_webp": "assets/card-scans/atlas-cards/4k/evo-mechagodzilla-internal-reactor.webp",
+    "derived_dimensions": [
+      3998,
+      4032
+    ],
+    "source_native_4k": false,
+    "fully_flat_card_face": true,
+    "ready_for_release": false,
+    "provenance": "Publicly hosted community TTS tabletop-game scan. Rights for public reproduction not established.",
+    "visual_qa": "PENDING"
+  },
+  {
+    "id": "evo-mechagodzilla-rail-guns",
+    "name": "Rail Guns",
+    "deck": "evolution",
+    "card_type": "permanent",
+    "cost": null,
+    "monster": "mechagodzilla",
+    "source_mod": "https://steamcommunity.com/sharedfiles/filedetails/?id=3807095373",
+    "atlas_file": "research/references/tabletop-simulator/atlases/mechaPU.jpg",
+    "atlas_sha256": "1813d831ce78d27f85526f09962afd67c2038baffb2d1abcd18326473d2a9129",
+    "grid": {
+      "columns": 4,
+      "rows": 2,
+      "row": 0,
+      "column": 2
+    },
+    "source_rect": [
+      1640,
+      0,
+      2460,
+      827
+    ],
+    "rotation_corrected": false,
+    "source_native_pixels": [
+      820,
+      827
+    ],
+    "native_lossless_png": "assets/card-scans/atlas-cards/native/evo-mechagodzilla-rail-guns.png",
+    "derived_4k_webp": "assets/card-scans/atlas-cards/4k/evo-mechagodzilla-rail-guns.webp",
+    "derived_dimensions": [
+      3998,
+      4032
+    ],
+    "source_native_4k": false,
+    "fully_flat_card_face": true,
+    "ready_for_release": false,
+    "provenance": "Publicly hosted community TTS tabletop-game scan. Rights for public reproduction not established.",
+    "visual_qa": "PENDING"
+  },
+  {
+    "id": "evo-mechagodzilla-twin-masers",
+    "name": "Twin Masers",
+    "deck": "evolution",
+    "card_type": "permanent",
+    "cost": null,
+    "monster": "mechagodzilla",
+    "source_mod": "https://steamcommunity.com/sharedfiles/filedetails/?id=3807095373",
+    "atlas_file": "research/references/tabletop-simulator/atlases/mechaPU.jpg",
+    "atlas_sha256": "1813d831ce78d27f85526f09962afd67c2038baffb2d1abcd18326473d2a9129",
+    "grid": {
+      "columns": 4,
+      "rows": 2,
+      "row": 0,
+      "column": 1
+    },
+    "source_rect": [
+      820,
+      0,
+      1640,
+      827
+    ],
+    "rotation_corrected": false,
+    "source_native_pixels": [
+      820,
+      827
+    ],
+    "native_lossless_png": "assets/card-scans/atlas-cards/native/evo-mechagodzilla-twin-masers.png",
+    "derived_4k_webp": "assets/card-scans/atlas-cards/4k/evo-mechagodzilla-twin-masers.webp",
+    "derived_dimensions": [
+      3998,
+      4032
+    ],
+    "source_native_4k": false,
+    "fully_flat_card_face": true,
+    "ready_for_release": false,
+    "provenance": "Publicly hosted community TTS tabletop-game scan. Rights for public reproduction not established.",
+    "visual_qa": "PENDING"
+  },
+  {
+    "id": "evo-mothra-caterpillar-form",
+    "name": "Caterpillar Form",
+    "deck": "evolution",
+    "card_type": "permanent",
+    "cost": null,
+    "monster": "mothra",
+    "source_mod": "https://steamcommunity.com/sharedfiles/filedetails/?id=3807095373",
+    "atlas_file": "research/references/tabletop-simulator/atlases/mothraPU.jpg",
+    "atlas_sha256": "174b7fce0d72573d547f56e63b81d70d711269806e8c220cdbb8878be14a4c03",
+    "grid": {
+      "columns": 4,
+      "rows": 2,
+      "row": 0,
+      "column": 3
+    },
+    "source_rect": [
+      2460,
+      0,
+      3280,
+      827
+    ],
+    "rotation_corrected": false,
+    "source_native_pixels": [
+      820,
+      827
+    ],
+    "native_lossless_png": "assets/card-scans/atlas-cards/native/evo-mothra-caterpillar-form.png",
+    "derived_4k_webp": "assets/card-scans/atlas-cards/4k/evo-mothra-caterpillar-form.webp",
+    "derived_dimensions": [
+      3998,
+      4032
+    ],
+    "source_native_4k": false,
+    "fully_flat_card_face": true,
+    "ready_for_release": false,
+    "provenance": "Publicly hosted community TTS tabletop-game scan. Rights for public reproduction not established.",
+    "visual_qa": "PENDING"
+  },
+  {
+    "id": "evo-mothra-defender",
+    "name": "Defender",
+    "deck": "evolution",
+    "card_type": "temporary",
+    "cost": null,
+    "monster": "mothra",
+    "source_mod": "https://steamcommunity.com/sharedfiles/filedetails/?id=3807095373",
+    "atlas_file": "research/references/tabletop-simulator/atlases/mothraPU.jpg",
+    "atlas_sha256": "174b7fce0d72573d547f56e63b81d70d711269806e8c220cdbb8878be14a4c03",
+    "grid": {
+      "columns": 4,
+      "rows": 2,
+      "row": 1,
+      "column": 2
+    },
+    "source_rect": [
+      1640,
+      827,
+      2460,
+      1654
+    ],
+    "rotation_corrected": false,
+    "source_native_pixels": [
+      820,
+      827
+    ],
+    "native_lossless_png": "assets/card-scans/atlas-cards/native/evo-mothra-defender.png",
+    "derived_4k_webp": "assets/card-scans/atlas-cards/4k/evo-mothra-defender.webp",
+    "derived_dimensions": [
+      3998,
+      4032
+    ],
+    "source_native_4k": false,
+    "fully_flat_card_face": true,
+    "ready_for_release": false,
+    "provenance": "Publicly hosted community TTS tabletop-game scan. Rights for public reproduction not established.",
+    "visual_qa": "PENDING"
+  },
+  {
+    "id": "evo-mothra-energy-beams",
+    "name": "Energy Beams",
+    "deck": "evolution",
+    "card_type": "permanent",
+    "cost": null,
+    "monster": "mothra",
+    "source_mod": "https://steamcommunity.com/sharedfiles/filedetails/?id=3807095373",
+    "atlas_file": "research/references/tabletop-simulator/atlases/mothraPU.jpg",
+    "atlas_sha256": "174b7fce0d72573d547f56e63b81d70d711269806e8c220cdbb8878be14a4c03",
+    "grid": {
+      "columns": 4,
+      "rows": 2,
+      "row": 0,
+      "column": 1
+    },
+    "source_rect": [
+      820,
+      0,
+      1640,
+      827
+    ],
+    "rotation_corrected": false,
+    "source_native_pixels": [
+      820,
+      827
+    ],
+    "native_lossless_png": "assets/card-scans/atlas-cards/native/evo-mothra-energy-beams.png",
+    "derived_4k_webp": "assets/card-scans/atlas-cards/4k/evo-mothra-energy-beams.webp",
+    "derived_dimensions": [
+      3998,
+      4032
+    ],
+    "source_native_4k": false,
+    "fully_flat_card_face": true,
+    "ready_for_release": false,
+    "provenance": "Publicly hosted community TTS tabletop-game scan. Rights for public reproduction not established.",
+    "visual_qa": "PENDING"
+  },
+  {
+    "id": "evo-mothra-moth-wings",
+    "name": "Moth Wings",
+    "deck": "evolution",
+    "card_type": "permanent",
+    "cost": null,
+    "monster": "mothra",
+    "source_mod": "https://steamcommunity.com/sharedfiles/filedetails/?id=3807095373",
+    "atlas_file": "research/references/tabletop-simulator/atlases/mothraPU.jpg",
+    "atlas_sha256": "174b7fce0d72573d547f56e63b81d70d711269806e8c220cdbb8878be14a4c03",
+    "grid": {
+      "columns": 4,
+      "rows": 2,
+      "row": 0,
+      "column": 2
+    },
+    "source_rect": [
+      1640,
+      0,
+      2460,
+      827
+    ],
+    "rotation_corrected": false,
+    "source_native_pixels": [
+      820,
+      827
+    ],
+    "native_lossless_png": "assets/card-scans/atlas-cards/native/evo-mothra-moth-wings.png",
+    "derived_4k_webp": "assets/card-scans/atlas-cards/4k/evo-mothra-moth-wings.webp",
+    "derived_dimensions": [
+      3998,
+      4032
+    ],
+    "source_native_4k": false,
+    "fully_flat_card_face": true,
+    "ready_for_release": false,
+    "provenance": "Publicly hosted community TTS tabletop-game scan. Rights for public reproduction not established.",
+    "visual_qa": "PENDING"
+  },
+  {
+    "id": "evo-mothra-night-flight",
+    "name": "Night Flight",
+    "deck": "evolution",
+    "card_type": "temporary",
+    "cost": null,
+    "monster": "mothra",
+    "source_mod": "https://steamcommunity.com/sharedfiles/filedetails/?id=3807095373",
+    "atlas_file": "research/references/tabletop-simulator/atlases/mothraPU.jpg",
+    "atlas_sha256": "174b7fce0d72573d547f56e63b81d70d711269806e8c220cdbb8878be14a4c03",
+    "grid": {
+      "columns": 4,
+      "rows": 2,
+      "row": 1,
+      "column": 3
+    },
+    "source_rect": [
+      2460,
+      827,
+      3280,
+      1654
+    ],
+    "rotation_corrected": false,
+    "source_native_pixels": [
+      820,
+      827
+    ],
+    "native_lossless_png": "assets/card-scans/atlas-cards/native/evo-mothra-night-flight.png",
+    "derived_4k_webp": "assets/card-scans/atlas-cards/4k/evo-mothra-night-flight.webp",
+    "derived_dimensions": [
+      3998,
+      4032
+    ],
+    "source_native_4k": false,
+    "fully_flat_card_face": true,
+    "ready_for_release": false,
+    "provenance": "Publicly hosted community TTS tabletop-game scan. Rights for public reproduction not established.",
+    "visual_qa": "PENDING"
+  },
+  {
+    "id": "evo-mothra-rebirth",
+    "name": "Rebirth",
+    "deck": "evolution",
+    "card_type": "temporary",
+    "cost": null,
+    "monster": "mothra",
+    "source_mod": "https://steamcommunity.com/sharedfiles/filedetails/?id=3807095373",
+    "atlas_file": "research/references/tabletop-simulator/atlases/mothraPU.jpg",
+    "atlas_sha256": "174b7fce0d72573d547f56e63b81d70d711269806e8c220cdbb8878be14a4c03",
+    "grid": {
+      "columns": 4,
+      "rows": 2,
+      "row": 1,
+      "column": 0
+    },
+    "source_rect": [
+      0,
+      827,
+      820,
+      1654
+    ],
+    "rotation_corrected": false,
+    "source_native_pixels": [
+      820,
+      827
+    ],
+    "native_lossless_png": "assets/card-scans/atlas-cards/native/evo-mothra-rebirth.png",
+    "derived_4k_webp": "assets/card-scans/atlas-cards/4k/evo-mothra-rebirth.webp",
+    "derived_dimensions": [
+      3998,
+      4032
+    ],
+    "source_native_4k": false,
+    "fully_flat_card_face": true,
+    "ready_for_release": false,
+    "provenance": "Publicly hosted community TTS tabletop-game scan. Rights for public reproduction not established.",
+    "visual_qa": "PENDING"
+  },
+  {
+    "id": "evo-mothra-rescue-priestess",
+    "name": "Rescue Priestess",
+    "deck": "evolution",
+    "card_type": "temporary",
+    "cost": null,
+    "monster": "mothra",
+    "source_mod": "https://steamcommunity.com/sharedfiles/filedetails/?id=3807095373",
+    "atlas_file": "research/references/tabletop-simulator/atlases/mothraPU.jpg",
+    "atlas_sha256": "174b7fce0d72573d547f56e63b81d70d711269806e8c220cdbb8878be14a4c03",
+    "grid": {
+      "columns": 4,
+      "rows": 2,
+      "row": 1,
+      "column": 1
+    },
+    "source_rect": [
+      820,
+      827,
+      1640,
+      1654
+    ],
+    "rotation_corrected": false,
+    "source_native_pixels": [
+      820,
+      827
+    ],
+    "native_lossless_png": "assets/card-scans/atlas-cards/native/evo-mothra-rescue-priestess.png",
+    "derived_4k_webp": "assets/card-scans/atlas-cards/4k/evo-mothra-rescue-priestess.webp",
+    "derived_dimensions": [
+      3998,
+      4032
+    ],
+    "source_native_4k": false,
+    "fully_flat_card_face": true,
+    "ready_for_release": false,
+    "provenance": "Publicly hosted community TTS tabletop-game scan. Rights for public reproduction not established.",
+    "visual_qa": "PENDING"
+  },
+  {
+    "id": "evo-mothra-shobijin",
+    "name": "Shobijin",
+    "deck": "evolution",
+    "card_type": "permanent",
+    "cost": null,
+    "monster": "mothra",
+    "source_mod": "https://steamcommunity.com/sharedfiles/filedetails/?id=3807095373",
+    "atlas_file": "research/references/tabletop-simulator/atlases/mothraPU.jpg",
+    "atlas_sha256": "174b7fce0d72573d547f56e63b81d70d711269806e8c220cdbb8878be14a4c03",
+    "grid": {
+      "columns": 4,
+      "rows": 2,
+      "row": 0,
+      "column": 0
+    },
+    "source_rect": [
+      0,
+      0,
+      820,
+      827
+    ],
+    "rotation_corrected": false,
+    "source_native_pixels": [
+      820,
+      827
+    ],
+    "native_lossless_png": "assets/card-scans/atlas-cards/native/evo-mothra-shobijin.png",
+    "derived_4k_webp": "assets/card-scans/atlas-cards/4k/evo-mothra-shobijin.webp",
+    "derived_dimensions": [
+      3998,
+      4032
+    ],
+    "source_native_4k": false,
+    "fully_flat_card_face": true,
+    "ready_for_release": false,
+    "provenance": "Publicly hosted community TTS tabletop-game scan. Rights for public reproduction not established.",
+    "visual_qa": "PENDING"
+  },
+  {
+    "id": "evo-rodan-high-altitude",
+    "name": "High Altitude",
+    "deck": "evolution",
+    "card_type": "permanent",
+    "cost": null,
+    "monster": "rodan",
+    "source_mod": "https://steamcommunity.com/sharedfiles/filedetails/?id=3807095373",
+    "atlas_file": "research/references/tabletop-simulator/atlases/rodanPU.jpg",
+    "atlas_sha256": "b160b40298103ad7d64424ca3b6643aa13e97125bb84a1a1d1d4ff00cd653b80",
+    "grid": {
+      "columns": 4,
+      "rows": 2,
+      "row": 0,
+      "column": 3
+    },
+    "source_rect": [
+      2460,
+      0,
+      3280,
+      827
+    ],
+    "rotation_corrected": false,
+    "source_native_pixels": [
+      820,
+      827
+    ],
+    "native_lossless_png": "assets/card-scans/atlas-cards/native/evo-rodan-high-altitude.png",
+    "derived_4k_webp": "assets/card-scans/atlas-cards/4k/evo-rodan-high-altitude.webp",
+    "derived_dimensions": [
+      3998,
+      4032
+    ],
+    "source_native_4k": false,
+    "fully_flat_card_face": true,
+    "ready_for_release": false,
+    "provenance": "Publicly hosted community TTS tabletop-game scan. Rights for public reproduction not established.",
+    "visual_qa": "PENDING"
+  },
+  {
+    "id": "evo-rodan-opportunist",
+    "name": "Opportunist",
+    "deck": "evolution",
+    "card_type": "temporary",
+    "cost": null,
+    "monster": "rodan",
+    "source_mod": "https://steamcommunity.com/sharedfiles/filedetails/?id=3807095373",
+    "atlas_file": "research/references/tabletop-simulator/atlases/rodanPU.jpg",
+    "atlas_sha256": "b160b40298103ad7d64424ca3b6643aa13e97125bb84a1a1d1d4ff00cd653b80",
+    "grid": {
+      "columns": 4,
+      "rows": 2,
+      "row": 1,
+      "column": 1
+    },
+    "source_rect": [
+      820,
+      827,
+      1640,
+      1654
+    ],
+    "rotation_corrected": false,
+    "source_native_pixels": [
+      820,
+      827
+    ],
+    "native_lossless_png": "assets/card-scans/atlas-cards/native/evo-rodan-opportunist.png",
+    "derived_4k_webp": "assets/card-scans/atlas-cards/4k/evo-rodan-opportunist.webp",
+    "derived_dimensions": [
+      3998,
+      4032
+    ],
+    "source_native_4k": false,
+    "fully_flat_card_face": true,
+    "ready_for_release": false,
+    "provenance": "Publicly hosted community TTS tabletop-game scan. Rights for public reproduction not established.",
+    "visual_qa": "PENDING"
+  },
+  {
+    "id": "evo-rodan-pteranodon-wings",
+    "name": "Pteranodon Wings",
+    "deck": "evolution",
+    "card_type": "permanent",
+    "cost": null,
+    "monster": "rodan",
+    "source_mod": "https://steamcommunity.com/sharedfiles/filedetails/?id=3807095373",
+    "atlas_file": "research/references/tabletop-simulator/atlases/rodanPU.jpg",
+    "atlas_sha256": "b160b40298103ad7d64424ca3b6643aa13e97125bb84a1a1d1d4ff00cd653b80",
+    "grid": {
+      "columns": 4,
+      "rows": 2,
+      "row": 0,
+      "column": 2
+    },
+    "source_rect": [
+      1640,
+      0,
+      2460,
+      827
+    ],
+    "rotation_corrected": false,
+    "source_native_pixels": [
+      820,
+      827
+    ],
+    "native_lossless_png": "assets/card-scans/atlas-cards/native/evo-rodan-pteranodon-wings.png",
+    "derived_4k_webp": "assets/card-scans/atlas-cards/4k/evo-rodan-pteranodon-wings.webp",
+    "derived_dimensions": [
+      3998,
+      4032
+    ],
+    "source_native_4k": false,
+    "fully_flat_card_face": true,
+    "ready_for_release": false,
+    "provenance": "Publicly hosted community TTS tabletop-game scan. Rights for public reproduction not established.",
+    "visual_qa": "PENDING"
+  },
+  {
+    "id": "evo-rodan-rodan-shriek",
+    "name": "Rodan Shriek",
+    "deck": "evolution",
+    "card_type": "permanent",
+    "cost": null,
+    "monster": "rodan",
+    "source_mod": "https://steamcommunity.com/sharedfiles/filedetails/?id=3807095373",
+    "atlas_file": "research/references/tabletop-simulator/atlases/rodanPU.jpg",
+    "atlas_sha256": "b160b40298103ad7d64424ca3b6643aa13e97125bb84a1a1d1d4ff00cd653b80",
+    "grid": {
+      "columns": 4,
+      "rows": 2,
+      "row": 0,
+      "column": 1
+    },
+    "source_rect": [
+      820,
+      0,
+      1640,
+      827
+    ],
+    "rotation_corrected": false,
+    "source_native_pixels": [
+      820,
+      827
+    ],
+    "native_lossless_png": "assets/card-scans/atlas-cards/native/evo-rodan-rodan-shriek.png",
+    "derived_4k_webp": "assets/card-scans/atlas-cards/4k/evo-rodan-rodan-shriek.webp",
+    "derived_dimensions": [
+      3998,
+      4032
+    ],
+    "source_native_4k": false,
+    "fully_flat_card_face": true,
+    "ready_for_release": false,
+    "provenance": "Publicly hosted community TTS tabletop-game scan. Rights for public reproduction not established.",
+    "visual_qa": "PENDING"
+  },
+  {
+    "id": "evo-rodan-swoop",
+    "name": "Swoop",
+    "deck": "evolution",
+    "card_type": "temporary",
+    "cost": null,
+    "monster": "rodan",
+    "source_mod": "https://steamcommunity.com/sharedfiles/filedetails/?id=3807095373",
+    "atlas_file": "research/references/tabletop-simulator/atlases/rodanPU.jpg",
+    "atlas_sha256": "b160b40298103ad7d64424ca3b6643aa13e97125bb84a1a1d1d4ff00cd653b80",
+    "grid": {
+      "columns": 4,
+      "rows": 2,
+      "row": 1,
+      "column": 0
+    },
+    "source_rect": [
+      0,
+      827,
+      820,
+      1654
+    ],
+    "rotation_corrected": false,
+    "source_native_pixels": [
+      820,
+      827
+    ],
+    "native_lossless_png": "assets/card-scans/atlas-cards/native/evo-rodan-swoop.png",
+    "derived_4k_webp": "assets/card-scans/atlas-cards/4k/evo-rodan-swoop.webp",
+    "derived_dimensions": [
+      3998,
+      4032
+    ],
+    "source_native_4k": false,
+    "fully_flat_card_face": true,
+    "ready_for_release": false,
+    "provenance": "Publicly hosted community TTS tabletop-game scan. Rights for public reproduction not established.",
+    "visual_qa": "PENDING"
+  },
+  {
+    "id": "evo-rodan-unstoppable",
+    "name": "Unstoppable",
+    "deck": "evolution",
+    "card_type": "temporary",
+    "cost": null,
+    "monster": "rodan",
+    "source_mod": "https://steamcommunity.com/sharedfiles/filedetails/?id=3807095373",
+    "atlas_file": "research/references/tabletop-simulator/atlases/rodanPU.jpg",
+    "atlas_sha256": "b160b40298103ad7d64424ca3b6643aa13e97125bb84a1a1d1d4ff00cd653b80",
+    "grid": {
+      "columns": 4,
+      "rows": 2,
+      "row": 1,
+      "column": 3
+    },
+    "source_rect": [
+      2460,
+      827,
+      3280,
+      1654
+    ],
+    "rotation_corrected": false,
+    "source_native_pixels": [
+      820,
+      827
+    ],
+    "native_lossless_png": "assets/card-scans/atlas-cards/native/evo-rodan-unstoppable.png",
+    "derived_4k_webp": "assets/card-scans/atlas-cards/4k/evo-rodan-unstoppable.webp",
+    "derived_dimensions": [
+      3998,
+      4032
+    ],
+    "source_native_4k": false,
+    "fully_flat_card_face": true,
+    "ready_for_release": false,
+    "provenance": "Publicly hosted community TTS tabletop-game scan. Rights for public reproduction not established.",
+    "visual_qa": "PENDING"
+  },
+  {
+    "id": "evo-rodan-warm-blooded",
+    "name": "Warm-Blooded",
+    "deck": "evolution",
+    "card_type": "permanent",
+    "cost": null,
+    "monster": "rodan",
+    "source_mod": "https://steamcommunity.com/sharedfiles/filedetails/?id=3807095373",
+    "atlas_file": "research/references/tabletop-simulator/atlases/rodanPU.jpg",
+    "atlas_sha256": "b160b40298103ad7d64424ca3b6643aa13e97125bb84a1a1d1d4ff00cd653b80",
+    "grid": {
+      "columns": 4,
+      "rows": 2,
+      "row": 1,
+      "column": 2
+    },
+    "source_rect": [
+      1640,
+      827,
+      2460,
+      1654
+    ],
+    "rotation_corrected": false,
+    "source_native_pixels": [
+      820,
+      827
+    ],
+    "native_lossless_png": "assets/card-scans/atlas-cards/native/evo-rodan-warm-blooded.png",
+    "derived_4k_webp": "assets/card-scans/atlas-cards/4k/evo-rodan-warm-blooded.webp",
+    "derived_dimensions": [
+      3998,
+      4032
+    ],
+    "source_native_4k": false,
+    "fully_flat_card_face": true,
+    "ready_for_release": false,
+    "provenance": "Publicly hosted community TTS tabletop-game scan. Rights for public reproduction not established.",
+    "visual_qa": "PENDING"
+  },
+  {
+    "id": "evo-rodan-wing-thunderclap",
+    "name": "Wing Thunderclap",
+    "deck": "evolution",
+    "card_type": "permanent",
+    "cost": null,
+    "monster": "rodan",
+    "source_mod": "https://steamcommunity.com/sharedfiles/filedetails/?id=3807095373",
+    "atlas_file": "research/references/tabletop-simulator/atlases/rodanPU.jpg",
+    "atlas_sha256": "b160b40298103ad7d64424ca3b6643aa13e97125bb84a1a1d1d4ff00cd653b80",
+    "grid": {
+      "columns": 4,
+      "rows": 2,
+      "row": 0,
+      "column": 0
+    },
+    "source_rect": [
+      0,
+      0,
+      820,
+      827
+    ],
+    "rotation_corrected": false,
+    "source_native_pixels": [
+      820,
+      827
+    ],
+    "native_lossless_png": "assets/card-scans/atlas-cards/native/evo-rodan-wing-thunderclap.png",
+    "derived_4k_webp": "assets/card-scans/atlas-cards/4k/evo-rodan-wing-thunderclap.webp",
+    "derived_dimensions": [
+      3998,
+      4032
+    ],
+    "source_native_4k": false,
+    "fully_flat_card_face": true,
+    "ready_for_release": false,
+    "provenance": "Publicly hosted community TTS tabletop-game scan. Rights for public reproduction not established.",
+    "visual_qa": "PENDING"
+  }
+]

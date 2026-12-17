@@ -1,0 +1,540 @@
+/* Stage layout V2 — final authored layer after scene.css.
+   Layout only: no scene transformations, no gameplay state mutation.
+   4/8px rhythm, controls with 44px touch target and 18px icons.
+   The board remains the dominant surface, with three non-overlapping
+   HUD rows on narrow screens. */
+:root {
+  --ui-step: 4px;
+  --ui-gap: 8px;
+  --ui-control: 44px;
+  --ui-icon: 18px;
+}
+.quick-tools .control-glyph {
+  width: var(--ui-icon);
+  height: var(--ui-icon);
+  flex: none;
+  display: block;
+}
+.quick-tools .read-rulebook-link {
+  width: 138px;
+  min-width: 138px;
+  height: 44px;
+  padding: 4px 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  background: #dbb983;
+  color: #231b15;
+  border: 1px solid #f0d3a3;
+  border-radius: 10px;
+  font: 800 11px/1.2 system-ui, sans-serif;
+  text-decoration: none;
+  white-space: normal;
+}
+.quick-tools .read-rulebook-link:hover,
+.quick-tools .read-rulebook-link:focus-visible {
+  background: #f1d5aa;
+  outline: 2px solid #fff2d0;
+  outline-offset: 2px;
+}
+@media (max-width: 700px) {
+  .quick-tools .read-rulebook-link {
+    position: absolute;
+    right: 0;
+    top: 53px;
+  }
+}
+@media (max-width: 420px) {
+  .quick-tools .read-rulebook-link {
+    width: 115px;
+    min-width: 115px;
+    padding: 4px 5px;
+    font-size: 10px;
+  }
+}
+.quick-tools button {
+  border-radius: 10px;
+  border-color: #d0ac7c8a;
+}
+.quick-tools button[aria-expanded="true"] .control-glyph {
+  stroke: #251911;
+}
+.head-button {
+  border-radius: 10px;
+}
+.top {
+  border-bottom-color: #c9a16b2a;
+}
+.roster-rail {
+  top: 48px;
+  height: 52px;
+  padding: 3px;
+  border-radius: 11px;
+}
+.player-entry {
+  height: 44px;
+  padding: 5px 7px;
+  border-radius: 8px;
+  justify-content: center;
+  gap: 5px;
+}
+.player-entry.active {
+  box-shadow: inset 0 2px 0 #f3d0a4;
+}
+.quick-tools,
+.game-feedback {
+  top: 50px;
+}
+.feedback-list {
+  max-width: min(225px, calc(100vw - 70px));
+}
+.camera-tools {
+  top: 151px;
+}
+.view-controls,
+.market-quick,
+.feedback-log-panel {
+  top: 101px;
+}
+.card-peek {
+  width: min(325px, calc(100vw - 20px));
+  max-height: min(46dvh, 326px);
+  bottom: calc(82px + env(safe-area-inset-bottom));
+  padding: 10px;
+  gap: 7px;
+  border-radius: 12px;
+}
+.peek-body {
+  grid-template-columns: 65px minmax(0,1fr);
+  gap: 9px;
+}
+.inspector-figure {
+  min-height: 97px;
+}
+.inspector-figure img {
+  max-height: 108px;
+}
+.card-rule {
+  max-height: 94px;
+  font-size: 11px;
+  line-height: 1.5;
+}
+.selected-heading h1 {
+  font-size: 12px;
+}
+.command-dock {
+  bottom: calc(8px + env(safe-area-inset-bottom));
+}
+.dice-controls {
+  border-radius: 10px;
+  gap: 3px;
+}
+.command-line button,
+.s7-end-energy {
+  border-radius: 9px;
+}
+.game-actions button {
+  font-weight: 850;
+}
+/* Camera inspection is the content, not a pop-up. Only a narrow row of
+   native 44px buttons remains while the actual object fills WebGL. */
+.focus-controls {
+  position: absolute;
+  z-index: 8;
+  bottom: calc(14px + env(safe-area-inset-bottom));
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  max-width: calc(100vw - 12px);
+  padding: 4px;
+  border: 1px solid #d1ac7d88;
+  border-radius: 11px;
+  background: #231c18e8;
+  box-shadow: 0 8px 24px #100b0988;
+  pointer-events: auto;
+}
+.focus-controls[hidden],.focus-controls button[hidden] {
+  display: none !important;
+}
+.focus-controls button {
+  height: 44px;
+  min-width: 60px;
+  padding: 0 11px;
+  border: 1px solid #bda07a70;
+  border-radius: 8px;
+  background: #3c3027;
+  color: #f5e6d1;
+  font-size: 11px;
+  font-weight: 850;
+  white-space: nowrap;
+}
+.focus-controls #focusBuyButton:not(:disabled) {
+  color: #281910;
+  background: #e5bb83;
+}
+.focus-controls #focusBuyButton:disabled {
+  opacity: .55;
+}
+.focus-controls .focus-subject-label {
+  min-width: 0;
+  max-width: clamp(84px, 23vw, 220px);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  color: #efd2a8;
+  font: 750 11px/1.25 system-ui, sans-serif;
+}
+.focus-controls .focus-subject-label[hidden] { display: none; }
+/* Inspectable pieces announce themselves at the pointer, not in a drawer. */
+.canvas-root canvas.is-actionable { cursor: pointer; }
+.tabletop-hover-hint {
+  position: fixed;
+  z-index: 11;
+  transform: translate(-50%, -100%);
+  padding: 5px 9px;
+  max-width: min(230px, 60vw);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  border: 1px solid #cfa876ad;
+  border-radius: 7px;
+  background: #211a15ed;
+  color: #f8e6ca;
+  box-shadow: 0 4px 12px #130a0666;
+  font: 750 11px/1.2 system-ui, sans-serif;
+  pointer-events: none;
+}
+.tabletop-hover-hint[hidden] { display: none; }
+body[data-inspect-focus] .tabletop-hover-hint { display: none; }
+@media (pointer: coarse) {
+  .tabletop-hover-hint { display: none; }
+}
+/* Reading a dense printed book is a full-screen camera state. Hiding
+   redundant HUD frees the actual canvas and never deletes game controls. */
+body[data-inspect-focus="book"] .top,
+body[data-inspect-focus="book"] .roster-rail,
+body[data-inspect-focus="book"] .quick-tools,
+body[data-inspect-focus="book"] .game-feedback,
+body[data-inspect-focus="book"] .center-status {
+  visibility: hidden;
+  pointer-events: none;
+}
+body[data-inspect-focus="book"] .focus-controls {
+  bottom: calc(10px + env(safe-area-inset-bottom));
+  max-width: calc(100vw - 12px);
+}
+body[data-inspect-focus="book"] .focus-controls button {
+  min-width: 44px;
+  padding-inline: 8px;
+}
+body[data-inspect-focus="book"] .focus-controls button[aria-pressed="true"] {
+  background: #b98d55;
+  color: #24170f;
+  border-color: #efd0a0;
+}
+.focus-controls .focus-book-page {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  min-width: 86px;
+  padding: 0 7px;
+  font-size: 12px;
+  font-weight: 800;
+  color: #f5e6d1;
+  white-space: nowrap;
+}
+.focus-controls .focus-book-page[hidden] { display: none; }
+.focus-controls button:disabled {
+  opacity: .42;
+  cursor: default;
+}
+@media(max-width:700px) {
+  body[data-inspect-focus="book"] .focus-controls {
+    width: min(100%, 354px);
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 4px;
+  }
+}
+body[data-inspect-focus] .command-dock {
+  visibility: hidden;
+  pointer-events: none;
+}
+body[data-inspect-focus] .camera-tools {
+  visibility: hidden;
+  pointer-events: none;
+}
+body[data-inspect-focus] .card-peek {
+  display: none !important;
+}
+@media(max-width:700px) {
+  .focus-controls {bottom: calc(10px + env(safe-area-inset-bottom));}
+}
+@media (min-width: 701px) and (max-width: 1260px) {
+  /* Tablet has no width for six monsters plus two side tool groups.
+     Roster scrolls in the middle; feedback moves to a separate row. */
+  .roster-rail {
+    max-width: calc(100% - 300px);
+  }
+  .game-feedback {
+    top: 103px;
+  }
+  .feedback-log-panel {
+    top: 152px;
+  }
+}
+@media (max-width: 700px) {
+  /* Header 0–44, roster 48–100, tools 105–149. Separate hit regions. */
+  .top {
+    height: 44px;
+    min-height: 44px;
+  }
+  .roster-rail {
+    top: 48px;
+    left: 6px;
+    right: 6px;
+    width: auto;
+    max-width: none;
+    height: 52px;
+    transform: none;
+    padding: 3px;
+  }
+  .player-entry,
+  .player-entry.active {
+    height: 44px;
+    padding: 4px 6px;
+    gap: 4px;
+  }
+  .player-entry {
+    flex-basis: 78px;
+    min-width: 78px;
+    max-width: 78px;
+  }
+  .player-entry.active {
+    flex-basis: 110px;
+    min-width: 110px;
+    max-width: 110px;
+  }
+  .quick-tools {
+    top: 105px;
+    right: 6px;
+    gap: 4px;
+  }
+  .game-feedback {
+    top: 105px;
+    left: 6px;
+    width: max-content;
+    max-width: calc(100vw - 165px);
+    gap: 4px;
+  }
+  .feedback-list {
+    max-width: calc(100vw - 222px);
+  }
+  .feedback-line {
+    max-width: 100%;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+  .feedback-log-panel {
+    top: 153px;
+  }
+  .view-controls,
+  .market-quick {
+    top: 152px;
+    right: 6px;
+  }
+  .camera-tools {
+    top: 156px;
+    left: 6px;
+    right: auto;
+  }
+  .camera-tools .camera-pad {
+    top: 154px;
+    right: 6px;
+    left: auto;
+  }
+  .card-peek,
+  body[data-phase="buy"] .card-peek {
+    bottom: calc(75px + env(safe-area-inset-bottom));
+    width: min(305px, calc(100vw - 12px));
+    max-height: min(42dvh, 335px);
+    right: 6px;
+    padding: 9px;
+  }
+  body[data-phase="roll"] .card-peek:not([hidden]) {
+    bottom: calc(121px + env(safe-area-inset-bottom));
+  }
+  .peek-body {
+    grid-template-columns: 58px minmax(0,1fr);
+  }
+  .inspector-figure img {
+    max-height: 90px;
+  }
+  .card-rule {
+    max-height: 84px;
+  }
+  .command-dock {
+    bottom: calc(8px + env(safe-area-inset-bottom));
+  }
+  .dice-controls {
+    gap: 2px;
+    padding: 3px;
+  }
+}
+@media (max-width: 370px) {
+  .roster-rail {
+    left: 5px;
+    right: 5px;
+  }
+  .game-feedback {
+    max-width: calc(100vw - 160px);
+  }
+  .feedback-list {
+    max-width: calc(100vw - 217px);
+  }
+}
+@media (max-height: 500px) and (orientation: landscape) {
+  /* Lower HUD only where needed; never occlude the game dock. */
+  .roster-rail {
+    top: 47px;
+    height: 52px;
+  }
+  .quick-tools {
+    top: 47px;
+  }
+  .game-feedback {
+    /* Roster ends at y=99 (47+52); leave >=5px vertical breathing room.
+       At 844×390 this previously overlapped roster/resource hit areas. */
+    top: 105px;
+  }
+  .camera-tools {
+    top: 151px;
+  }
+  .card-peek,
+  body[data-phase="buy"] .card-peek {
+    top: 149px;
+    bottom: auto;
+    left: 6px;
+    right: 6px;
+    width: calc(100vw - 12px);
+    height: min(180px, calc(100dvh - 157px));
+    max-height: none;
+    display: grid;
+    grid-template-columns: minmax(86px,106px) minmax(0,1fr) minmax(116px,140px);
+    align-items: stretch;
+    gap: 6px;
+    padding: 7px;
+    overflow: hidden;
+  }
+  .card-peek .peek-top {
+    min-height: 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    gap: 5px;
+    align-items: flex-start;
+  }
+  .card-peek .peek-close {
+    order: -1;
+    margin-left: auto;
+    width: 44px;
+    height: 44px;
+  }
+  .card-peek .peek-body {
+    min-width: 0;
+    min-height: 0;
+    grid-template-columns: 52px minmax(0,1fr);
+    gap: 6px;
+    overflow: hidden;
+  }
+  .card-peek .inspector-figure {
+    min-height: 70px;
+    max-height: 106px;
+  }
+  .card-peek .inspector-figure img {
+    max-height: 106px;
+  }
+  .card-peek .peek-copy {
+    min-height: 0;
+    gap: 3px;
+  }
+  .card-peek .card-rule {
+    max-height: 95px;
+    font-size: 10px;
+  }
+  .card-peek .card-actions {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+  }
+  .card-peek .card-actions button {
+    flex: 1 0 44px;
+    min-height: 44px;
+    padding: 4px;
+    font-size: 10px;
+  }
+  /* In a short landscape viewport the open inspector IS the action
+     surface; don't leave an inaccessible dock underneath it. */
+  body:has(#marketPeek:not([hidden])) .command-dock {
+    visibility: hidden;
+    pointer-events: none;
+  }
+}
+@media (max-width: 700px) and (max-height: 500px) and (orientation: landscape) {
+  /* A short mobile landscape screen still needs three separate HUD rows.
+     In particular, never put the 3 launchers back over the full roster. */
+  .roster-rail {
+    top: 47px;
+    height: 52px;
+  }
+  .quick-tools,
+  .game-feedback {
+    top: 103px;
+  }
+  .game-feedback {
+    top: 105px;
+  }
+  .camera-tools,
+  .view-controls,
+  .market-quick {
+    top: 149px;
+  }
+  .feedback-log-panel {
+    top: 149px;
+  }
+  .card-peek,
+  body[data-phase="buy"] .card-peek {
+    top: 149px;
+    bottom: auto;
+  }
+}
+@media (max-width: 420px) {
+  /* Eight real dice/token extras need eight 44px hit targets; forcing
+     them into one line clipped the two rightmost buttons on 320px.
+     Two symmetric rows keep every target visible without shrinking it. */
+  .dice-controls:has(button:nth-child(7)) {
+    display: grid;
+    grid-template-columns: repeat(4, 44px);
+    justify-content: center;
+    justify-items: center;
+    gap: 4px;
+    overflow: visible;
+  }
+  .dice-controls:has(button:nth-child(7)) button {
+    width: 44px;
+    height: 44px;
+    min-width: 44px;
+    flex-basis: 44px;
+  }
+}
+@media (max-width: 370px) {
+  /* The genuine two-choice Evolution tray needs readable mechanism text
+     above each explicit select action; two 140px columns force tiny copy. */
+  .choice-tray:has(.choice-card-option) .decision-options {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}

@@ -1,0 +1,20 @@
+:root{color-scheme:dark;font:15px/1.55 system-ui,-apple-system,BlinkMacSystemFont,sans-serif;background:#17272b;color:#ebdfc9}
+*{box-sizing:border-box}body{margin:0}a{color:#eac78e}a:focus-visible{outline:2px solid #edcb93;outline-offset:5px}
+.top{display:flex;align-items:center;justify-content:space-between;gap:18px;padding:16px max(18px,calc((100vw - 980px)/2));border-bottom:1px solid #6a6b5a;flex-wrap:wrap}
+.top a{font-size:12px;font-weight:700;text-decoration:none;min-height:40px;display:flex;align-items:center}
+.top strong{font-size:14px;letter-spacing:.12em}.top span{color:#a1b9b3}
+main{max-width:1020px;padding:38px 22px 76px;margin:0 auto}section{margin:0 0 46px}
+.intro{padding:32px;border:1px solid #6a6b5a;border-radius:16px;background:#284147}
+.intro img{float:right}.eyebrow{font-size:11px;letter-spacing:.16em;color:#dec38e;font-weight:750}
+h1{font-size:clamp(27px,5vw,50px);line-height:1.15;margin:0 0 16px;letter-spacing:-.04em}
+h2{font-size:21px;letter-spacing:-.025em}p{max-width:85ch}
+dl{display:grid;gap:0;margin:15px 0;border:1px solid #687068;border-radius:11px;overflow:hidden}
+dl>div{display:grid;grid-template-columns:minmax(210px,42%) 1fr;border-bottom:1px solid #55605d;min-height:54px;align-items:center;gap:12px;padding:10px 16px}
+dl>div:last-child{border:0}dt{font-size:13px;font-weight:650}dd{margin:0;color:#ced0c5}
+kbd{display:inline-block;padding:1px 6px;margin:1px 2px;background:#3d5455;border:1px solid #788b84;border-radius:5px}
+.pages{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:17px}
+figure{margin:0;padding:10px;border:1px solid #6b735f;border-radius:9px;background:#2d4143}
+figure img{display:block;width:100%;height:auto;aspect-ratio:7/9;object-fit:contain}
+figcaption{text-align:center;font:700 11px system-ui;letter-spacing:.15em;color:#edcf98;margin:8px}
+footer{padding:22px;text-align:center;font-size:11px;letter-spacing:.055em;border-top:1px solid #4c5d56;color:#c3bfaa}
+@media(max-width:600px){main{padding:20px 12px 60px}.intro{padding:20px}.intro img{width:48px;height:48px}.top{gap:8px}.top strong{font-size:12px}dl>div{grid-template-columns:1fr;gap:2px;align-items:stretch;padding:13px}}

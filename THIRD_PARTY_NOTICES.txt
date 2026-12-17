@@ -1,0 +1,34 @@
+KAJIU TOKYO · PRIVATE QA — THIRD-PARTY SOFTWARE NOTICES
+PRIVATE EVALUATION ONLY · NOT AN IP DISTRIBUTION LICENSE
+
+This build contains an Electron/Chromium runtime and vendored Three.js.
+Software notices below do NOT authorize distribution of the original
+King of Tokyo, Godzilla, character depictions, printed cards, rulebook,
+game-specific copied text, derivative assets, or soundtrack.
+
+Three.js v0.187.0 — MIT
+Full license and copyright notice shipped at:
+  research/s4/ui-directions/3d/vendor/THREE-LICENSE.txt
+Source code shipped at:
+  research/s4/ui-directions/3d/vendor/three.module.js
+
+Electron — MIT
+Full license, exact shipped Electron binary:
+  macOS .app: Contents/Resources/ELECTRON-LICENSE.txt
+  Windows / Linux application directory: LICENSE
+
+Chromium and bundled third-party components:
+  macOS .app: Contents/Resources/CHROMIUM-THIRD-PARTY-NOTICES.html
+  Windows / Linux application directory: LICENSES.chromium.html
+These are copied from the matching @electron/packager output.
+
+@electron/packager, Playwright, err-code 2.0.3, and other npm tooling:
+  Build-time/test dependencies are NOT copied as node_modules into the
+  runtime application source. Their declarations and included notices are
+  inventoried in release/dependency-license-inventory.json.
+  err-code 2.0.3 declares MIT in package.json and README but its installed
+  npm tarball lacks a standalone LICENSE file. This is a documented
+  developer-tool notice gap, NOT a fabricated verbatim upstream grant.
+
+Version-specific verification is required for every rebuilt artifact.
+See scripts/verify-packaged-notices.mjs and the SHA256 runtime manifest.

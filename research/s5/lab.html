@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>King of Tokyo — S5 Engine Lab</title>
+  <style>
+    *{box-sizing:border-box}body{font:15px/1.5 system-ui,sans-serif;margin:0;color:#252525;background:#f4f3ef}
+    main{max-width:1024px;margin:auto;padding:20px}h1{font-size:24px;margin:0}h2{font-size:17px;margin:0 0 12px}
+    section{border:1px solid #d3d0c7;background:white;padding:14px;margin:14px 0}p{margin:8px 0}
+    button,select{font:inherit;padding:8px 12px;min-height:40px;border:1px solid #aaa;background:#fff;color:#222;border-radius:4px}
+    button{cursor:pointer}button:disabled{opacity:.45;cursor:default}button[aria-pressed=true]{background:#364738;color:white}
+    button:focus-visible,select:focus-visible{outline:2px solid #364738;outline-offset:2px}
+    .row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}.stack{display:grid;gap:8px}.card{border:1px solid #ddd;padding:8px;min-width:0}
+    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:8px}small{color:#555}
+    pre{white-space:pre-wrap;overflow-wrap:anywhere;margin:0;font-size:12px;max-height:240px;overflow:auto}#error{color:#9e2525}
+  </style>
+</head>
+<body>
+<main>
+  <h1>S5 Engine Lab</h1>
+  <p>Kiểm thử logic local hot-seat. Giao diện chẩn đoán, hiển thị tất cả tay bài; chưa phải UI S7.</p>
+  <div class="row">
+    <label>Số người <select id="seats"><option>2</option><option selected>3</option><option>4</option><option>5</option><option>6</option></select></label>
+    <button id="newGame">Ván mới</button>
+    <small id="coverage"></small>
+  </div>
+  <p id="error" role="alert"></p>
+  <section><h2 id="status">Đang tải engine</h2><div id="players" class="grid"></div></section>
+  <section id="decision"><h2>Lựa chọn đang chờ</h2><p id="prompt"></p><div id="choices" class="row"></div></section>
+  <section><h2>Xúc xắc / lượt</h2><div id="dice" class="row"></div><p id="rollInfo"></p><div id="actions" class="row"></div></section>
+  <section><h2>Chợ thẻ</h2><div id="market" class="grid"></div></section>
+  <section><h2>Evolution — kiểm thử</h2><div id="hands" class="grid"></div></section>
+  <section><h2>Event log</h2><pre id="log"></pre></section>
+</main>
+<script type="module" src="./lab.mjs"></script>
+</body>
+</html>

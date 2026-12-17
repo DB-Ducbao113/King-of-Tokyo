@@ -1,0 +1,474 @@
+/* PC v3: physical table first. This stylesheet deliberately overrides the
+ * earlier three-panel prototype; mobile keeps its own 44px touch controls.
+ * 4px rhythm, 16px glyphs, 10/12/14px information hierarchy, 38–40px
+ * desktop mouse controls. The invisible/clickable areas are tested separately.
+ */
+@media (min-width:1180px) and (min-height:700px){
+  :root{
+    --pc-space-1:4px;--pc-space-2:8px;--pc-space-3:12px;
+    --pc-font-note:10px;--pc-font-body:12px;--pc-font-title:14px;
+    --pc-glyph:16px;--pc-control:40px;
+    --pc-roster:clamp(184px,15vw,214px);
+    --pc-dock:clamp(450px,39vw,565px);
+  }
+  .top{
+    height:46px;min-height:46px;padding-inline:14px;
+    background:#211813eb;
+  }
+  .top .mark{width:30px;height:30px;flex-basis:30px;font-size:19px}
+  .top .brand{gap:7px}
+  .top .brand strong{font-size:11px}
+  .top .brand small{font-size:9px}
+  .center-status{
+    min-height:30px;padding:4px 10px;border-radius:7px;
+    box-shadow:none;background:#3c2b20da;
+  }
+  .center-status .turn{font-size:12px}
+  .center-status .location{font-size:9px}
+  .header-actions{gap:4px}
+  .language-switch{padding:1px;border-radius:7px}
+  .language-switch button{min-width:34px;height:34px;border-radius:6px;padding:0 5px;font-size:10px}
+  .head-button{min-width:36px;height:36px;border-radius:7px;padding:0 7px;font-size:16px;box-shadow:none}
+  .head-button .control-copy{font-size:10px}
+
+  /* Player roster fits six players without forcing a scroll or wasting
+   height when there are only two. No second enlarged active-player card. */
+  .active-plate{display:none!important}
+  .roster-rail{
+    top:60px;left:12px;right:auto;transform:none;
+    width:var(--pc-roster);max-width:var(--pc-roster);
+    height:auto;max-height:calc(100dvh - 170px);min-height:0;
+    display:flex;flex-direction:column;align-items:stretch;
+    gap:5px;padding:8px;border-radius:9px;
+    overflow-y:auto;overflow-x:hidden;
+    border-color:#bba17b70;
+    background:#211914ec;backdrop-filter:blur(4px);
+    box-shadow:0 8px 22px #100a0855;
+  }
+  .rail-label{
+    padding:0 2px 5px;margin:0;
+    font-size:10px;line-height:1.3;letter-spacing:.09em;
+  }
+  .player-hud{
+    width:100%;height:auto;max-height:none;min-height:0;
+    overflow-y:visible;overflow-x:hidden;
+    display:flex;flex-direction:column;align-items:stretch;
+    gap:4px;padding:0;
+  }
+  /* Override the earlier tabletop-refinement.css 65px minimum on inactive
+     seats. That selector otherwise defeats PC v3 and grows a six-seat roster
+     from six compact 45px rows to a 432px dashboard-like column. */
+  .roster-rail .player-entry,.roster-rail .player-entry.active{
+    width:100%;min-width:0;max-width:none;
+    flex:0 0 auto;height:45px;min-height:45px;
+    padding:5px 7px;gap:4px;border-radius:6px;
+    background:#4b392c89;border-color:#9473546b;
+    box-shadow:none;
+  }
+  .player-entry.active{
+    background:#76543bbd;border-color:#eec08b;
+    box-shadow:inset 3px 0 #f4cd98;
+  }
+  .player-entry .s7-player-heading strong,
+  .player-entry.active .s7-player-heading strong{
+    font-size:11px;line-height:1.15;
+  }
+  .player-entry .s7-resource-stats{justify-content:space-between;gap:3px}
+  .player-entry .s7-stat,.player-entry.active .s7-stat{font-size:10px;gap:2px}
+  .player-entry .s7-stat i{font-size:12px}
+  .s7-zone{font-size:9px;padding:1px 4px;border-radius:3px}
+
+  /* Camera states are a light switcher, not a wide navigation banner. */
+  .desktop-scene-nav{
+    top:53px;left:50%;right:auto;transform:translateX(-50%);
+    width:376px;max-width:calc(100vw - 470px);
+    min-height:36px;height:36px;padding:3px;gap:2px;
+    display:grid;grid-template-columns:repeat(4,minmax(0,1fr));
+    border-radius:8px;background:#221a15dc;
+    box-shadow:0 5px 16px #10090650;
+  }
+  .desktop-scene-title{display:none!important}
+  .desktop-scene-nav button{
+    min-width:0;min-height:29px;height:29px;
+    padding:2px 4px;font-size:10px;font-weight:850;
+    border-radius:5px;white-space:nowrap;box-shadow:none!important;
+  }
+  .desktop-scene-nav kbd{font-size:8px;padding:0 2px}
+
+  /* The only always-visible upper-right controls: physical book, direct
+   camera cycle and camera-to-market. Detailed D-pad is on demand. */
+  .quick-tools{
+    top:53px;right:12px;left:auto;width:auto;
+    display:flex;flex-wrap:nowrap;grid-template-columns:none;
+    gap:4px;align-items:center;
+  }
+  .quick-tools button{
+    width:var(--pc-control);min-width:var(--pc-control);
+    min-height:36px;height:36px;padding:4px;
+    border-radius:7px;box-shadow:none;gap:0;
+    background:#30231cdd;
+  }
+  .quick-tools .control-glyph{height:var(--pc-glyph);width:var(--pc-glyph)}
+  .quick-tools .tool-label,.quick-tools kbd{display:none!important}
+  .camera-tools{top:96px;right:12px;left:auto}
+  .camera-tools summary{
+    display:grid;place-items:center;width:40px;min-width:40px;
+    height:40px;min-height:40px;border-radius:7px;
+  }
+  .camera-tools .camera-pad{right:0;left:auto;top:42px}
+  .view-controls,.market-quick{top:96px;right:58px;left:auto}
+
+  /* Context-specific action station; short at rest, expands only when the
+   actual rolled dice need individual hold controls. No giant fixed sidebar. */
+  .command-dock{
+    position:absolute;bottom:12px;left:50%;right:auto;
+    transform:translateX(-50%);
+    width:var(--pc-dock);min-width:0;max-width:calc(100vw - 450px);
+    min-height:0;max-height:calc(100dvh - 180px);
+    display:grid;grid-template-columns:145px minmax(0,1fr);
+    grid-template-rows:auto auto;gap:6px 9px;
+    align-items:center;padding:7px 10px;
+    border-radius:9px;border-color:#ae8d688a;
+    background:#241b16e9;backdrop-filter:blur(6px);
+    box-shadow:0 9px 22px #1008066b;
+  }
+  .desktop-dock-heading{display:none!important}
+  .dock-caption{
+    grid-column:1;grid-row:1;min-width:0;min-height:0;
+    display:flex;flex-direction:column;gap:3px;align-items:flex-start;
+    margin:0;padding:0;border:0;background:none;
+  }
+  .dock-phase{display:flex;gap:5px;align-items:center;justify-content:flex-start}
+  #phaseText{padding:2px 5px;font-size:10px;line-height:1.1;border-radius:4px}
+  #diceStage{font-size:9px;line-height:1.2}
+  #actionHint{
+    display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;
+    max-width:145px;max-height:30px;overflow:hidden;
+    margin:0;font-size:11px;line-height:1.25;
+  }
+  .command-line{
+    grid-column:2;grid-row:1;
+    display:flex;flex-direction:row;align-items:center;justify-content:flex-end;
+    gap:5px;flex-wrap:nowrap;min-width:0;
+  }
+  .s7-secondary{
+    display:flex;flex:0 0 auto;align-items:center;
+    justify-content:flex-end;gap:3px;
+  }
+  .s7-secondary button{
+    width:38px;min-width:38px;height:38px;min-height:38px;
+    padding:4px;border-radius:6px;box-shadow:none;
+    font-size:12px;
+  }
+  .s7-secondary button span:not(:first-child){display:none}
+  .s7-secondary #equipButton span:first-child{font-size:16px}
+  .game-actions{
+    display:flex;flex:1 1 auto;flex-wrap:wrap;
+    min-width:0;justify-content:flex-end;gap:5px;
+  }
+  .game-actions button{
+    min-width:85px!important;min-height:38px;height:38px;
+    max-width:135px;flex:0 1 auto;padding:4px 7px;border-radius:6px;
+    font-size:11px;box-shadow:none!important;
+  }
+  .game-actions #rollButton,.game-actions #endTurnButton{
+    grid-column:auto;min-width:90px!important;
+  }
+  .game-actions #refreshMarketButton{grid-column:auto}
+  .s7-end-energy{min-height:38px;height:38px;padding:3px 5px;grid-column:auto}
+  .dice-controls{
+    grid-column:1/-1;grid-row:2;
+    display:flex;flex-wrap:nowrap;justify-content:center;
+    align-items:center;width:100%;max-width:none;max-height:50px;
+    gap:4px;padding:3px 0 0;margin:0;
+    border:0;border-top:1px solid #a1845d52;border-radius:0;background:none;
+    overflow:visible;
+  }
+  .dice-controls[hidden]{display:none!important}
+  .dice-controls button{
+    width:40px;min-width:40px;height:40px;min-height:40px;
+    flex:0 0 40px;border-radius:6px;padding:3px;
+  }
+  body[data-phase="roll"] .command-dock{
+    width:400px;grid-template-columns:125px minmax(0,1fr);
+  }
+  body[data-phase="roll"] .command-dock:has(.dice-controls[hidden]){
+    width:340px;grid-template-columns:115px minmax(0,1fr);
+  }
+
+  .game-feedback{
+    top:auto;bottom:11px;left:12px;right:auto;
+    width:var(--pc-roster);max-width:var(--pc-roster);
+    gap:5px;z-index:8;
+  }
+  .game-feedback .feedback-list{width:calc(100% - 40px);max-width:none}
+  .game-feedback .feedback-line{
+    padding:5px 7px;border-radius:6px;
+  }
+  .feedback-log-button{min-width:38px;min-height:38px;padding:5px;border-radius:6px}
+  .feedback-log-panel{top:auto;bottom:58px;left:12px;right:auto;max-width:360px}
+
+  /* Feedback derives from committed player state; no speculative HP/VP/XP. */
+  .player-entry.s7-damaged{animation:s7-pc-damage .68s ease-out}
+  .player-entry.s7-healed{animation:s7-pc-heal .78s ease-out}
+  .player-entry.s7-energy-gained{animation:s7-pc-energy .78s ease-out}
+  .player-entry.s7-vp-gained{animation:s7-pc-reward .7s ease-out}
+  .player-entry.s7-turn-entered{animation:s7-pc-turn .7s ease-out}
+
+  /* Direct asset inspection owns the camera. Surrounding UI recedes. */
+  body[data-inspect-focus] .desktop-scene-nav,
+  body[data-inspect-focus] .roster-rail,
+  body[data-inspect-focus] .quick-tools,
+  body[data-inspect-focus] .game-feedback{
+    visibility:hidden;pointer-events:none;
+  }
+  body[data-inspect-focus] .command-dock{
+    visibility:hidden;pointer-events:none;
+  }
+  body[data-inspect-focus] .focus-controls{bottom:17px}
+
+  /* Two pending Evolution choices must be readable simultaneously, including
+   their complete localized effect. Scrolling the tray never selects a card. */
+  .choice-tray[open]:has(.choice-card-option){
+    width:min(840px,calc(100vw - 32px));
+    max-height:min(70dvh,545px);
+    padding:12px 14px;overflow-y:auto;
+    border-radius:11px;
+  }
+  .choice-tray:has(.choice-card-option) .decision-options{
+    grid-template-columns:repeat(2,minmax(0,1fr));
+    gap:10px;align-items:stretch;
+  }
+  .choice-tray .choice-card-option{
+    padding:10px;gap:8px;border-radius:8px;
+  }
+  .choice-card-details .choice-card-preview{
+    width:70px;height:96px;max-width:70px;flex-basis:70px;
+  }
+  .choice-card-details .choice-card-name{
+    font-size:13px;line-height:1.35;
+  }
+  .choice-card-details .choice-card-description{
+    font-size:12px;line-height:1.5;overflow:visible;
+    display:block;white-space:normal;max-height:none;
+    text-overflow:clip;-webkit-line-clamp:unset;
+  }
+  .choice-tray .choice-card-option button[data-action="choose"]{
+    margin-top:auto;min-height:44px;border-radius:6px;
+    font-size:11px;
+  }
+}
+
+@keyframes s7-pc-damage{
+  0%{outline:2px solid #ff907a;background:#9a4035e6}
+  65%{outline:1px solid #d18b6d}
+  100%{outline:0 solid transparent}
+}
+@keyframes s7-pc-reward{
+  0%{outline:2px solid #f7dc91;background:#665a34ed}
+  100%{outline:0 solid transparent}
+}
+@keyframes s7-pc-heal{
+  0%{outline:2px solid #a5d4b0;background:#375c46ef}
+  100%{outline:0 solid transparent}
+}
+@keyframes s7-pc-energy{
+  0%{outline:2px solid #b4d4e5;background:#365467eb}
+  100%{outline:0 solid transparent}
+}
+@keyframes s7-pc-turn{
+  0%{box-shadow:inset 3px 0 #fff1c4,0 0 12px #f2c2888e}
+  100%{box-shadow:inset 3px 0 #f4cd98}
+}
+
+@media (max-width:1179px){
+  .player-entry.s7-damaged{animation:s7-pc-damage .68s ease-out}
+  .player-entry.s7-healed{animation:s7-pc-heal .78s ease-out}
+  .player-entry.s7-energy-gained{animation:s7-pc-energy .78s ease-out}
+  .player-entry.s7-vp-gained{animation:s7-pc-reward .7s ease-out}
+  .player-entry.s7-turn-entered{animation:s7-pc-turn .7s ease-out}
+}
+
+/* On portrait the roster deliberately scrolls rather than shrinking six
+   names below legibility. Both long names require a wide seat even when idle;
+   previously the last KING GHIDORAH label remained truncated after scrolling. */
+@media (max-width:700px){
+  .roster-rail .player-entry:is([data-monster-id="mechagodzilla"],
+    [data-monster-id="ghidorah"]):not(.active){
+    flex:0 0 108px;min-width:108px;max-width:108px;
+  }
+}
+
+/* 844x390 six-seat hotseat: show every Monster without sideways scrolling.
+   Fixed 44px tap height is kept; only the visual width/letter-spacing is
+   compacted. The roster ends before the three right-side camera tools. */
+@media (min-width:701px) and (max-width:900px) and (max-height:500px) and (orientation:landscape){
+  .roster-rail{width:max-content;max-width:calc(100% - 225px)}
+  .roster-rail .player-entry{
+    flex:0 0 80px;min-width:80px;max-width:80px;
+    height:44px;min-height:44px;padding:3px 4px;
+  }
+  .roster-rail .player-entry.active{
+    flex:0 0 110px;min-width:110px;max-width:110px;
+  }
+  .roster-rail .s7-player-heading strong{
+    font-size:8px;letter-spacing:-.025em;line-height:1.1;
+  }
+  .roster-rail [data-monster-id="mechagodzilla"] .s7-player-heading strong{
+    font-size:7.7px;letter-spacing:-.045em;
+  }
+  .roster-rail .player-entry.active .s7-player-heading strong{font-size:9px}
+  .roster-rail .s7-resource-stats{gap:2px}
+  .roster-rail .s7-stat{font-size:9px;gap:1px}
+}
+
+/* Six-Monster short-landscape layout: a 528x52 one-line roster occupied
+   almost the entire board's upper edge, while the dice and table were tiny.
+   Recompose as six 44px hit-targets in a narrow 2x3 seat rail at the left;
+   preserve the names/resources and leave the upper tabletop visually clear.
+   The feedback and optional camera-pad must never cover those player buttons. */
+@media (min-width:701px) and (max-width:900px) and (max-height:500px) and (orientation:landscape){
+  body[data-players="6"] .roster-rail{
+    top:50px;left:7px;right:auto;transform:none;
+    width:234px;max-width:234px;height:146px;max-height:146px;
+    padding:4px;overflow:hidden;
+  }
+  body[data-players="6"] .player-hud{
+    display:grid;grid-template-columns:repeat(2,minmax(0,1fr));
+    grid-template-rows:repeat(3,44px);gap:2px;
+    width:100%;height:100%;min-width:0;max-width:none;
+  }
+  body[data-players="6"] .roster-rail .player-entry,
+  body[data-players="6"] .roster-rail .player-entry.active{
+    width:100%;min-width:0;max-width:none;flex:none;
+    height:44px;min-height:44px;padding:3px 5px;
+    overflow:hidden;
+  }
+  body[data-players="6"] .roster-rail .player-entry.active .s7-player-heading strong,
+  body[data-players="6"] .roster-rail .s7-player-heading strong{
+    font-size:8.5px;letter-spacing:-.03em;
+  }
+  body[data-players="6"] .roster-rail [data-monster-id="mechagodzilla"] .s7-player-heading strong{
+    font-size:8px;letter-spacing:-.045em;
+  }
+  body[data-players="6"] .game-feedback{
+    top:200px;left:7px;width:234px;max-width:234px;
+  }
+  body[data-players="6"] .feedback-log-panel{
+    top:200px;left:7px;max-height:calc(100dvh - 246px);
+  }
+  body[data-players="6"] .camera-tools{
+    top:96px;left:auto;right:7px;
+  }
+}
+
+/* Two/three-seat landscape has room for legible labels. Keep the tight
+   six-seat layout unchanged so it still fits without horizontal scrolling. */
+@media (min-width:701px) and (max-width:900px) and (max-height:500px) and (orientation:landscape){
+  body:is([data-players="2"],[data-players="3"]) .roster-rail .player-entry{
+    flex:0 0 102px;min-width:102px;max-width:102px;
+  }
+  body:is([data-players="2"],[data-players="3"]) .roster-rail .player-entry.active{
+    flex-basis:116px;min-width:116px;max-width:116px;
+  }
+  body:is([data-players="2"],[data-players="3"]) .roster-rail .s7-player-heading strong,
+  body:is([data-players="2"],[data-players="3"]) .roster-rail .player-entry.active .s7-player-heading strong,
+  body:is([data-players="2"],[data-players="3"]) .roster-rail [data-monster-id="mechagodzilla"] .s7-player-heading strong{
+    font-size:10px;letter-spacing:-.025em;
+  }
+  body:is([data-players="2"],[data-players="3"]) .roster-rail .s7-stat{
+    font-size:10px;
+  }
+}
+
+/* A catalog-only card has no mesh on the live table. Read its translated
+   mechanic in its own collection row rather than opening an image modal.
+   The owning drawer scrolls naturally; this rule never overlays the 3D board. */
+/* Physical inspection temporarily takes priority over the modeless choice tray.
+   The pending S6 decision reappears on return to the table. */
+body[data-inspect-focus] #decisionDialog[open] {
+  visibility:hidden;
+  pointer-events:none;
+}
+.s7-card-row .s7-card-inline-rule{
+  grid-column:1/-1;margin:0;padding:7px 8px 3px;
+  border-top:1px solid #b9946861;
+  color:#f0dfc5;font-size:12px;line-height:1.5;
+  white-space:normal;overflow-wrap:anywhere;
+}
+
+/* One compact multi-target damage receipt replaces two arbitrary victims.
+   The names are allowed to wrap, unlike one-line routine HUD toasts. */
+.feedback-line[data-kind="hit"][data-grouped="true"] small{
+  white-space:normal;overflow:visible;text-overflow:clip;
+  overflow-wrap:anywhere;line-height:1.3;
+}
+
+/* Three target-pair decisions must not strand the third action beside the
+   rule description as an oversized tile. Keep every physical target pair as
+   one compact 44px button, then the explanatory card text as a separate
+   full-width line. Two true Evolution card choices retain their own layout. */
+.choice-tray .decision-options:not(:has(.choice-card-option)) >
+button[data-action="choose"]:last-of-type:nth-of-type(odd){
+  grid-column:1/-1;min-height:44px;align-self:start;
+}
+.choice-tray .decision-options > .choice-source-inline{
+  grid-column:1/-1;min-width:0;margin:0;padding:5px 3px 0;
+  border-top:1px solid #b9946850;
+  line-height:1.45;font-size:12px;overflow-wrap:anywhere;
+}
+/* The source effect precedes all irreversible choices, and the guidance
+   remains readable without relying on screen reader-only text. */
+.choice-tray .decision-guide{
+  display:block!important;position:static!important;clip:auto!important;
+  width:auto!important;height:auto!important;overflow:visible!important;
+  margin:0 0 9px;padding:0;color:#e0c8ad;
+  font:500 11px/1.45 system-ui,sans-serif;white-space:normal;
+}
+.choice-tray .decision-options > .choice-source-inline:first-child{
+  order:-1;padding:8px 10px;margin:0 0 3px;
+  background:#3b2d24;border:1px solid #a6856380;
+  border-radius:7px;color:#f4e7d7;
+}
+.choice-tray #decisionTitle:focus-visible{
+  outline:2px solid #f5d8a3;outline-offset:3px;
+}
+
+/* Alpha Scavenger is a short choice of discarded Power cards, NOT an
+   all-height collection browser. Scope this to its drawer: Evolution,
+   catalog and the two side-by-side Evolution decisions are unchanged. */
+#discardBuyDialog.drawer{
+  inset:auto max(8px,env(safe-area-inset-right))
+    calc(9px + env(safe-area-inset-bottom)) auto;
+  width:min(356px,calc(100vw - 16px));
+  height:auto;min-height:0;
+  max-height:min(66dvh,450px);
+  padding:0;
+  border-radius:11px;
+  box-shadow:0 12px 35px #140b08a8;
+}
+#discardBuyDialog.drawer[open]{display:flex;flex-direction:column}
+#discardBuyDialog .large-head{
+  min-height:42px;flex:0 0 auto;font-size:12px;
+}
+#discardBuyDialog .s7-dialog-body{
+  display:flex;flex:0 1 auto;flex-direction:column;align-items:stretch;
+  gap:8px;min-height:0;
+  padding:10px 11px 12px;
+  max-height:calc(min(66dvh,450px) - 42px);
+  overflow-y:auto;
+}
+#discardBuyDialog .s7-discard-list{
+  display:flex;flex-direction:column;flex:0 0 auto;
+  gap:6px;min-height:0;
+}
+#discardBuyDialog .s7-discard-list button{
+  flex:0 0 auto;min-height:44px;height:auto;
+  padding:8px 11px;border-radius:7px;
+  font-size:12px;line-height:1.35;
+}
+@media(max-height:500px) and (orientation:landscape){
+  #discardBuyDialog.drawer{max-height:calc(100dvh - 56px)}
+  #discardBuyDialog .s7-dialog-body{max-height:calc(100dvh - 102px)}
+}
+

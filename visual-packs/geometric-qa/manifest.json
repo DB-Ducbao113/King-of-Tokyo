@@ -1,0 +1,708 @@
+{
+  "schema": 2,
+  "id": "geometric-qa",
+  "generatedBy": "scripts/build-geometric-qa-pack.mjs",
+  "assetNamespace": "neutral-seat-01-to-06",
+  "gameplayIdentityAdapter": "visual-packs/selector.mjs",
+  "contentProvenance": "Locally generated deterministic vector geometry; contains no external imported images",
+  "disclaimer": "PARTIAL: card art, card names, rulebook, engine adaptations and other IP remain third-party.",
+  "rightsCleared": false,
+  "commercialDistributionAuthorized": false,
+  "replacedCategories": [
+    "table board print",
+    "6 monster board illustrations",
+    "6 standee textures",
+    "12 dice textures",
+    "landing preview",
+    "visual QA header seal",
+    "8 explicitly non-rulebook placeholders",
+    "98 original-geometry S6-numbered printed-card placeholders"
+  ],
+  "unreplacedCategories": [
+    "source 98 card face prints retained in original profile",
+    "source 8-page printed rulebook still retained in original profile",
+    "copyrighted game and character names, rules text/expression in HUD and S6",
+    "diecut contours and other art outside the scoped QA presentation"
+  ],
+  "generated": [
+    {
+      "path": "visual-packs/geometric-qa/board.svg",
+      "bytes": 4758,
+      "sha256": "512a6311c8367f7204661ade13149ee5dd23e634363d40884927995104ff30e6"
+    },
+    {
+      "path": "visual-packs/geometric-qa/dice/wood-1.svg",
+      "bytes": 418,
+      "sha256": "8df3b8fa9e5040a69907f0aef22239190a227d0886a0b78f921fc3eb92d76d14"
+    },
+    {
+      "path": "visual-packs/geometric-qa/dice/wood-2.svg",
+      "bytes": 467,
+      "sha256": "961947e24deb041783246630a6b2ca405016f7909a2f2ae9d5d7c63f48d86b2c"
+    },
+    {
+      "path": "visual-packs/geometric-qa/dice/wood-3.svg",
+      "bytes": 516,
+      "sha256": "f764033d7f3831409536f6721e44b377feaca51b37bece040e66f93b9cabaa6c"
+    },
+    {
+      "path": "visual-packs/geometric-qa/dice/wood-energy.svg",
+      "bytes": 471,
+      "sha256": "4d53a3aef157903d962e946ebd0d315571a413d363d7caac626fdfb5b5db41c6"
+    },
+    {
+      "path": "visual-packs/geometric-qa/dice/wood-claw.svg",
+      "bytes": 498,
+      "sha256": "deb529f13752a1185174691dba34f36a6ce26afdd6655a6e631d346c1b90eb86"
+    },
+    {
+      "path": "visual-packs/geometric-qa/dice/wood-heart.svg",
+      "bytes": 473,
+      "sha256": "311142cd772c9023b5e5095816c7e21c281d447f06384e11063d6dd22d1e2bdb"
+    },
+    {
+      "path": "visual-packs/geometric-qa/dice/black-1.svg",
+      "bytes": 418,
+      "sha256": "bbc1bae4a274d5fbb9467185dc5aad4886cd3301344a38a109a0a2247dfcd36e"
+    },
+    {
+      "path": "visual-packs/geometric-qa/dice/black-2.svg",
+      "bytes": 467,
+      "sha256": "9e09103ead0fe8656ca82d13a5b83d1425708b9b78b9f97d909f6ad7e71c001d"
+    },
+    {
+      "path": "visual-packs/geometric-qa/dice/black-3.svg",
+      "bytes": 516,
+      "sha256": "dd25b9fbc2aa7a237a9f5d2203fc924004d049123b7ee601aeb22fed19e37702"
+    },
+    {
+      "path": "visual-packs/geometric-qa/dice/black-energy.svg",
+      "bytes": 471,
+      "sha256": "384ecde2f41d19e995d4e9f8596fb7597f0d64f3408ccd0682bef16196aa763c"
+    },
+    {
+      "path": "visual-packs/geometric-qa/dice/black-claw.svg",
+      "bytes": 498,
+      "sha256": "1402bbe886f2d42d9235a6aad3fd42b1d35ecfec29da01548fe1ebca1f5929c0"
+    },
+    {
+      "path": "visual-packs/geometric-qa/dice/black-heart.svg",
+      "bytes": 473,
+      "sha256": "c592b9b0d1cdcdc77efabf3b1c9ba8f4d7fc0f46f1faa326ece07defa0be9e77"
+    },
+    {
+      "path": "visual-packs/geometric-qa/monster-boards/seat-01.svg",
+      "bytes": 602,
+      "sha256": "7218943688571cb29eac26c3cbc2b9931c5b606b6b5a3fcc2a25157f66c175c7"
+    },
+    {
+      "path": "visual-packs/geometric-qa/standees/seat-01.svg",
+      "bytes": 588,
+      "sha256": "c3aa0170780328ed0c509447d5fa0f93ac02fae62a91b5ced423fce1eea050f9"
+    },
+    {
+      "path": "visual-packs/geometric-qa/monster-boards/seat-02.svg",
+      "bytes": 602,
+      "sha256": "9099b794d725e19e8a653d3bb8ed16d8c8db2bc4edf29f33ed7c1a00a006019d"
+    },
+    {
+      "path": "visual-packs/geometric-qa/standees/seat-02.svg",
+      "bytes": 588,
+      "sha256": "acd3f0ff90ae0bf2aca0c80f3c6d1dab4951e267a2b479f702b725e31ad66494"
+    },
+    {
+      "path": "visual-packs/geometric-qa/monster-boards/seat-03.svg",
+      "bytes": 602,
+      "sha256": "8e30ff5ee863c36f9bc6327d6b8259bd967cdeb8c321fd6b52f67ac05bab5e0c"
+    },
+    {
+      "path": "visual-packs/geometric-qa/standees/seat-03.svg",
+      "bytes": 588,
+      "sha256": "265588fcafe54355650e56ae806e370226b2aab7b7283d7c21114e8ffaaaa0fc"
+    },
+    {
+      "path": "visual-packs/geometric-qa/monster-boards/seat-04.svg",
+      "bytes": 602,
+      "sha256": "d22f47d29768b9a3b61a494bdc0e24898fb46f1c4ed15d6a094677e13d03f7c7"
+    },
+    {
+      "path": "visual-packs/geometric-qa/standees/seat-04.svg",
+      "bytes": 588,
+      "sha256": "8a0c19dd9e8950500d9adaf5fdd9f539e5b6994f64dfaf3dd950da092e202748"
+    },
+    {
+      "path": "visual-packs/geometric-qa/monster-boards/seat-05.svg",
+      "bytes": 602,
+      "sha256": "77bb7dd99ea531437e5d935c0c651fc4bff8bcffde85056d23bb916f3d9b967a"
+    },
+    {
+      "path": "visual-packs/geometric-qa/standees/seat-05.svg",
+      "bytes": 588,
+      "sha256": "77a762d6126334ae5f198cbb2e6187c7eaaec4aaf587df57fc47c14888c00f10"
+    },
+    {
+      "path": "visual-packs/geometric-qa/monster-boards/seat-06.svg",
+      "bytes": 602,
+      "sha256": "da4fae29a4f1c85650e27c51c4c02103b043344ceb7530884c7b30226301e8b1"
+    },
+    {
+      "path": "visual-packs/geometric-qa/standees/seat-06.svg",
+      "bytes": 588,
+      "sha256": "63b6f541e09197c1b78c53b0ec5e97b5d10f2417116d5497b0599046017c003f"
+    },
+    {
+      "path": "visual-packs/geometric-qa/cover.svg",
+      "bytes": 1042,
+      "sha256": "ac82b468f12a813f2a68565d61aadb1247e843cff4dd810c908a9255bf4f9eff"
+    },
+    {
+      "path": "visual-packs/geometric-qa/seal.svg",
+      "bytes": 499,
+      "sha256": "b6b4e429989efa4a54b11feaace8b11be16a834d40335a4fc546ed289e91bf70"
+    },
+    {
+      "path": "visual-packs/geometric-qa/rulebook/page-01.svg",
+      "bytes": 2151,
+      "sha256": "c124f6bcef0b211733376d6393bf15c88200859103e7581adf7c5809460d792f"
+    },
+    {
+      "path": "visual-packs/geometric-qa/rulebook/page-02.svg",
+      "bytes": 2151,
+      "sha256": "fad75fa6edd7d9c11857f186d131c73ef34c877f38c8bb9431afa6a6f3174e7a"
+    },
+    {
+      "path": "visual-packs/geometric-qa/rulebook/page-03.svg",
+      "bytes": 2151,
+      "sha256": "dae5ac258b0e7ef6093a0bde248f5f55431b04a5856eeb7b1c72abdf8742b1cb"
+    },
+    {
+      "path": "visual-packs/geometric-qa/rulebook/page-04.svg",
+      "bytes": 2152,
+      "sha256": "5960d3c39eb5e15729c689d2ad5566fee8a56fd5f2380049343ef298b725e28d"
+    },
+    {
+      "path": "visual-packs/geometric-qa/rulebook/page-05.svg",
+      "bytes": 2153,
+      "sha256": "7824b9e91a6e688dd056f3189c1b7e24a13d6c46842737b9f4a80e33dbb01217"
+    },
+    {
+      "path": "visual-packs/geometric-qa/rulebook/page-06.svg",
+      "bytes": 2152,
+      "sha256": "dfaafbef443784d425785b2c53a66809e0c455ea123198e4cd3a098d1c3133ce"
+    },
+    {
+      "path": "visual-packs/geometric-qa/rulebook/page-07.svg",
+      "bytes": 2152,
+      "sha256": "09bc3dd4fd33fd4969ef009aa10609036a48c194452f0c39a9f46c6702e2b4a2"
+    },
+    {
+      "path": "visual-packs/geometric-qa/rulebook/page-08.svg",
+      "bytes": 2152,
+      "sha256": "01d1f9a539ef20f8ef5928c5662306e9b75d9832126ec94cbb81a0032741cadf"
+    },
+    {
+      "path": "visual-packs/geometric-qa/cards/card-001.svg",
+      "bytes": 1273,
+      "sha256": "09365470f493d827273d2fd732caafb554ae6caa0ca51fcee9f9f00277cf7544"
+    },
+    {
+      "path": "visual-packs/geometric-qa/cards/card-002.svg",
+      "bytes": 1273,
+      "sha256": "eb54a5d42218317d564cf2cb1bf04596c0648bc2e2b59d87d7c02958ad5901ba"
+    },
+    {
+      "path": "visual-packs/geometric-qa/cards/card-003.svg",
+      "bytes": 1273,
+      "sha256": "f0ca229ea47a23d1ea9186d39e96ab8b9d2dbf84b8e7097acbe12095c7e85f6c"
+    },
+    {
+      "path": "visual-packs/geometric-qa/cards/card-004.svg",
+      "bytes": 1273,
+      "sha256": "1227e08bdbafda299c45aa4b867dbcace36ffcf105a7d330c5660dca3c112e3b"
+    },
+    {
+      "path": "visual-packs/geometric-qa/cards/card-005.svg",
+      "bytes": 1273,
+      "sha256": "ee6a34f9251b47ab33c1358d17bc654aad0663475545d9bcfb49afafec6d11ad"
+    },
+    {
+      "path": "visual-packs/geometric-qa/cards/card-006.svg",
+      "bytes": 1273,
+      "sha256": "7b35f0c154a44ffbef6f9d5c363e3f560a7e45da2036cae87e5524af2177da08"
+    },
+    {
+      "path": "visual-packs/geometric-qa/cards/card-007.svg",
+      "bytes": 1273,
+      "sha256": "066a417762a0cd5ac39028013fd216513a46b5cb0a08994f9bb5bea2ab717542"
+    },
+    {
+      "path": "visual-packs/geometric-qa/cards/card-008.svg",
+      "bytes": 1273,
+      "sha256": "2aaae643bb579293a4289548da7af8c3a4e981ee338c50790fa242cd5c18b5e1"
+    },
+    {
+      "path": "visual-packs/geometric-qa/cards/card-009.svg",
+      "bytes": 1273,
+      "sha256": "c658ec63119df08ec2585fc5546913acf9855bee5908ea8cab61fec05c620da9"
+    },
+    {
+      "path": "visual-packs/geometric-qa/cards/card-010.svg",
+      "bytes": 1273,
+      "sha256": "1a4706c004a56c4b3f7aac3e9283f35287f6445dc92400f63ed9576a0e2bd665"
+    },
+    {
+      "path": "visual-packs/geometric-qa/cards/card-011.svg",
+      "bytes": 1273,
+      "sha256": "de9ef0e172eaa1c2495888e7345128664771ef76425d18f5fc7fd6b26e16da2c"
+    },
+    {
+      "path": "visual-packs/geometric-qa/cards/card-012.svg",
+      "bytes": 1273,
+      "sha256": "db58153283f9941e328bc8bbd41527a5bbbf0b86d905a50b3726192a0d3d00f5"
+    },
+    {
+      "path": "visual-packs/geometric-qa/cards/card-013.svg",
+      "bytes": 1273,
+      "sha256": "79731c9c12107f585260c00d72fe971f7d990f524e172b62ed6d03c88ebd26ff"
+    },
+    {
+      "path": "visual-packs/geometric-qa/cards/card-014.svg",
+      "bytes": 1273,
+      "sha256": "7dcdd17965775e8625121eb052593473f1440f2434d690b2b87e4defacdbf47a"
+    },
+    {
+      "path": "visual-packs/geometric-qa/cards/card-015.svg",
+      "bytes": 1273,
+      "sha256": "c051511b2708879000a9c755bcdc8c8a5bdb1418d42dab9cec7b66932e5b3d0c"
+    },
+    {
+      "path": "visual-packs/geometric-qa/cards/card-016.svg",
+      "bytes": 1273,
+      "sha256": "7deb84c1d80d2b0193d7f91df2aa3356f2caeee81117fb85ebad4cfa4b244ccf"
+    },
+    {
+      "path": "visual-packs/geometric-qa/cards/card-017.svg",
+      "bytes": 1273,
+      "sha256": "c883787cc3b5b63c4a91d793d25843cf6c7462a5e5f817d3edf764b0f9011f25"
+    },
+    {
+      "path": "visual-packs/geometric-qa/cards/card-018.svg",
+      "bytes": 1273,
+      "sha256": "426def0595a57de628e20c1dfdaeb32c737155e81f708ed9a9c84b868d0beb1c"
+    },
+    {
+      "path": "visual-packs/geometric-qa/cards/card-019.svg",
+      "bytes": 1273,
+      "sha256": "5f59127f9dd4e04501a99e38007981bc471e237686fa3ab2c7915d31a9d03793"
+    },
+    {
+      "path": "visual-packs/geometric-qa/cards/card-020.svg",
+      "bytes": 1273,
+      "sha256": "e2ada12ef9c01bc17c43523118c349d3f6051763563b0732fc6bd4bff104d864"
+    },
+    {
+      "path": "visual-packs/geometric-qa/cards/card-021.svg",
+      "bytes": 1273,
+      "sha256": "01afa22eec2bfacc2c27393cbec36c2f796007dfb2e7f1455a9cba7128d3fe63"
+    },
+    {
+      "path": "visual-packs/geometric-qa/cards/card-022.svg",
+      "bytes": 1273,
+      "sha256": "cacc7f644a716edfc09b319420df953af0d23e211fa7659d84e43a221836a3ce"
+    },
+    {
+      "path": "visual-packs/geometric-qa/cards/card-023.svg",
+      "bytes": 1273,
+      "sha256": "fd4c3e2b28c85a841103fb8f6a5f8d9e3cd73d406c0c373bf04f494a0b73b2c6"
+    },
+    {
+      "path": "visual-packs/geometric-qa/cards/card-024.svg",
+      "bytes": 1273,
+      "sha256": "d775bba16ba4c5f4d32582c3548e19a2d81bde3eba3fff55e73abbef499c9a2c"
+    },
+    {
+      "path": "visual-packs/geometric-qa/cards/card-025.svg",
+      "bytes": 1273,
+      "sha256": "d9b34a5bb092d48798a51db96cd521c9b418b7a35170eb68ed008779246523c3"
+    },
+    {
+      "path": "visual-packs/geometric-qa/cards/card-026.svg",
+      "bytes": 1273,
+      "sha256": "cac8d468e6aa344306d1cf033deb9f318782a2944e00882e20aef3405029e21e"
+    },
+    {
+      "path": "visual-packs/geometric-qa/cards/card-027.svg",
+      "bytes": 1273,
+      "sha256": "c21ac20192504570c1b3d56bf543dc5e2217afae84b1b6b2795ae3f44dd8ce7e"
+    },
+    {
+      "path": "visual-packs/geometric-qa/cards/card-028.svg",
+      "bytes": 1273,
+      "sha256": "9b73a50ea6092837dc9894f97a59215fde384112e2ea6a5631c5faef1c33d593"
+    },
+    {
+      "path": "visual-packs/geometric-qa/cards/card-029.svg",
+      "bytes": 1273,
+      "sha256": "bad6574863e4485c2078461ab24534172a1474ce2537318feb5a6f7c52b7eca9"
+    },
+    {
+      "path": "visual-packs/geometric-qa/cards/card-030.svg",
+      "bytes": 1273,
+      "sha256": "9c51cab7cd891c06cbe7f3d0b47a0f8a2b5f6abcff6361d64228d46e256b0117"
+    },
+    {
+      "path": "visual-packs/geometric-qa/cards/card-031.svg",
+      "bytes": 1273,
+      "sha256": "b6bb3e45bfbccd2de3639ff7dd2b4da601caf8ce604975f0c4deb026a86d3983"
+    },
+    {
+      "path": "visual-packs/geometric-qa/cards/card-032.svg",
+      "bytes": 1273,
+      "sha256": "0355bf3b0844c6c926cd69cc82574681d92a95dfc955a0613a2a59c0f22d6fe7"
+    },
+    {
+      "path": "visual-packs/geometric-qa/cards/card-033.svg",
+      "bytes": 1273,
+      "sha256": "ba4eb403272f791fdeda257da5f325435f181ba29fecedcc9ff523c499831ed0"
+    },
+    {
+      "path": "visual-packs/geometric-qa/cards/card-034.svg",
+      "bytes": 1273,
+      "sha256": "1b11343c7d83db95399b8eb709e078876188d8d18e311cd1dda0ada8c5b93d99"
+    },
+    {
+      "path": "visual-packs/geometric-qa/cards/card-035.svg",
+      "bytes": 1273,
+      "sha256": "9e4130a5ca83c6d775349204e4fcdfa7a82b03badde78c1bb4bb061ac0fec67f"
+    },
+    {
+      "path": "visual-packs/geometric-qa/cards/card-036.svg",
+      "bytes": 1273,
+      "sha256": "c8836c5fdc71530f6b0b77d464e6c11ca1fcc2a7ed5178595d3794f150f73527"
+    },
+    {
+      "path": "visual-packs/geometric-qa/cards/card-037.svg",
+      "bytes": 1273,
+      "sha256": "dcda2a5c618fbef0110d5e08d7331e42a9996050f967f6f61a15b32bc02c7b22"
+    },
+    {
+      "path": "visual-packs/geometric-qa/cards/card-038.svg",
+      "bytes": 1273,
+      "sha256": "36829163e2d2c3050a23b48ffce3fe6d89d9f51628420590afb16db1c9fed571"
+    },
+    {
+      "path": "visual-packs/geometric-qa/cards/card-039.svg",
+      "bytes": 1273,
+      "sha256": "88d39700b921985b8a6975e1099b0672d7262856d7669182666f801ef5f4081e"
+    },
+    {
+      "path": "visual-packs/geometric-qa/cards/card-040.svg",
+      "bytes": 1273,
+      "sha256": "7f09e7e5eaecdbdc6e5d8b6f0d99fcf80389ac94ef09d9accff9f0154f3b10c8"
+    },
+    {
+      "path": "visual-packs/geometric-qa/cards/card-041.svg",
+      "bytes": 1273,
+      "sha256": "543007d659ee59a57046c1d523b5df52d3b314d5a1293cd3aa14e142a81a6afc"
+    },
+    {
+      "path": "visual-packs/geometric-qa/cards/card-042.svg",
+      "bytes": 1273,
+      "sha256": "f644203180499725f99fb6750f9c9b9f2404aac938091a2b1137ca400fa21231"
+    },
+    {
+      "path": "visual-packs/geometric-qa/cards/card-043.svg",
+      "bytes": 1273,
+      "sha256": "4f7a66f6f78f403b958e966a3cdc57a161d69db4b143608ac36f1d03fc206ae0"
+    },
+    {
+      "path": "visual-packs/geometric-qa/cards/card-044.svg",
+      "bytes": 1273,
+      "sha256": "c4eb427c755b335b10e009e043504ce5b842ab7cc572ce7c6488a3d8b2629556"
+    },
+    {
+      "path": "visual-packs/geometric-qa/cards/card-045.svg",
+      "bytes": 1273,
+      "sha256": "9f8352acd38018a0418075b16fb3cc1acf76af4a3ca4da6289b568025f126fb4"
+    },
+    {
+      "path": "visual-packs/geometric-qa/cards/card-046.svg",
+      "bytes": 1273,
+      "sha256": "7ee3718d8bd70990dbd80478b36659e739bb939249a093c67eb9a69a98582e6e"
+    },
+    {
+      "path": "visual-packs/geometric-qa/cards/card-047.svg",
+      "bytes": 1273,
+      "sha256": "8ed9b67473d8c14cfe596c1a1acc74b9c1607ab0728228fb3f4516efff6087ca"
+    },
+    {
+      "path": "visual-packs/geometric-qa/cards/card-048.svg",
+      "bytes": 1273,
+      "sha256": "c802c8675bf7f877443e6b11c3f01fbdad8069dea2d8bc519a3bf1bd3f039013"
+    },
+    {
+      "path": "visual-packs/geometric-qa/cards/card-049.svg",
+      "bytes": 1273,
+      "sha256": "519c02ca1fdf518b9c4d7def95181af341918f46db07c33549973aa123173f1a"
+    },
+    {
+      "path": "visual-packs/geometric-qa/cards/card-050.svg",
+      "bytes": 1273,
+      "sha256": "07baf10b1288805a5f7dbce475ff71f92c6b6a8180d4ed169283bf01051d89d8"
+    },
+    {
+      "path": "visual-packs/geometric-qa/cards/card-051.svg",
+      "bytes": 1273,
+      "sha256": "15a7761368183626bf2ac1c7a47c6a96c8f6c362c450302e27210cae07b90f7a"
+    },
+    {
+      "path": "visual-packs/geometric-qa/cards/card-052.svg",
+      "bytes": 1273,
+      "sha256": "5e006c1dc8292301e30f3d08d1c3bac47eb373efb701151c0a7d0c4b39c72b85"
+    },
+    {
+      "path": "visual-packs/geometric-qa/cards/card-053.svg",
+      "bytes": 1273,
+      "sha256": "020f8d90404358b7caf9596081f364ed1a511dd8b6836ba3df9e4ac6112a94e2"
+    },
+    {
+      "path": "visual-packs/geometric-qa/cards/card-054.svg",
+      "bytes": 1273,
+      "sha256": "b7fcda473c4f074ef8885e92a56c9cfa69b3f71032450e5f1556d8debc766a5c"
+    },
+    {
+      "path": "visual-packs/geometric-qa/cards/card-055.svg",
+      "bytes": 1273,
+      "sha256": "95551fcd5e931c7916b2a4c8dd061f65faf66b658af171aab707172fbd68595a"
+    },
+    {
+      "path": "visual-packs/geometric-qa/cards/card-056.svg",
+      "bytes": 1273,
+      "sha256": "e2006f10d610245ecac02ce520fa1924c79b3d9de9494bb82873f9c2fd70f218"
+    },
+    {
+      "path": "visual-packs/geometric-qa/cards/card-057.svg",
+      "bytes": 1273,
+      "sha256": "bf2ec3dc0690542d62aefa5bcfd8187b449799747a92307fb430b8a86f45f6ca"
+    },
+    {
+      "path": "visual-packs/geometric-qa/cards/card-058.svg",
+      "bytes": 1273,
+      "sha256": "053f18c35f8e3f1f38698136d4098a9deb9c72950b9aaf7efb52f387d03c3cdc"
+    },
+    {
+      "path": "visual-packs/geometric-qa/cards/card-059.svg",
+      "bytes": 1273,
+      "sha256": "12b284019fd9491f58829175038c6a42d40fb0d695afa0efb6b41e0093d7a612"
+    },
+    {
+      "path": "visual-packs/geometric-qa/cards/card-060.svg",
+      "bytes": 1273,
+      "sha256": "18e445791dd36f506992abd46aea6d8f84abcd71a2d94b83143309a553c6a851"
+    },
+    {
+      "path": "visual-packs/geometric-qa/cards/card-061.svg",
+      "bytes": 1273,
+      "sha256": "70bd3c5c6badec4fcf9ee6595bf0e7af4d58d1bc2f1659030f0c31305c9614ea"
+    },
+    {
+      "path": "visual-packs/geometric-qa/cards/card-062.svg",
+      "bytes": 1273,
+      "sha256": "f9c2d361575f629836f8e66e4f3bf54009c4bd10c5317b4e8996ab8457fa4b68"
+    },
+    {
+      "path": "visual-packs/geometric-qa/cards/card-063.svg",
+      "bytes": 1273,
+      "sha256": "3a5fad809546bc9ce4bb42b38fad3299e8ae2b52ad565ddb236a2d89280f6f87"
+    },
+    {
+      "path": "visual-packs/geometric-qa/cards/card-064.svg",
+      "bytes": 1273,
+      "sha256": "a1755d4387bb79ca304fb2775de1f7b003e1aa1b335563116617d7462d01609f"
+    },
+    {
+      "path": "visual-packs/geometric-qa/cards/card-065.svg",
+      "bytes": 1273,
+      "sha256": "deb44032ad21337484b197658058a4545ce2744ca3c789e3557d4cf01b8a89f5"
+    },
+    {
+      "path": "visual-packs/geometric-qa/cards/card-066.svg",
+      "bytes": 1273,
+      "sha256": "220ff9dbb014d425a1b57f949cfa53a62e6f80631e3b7c306dfef0eee190790b"
+    },
+    {
+      "path": "visual-packs/geometric-qa/cards/card-067.svg",
+      "bytes": 1273,
+      "sha256": "bbffbb272452043f2c433f135b6c5ca4a2badd946c264dfea9fde1193b107306"
+    },
+    {
+      "path": "visual-packs/geometric-qa/cards/card-068.svg",
+      "bytes": 1273,
+      "sha256": "073775f6be108f8c79c11f8022e9c71ce3c604225c6b484dbcaf71c44ff77d2a"
+    },
+    {
+      "path": "visual-packs/geometric-qa/cards/card-069.svg",
+      "bytes": 1273,
+      "sha256": "77bb2956aedfb23e955a5985bd0ef2652c0b9d4f6d51cc1a2aebaebb4bd7672c"
+    },
+    {
+      "path": "visual-packs/geometric-qa/cards/card-070.svg",
+      "bytes": 1273,
+      "sha256": "072cfa1486355f98ecd727d487bf3c9db6284818ef50b64e752a4fa454c625a2"
+    },
+    {
+      "path": "visual-packs/geometric-qa/cards/card-071.svg",
+      "bytes": 1273,
+      "sha256": "588232701dd1984871e4c986e6927ff7e2f5807ca8b7a75bab17beb530c4e1b4"
+    },
+    {
+      "path": "visual-packs/geometric-qa/cards/card-072.svg",
+      "bytes": 1273,
+      "sha256": "50293eba20928008f8d7314f89f7a0c59eef5eb48f881cbdf889ee56a3725a1d"
+    },
+    {
+      "path": "visual-packs/geometric-qa/cards/card-073.svg",
+      "bytes": 1273,
+      "sha256": "75f5c2ab697dbafa93aff83460c57a5bf30728580394168ce26249a4d20b04f4"
+    },
+    {
+      "path": "visual-packs/geometric-qa/cards/card-074.svg",
+      "bytes": 1273,
+      "sha256": "2865c79bb854f7680500de186709da15b5b1b495bb8f734cb6c873ba37ab2eeb"
+    },
+    {
+      "path": "visual-packs/geometric-qa/cards/card-075.svg",
+      "bytes": 1273,
+      "sha256": "9884006aafcc33859e08465844a83899ccdc2630f3cc544dafa006e553368b72"
+    },
+    {
+      "path": "visual-packs/geometric-qa/cards/card-076.svg",
+      "bytes": 1273,
+      "sha256": "57e4c399cfde4936b455dec5cf8b792966fd9cd42d0e2849a9767168f96fb65c"
+    },
+    {
+      "path": "visual-packs/geometric-qa/cards/card-077.svg",
+      "bytes": 1273,
+      "sha256": "a9da7a217560d579ad8edc1e787d5a2adcae8c7a91ec430895c33f2570a1b717"
+    },
+    {
+      "path": "visual-packs/geometric-qa/cards/card-078.svg",
+      "bytes": 1273,
+      "sha256": "2c90ed19435c9ae21ec173931b6697240b7b5a20493a36e1ed70cac1710ae672"
+    },
+    {
+      "path": "visual-packs/geometric-qa/cards/card-079.svg",
+      "bytes": 1273,
+      "sha256": "2ca49748963060efba3537ac27c59b34ee00a30992fa22cb029f628855714d1c"
+    },
+    {
+      "path": "visual-packs/geometric-qa/cards/card-080.svg",
+      "bytes": 1273,
+      "sha256": "c591c6e5a0a0cbfdd15db77d85ebe66d6cd653553d035220a68afc80ada96d6f"
+    },
+    {
+      "path": "visual-packs/geometric-qa/cards/card-081.svg",
+      "bytes": 1273,
+      "sha256": "3215d58ec9b78964685dd985db9456ac8085694353f1f3f52a9d5ee2b113aa99"
+    },
+    {
+      "path": "visual-packs/geometric-qa/cards/card-082.svg",
+      "bytes": 1273,
+      "sha256": "4ce14a2c9396dda2f855e9ed2d338a2e8cef4e7e6772e5cf1358bc3f7cd645ad"
+    },
+    {
+      "path": "visual-packs/geometric-qa/cards/card-083.svg",
+      "bytes": 1273,
+      "sha256": "a180dc2ab8237d79454580d888b902c738eb96c7ea944fae908623d145f39267"
+    },
+    {
+      "path": "visual-packs/geometric-qa/cards/card-084.svg",
+      "bytes": 1273,
+      "sha256": "2ac725e27a74e1f2991de9092c0f240ae6f16a37ebe6ef288293f709113aba36"
+    },
+    {
+      "path": "visual-packs/geometric-qa/cards/card-085.svg",
+      "bytes": 1273,
+      "sha256": "66bbeab7feb55129ab22f03ef46904dc0d3f9fb5d639500f808318fd2edb9f26"
+    },
+    {
+      "path": "visual-packs/geometric-qa/cards/card-086.svg",
+      "bytes": 1273,
+      "sha256": "b60800d0b0008750bbbfd5b4388269d414137ef8be6403a2f15d7ff60ba712bb"
+    },
+    {
+      "path": "visual-packs/geometric-qa/cards/card-087.svg",
+      "bytes": 1273,
+      "sha256": "a9473d046523b4c2e0fbbc14e1f237e75e36cf6088e9e438eec2824fc3852cba"
+    },
+    {
+      "path": "visual-packs/geometric-qa/cards/card-088.svg",
+      "bytes": 1273,
+      "sha256": "1d783e12909d4aafd741105e21928cff3fdc51eb954d813509d276cf4b7f7413"
+    },
+    {
+      "path": "visual-packs/geometric-qa/cards/card-089.svg",
+      "bytes": 1273,
+      "sha256": "129a871aea63494226d0bed8c178e18c04e208a72b010eb1e491a60bfd31ee3c"
+    },
+    {
+      "path": "visual-packs/geometric-qa/cards/card-090.svg",
+      "bytes": 1273,
+      "sha256": "2268c362ee6a9968bcd7998d7cfbf6f6c15968cd05c1ca89a24f5b0f0c2520ed"
+    },
+    {
+      "path": "visual-packs/geometric-qa/cards/card-091.svg",
+      "bytes": 1273,
+      "sha256": "df87429e73d30eaa2e3749c1c1c9285060563d4cb16fb1f951afce1690929333"
+    },
+    {
+      "path": "visual-packs/geometric-qa/cards/card-092.svg",
+      "bytes": 1273,
+      "sha256": "0a6f27eeaaf289913b94354fa0d3687d918c9ed5c1b5ea90bae3d818ec621f4e"
+    },
+    {
+      "path": "visual-packs/geometric-qa/cards/card-093.svg",
+      "bytes": 1273,
+      "sha256": "6c119b68094535c8a985a238bddacd120f0f951d249a9bec02c2ad0f6e7667fd"
+    },
+    {
+      "path": "visual-packs/geometric-qa/cards/card-094.svg",
+      "bytes": 1273,
+      "sha256": "ad85e46ebc4116246442db518b3997d4227ac09ceb8021fc531fd65bed0fef50"
+    },
+    {
+      "path": "visual-packs/geometric-qa/cards/card-095.svg",
+      "bytes": 1273,
+      "sha256": "d4e76d6bd487ed0746836d10148ebfe8a9e591deb6987fc0bd239ad5540e41ea"
+    },
+    {
+      "path": "visual-packs/geometric-qa/cards/card-096.svg",
+      "bytes": 1273,
+      "sha256": "e599605778088061cc8da9ea5c00b7e8ca370db5897ce07f31dac00bcd72ca79"
+    },
+    {
+      "path": "visual-packs/geometric-qa/cards/card-097.svg",
+      "bytes": 1273,
+      "sha256": "e1f8312bffb8ce216f8485f23e69b3f4623792e644ff6a95bcc732061dd2c143"
+    },
+    {
+      "path": "visual-packs/geometric-qa/cards/card-098.svg",
+      "bytes": 1273,
+      "sha256": "1e351c434f7deba9b957918c560f23057a12167dd413a539b794bf9ee6c1488c"
+    }
+  ],
+  "companionPages": [
+    {
+      "path": "visual-packs/geometric-qa/guide.html",
+      "bytes": 4075,
+      "sha256": "31d3819e8827ed809a4fb8e5d11468b740015fbf2ee229a760d2e25e0b385966",
+      "provenance": "Original author-written QA controls only, no official game-book images"
+    },
+    {
+      "path": "visual-packs/geometric-qa/guide.css",
+      "bytes": 2189,
+      "sha256": "2f00cec738ea1ec3302199311095f01ccbebc7bab0e738cdeeb54844c7d189c5",
+      "provenance": "Original author-written QA controls only, no official game-book images"
+    }
+  ]
+}

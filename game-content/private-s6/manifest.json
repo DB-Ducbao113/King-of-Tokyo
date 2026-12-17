@@ -1,0 +1,228 @@
+{
+  "schema": 1,
+  "profile": "private-s6-gameplay-content",
+  "engine": "s6-original",
+  "canonicalEnglishCards": 98,
+  "presentationTranslationsVi": 98,
+  "originalGameExpressionIncluded": true,
+  "thirdPartyCharacterNamesIncluded": true,
+  "independentGameRulesProvided": false,
+  "legalReviewStatus": "BLOCKED",
+  "rightsCleared": false,
+  "commercialLicenseEvidence": null,
+  "SteamUploadAuthorized": false,
+  "separation": "Gameplay logic and protected expression are hashed and classified; geometric UI labels do not change canonical ids, effects, or translations.",
+  "sourceOwnership": "Not verified; third-party game copyright, characters and translations require explicit review.",
+  "files": [
+    {
+      "path": "research/s5/damage.mjs",
+      "bytes": 23692,
+      "sha256": "ca9bbfc1a26aff10a678efa6df8ace79cead6e7339eaff051153858c0f015186",
+      "category": "canonical-engine-implementation"
+    },
+    {
+      "path": "research/s5/dice.mjs",
+      "bytes": 9918,
+      "sha256": "5d6ca67d1d257edac855e9b3b8168c3ac757faae32eaf19834038e74e58663ef",
+      "category": "canonical-engine-implementation"
+    },
+    {
+      "path": "research/s5/engine.mjs",
+      "bytes": 13343,
+      "sha256": "d5f5bd207ee92be2a39dff702cf8d5d04c7b90d812c6030909b775e95c7e83a5",
+      "category": "canonical-engine-implementation"
+    },
+    {
+      "path": "research/s5/event-rules.mjs",
+      "bytes": 8067,
+      "sha256": "e71d9ac1f21902d8881d96132d6b917f07a917f4813632ab5bc471d8406b9080",
+      "category": "canonical-engine-implementation"
+    },
+    {
+      "path": "research/s5/evolution-rules.mjs",
+      "bytes": 3771,
+      "sha256": "30275dc7956c77ce02494c934de0aa3d536591e2ae777032c59ab3a295d15e16",
+      "category": "canonical-engine-implementation"
+    },
+    {
+      "path": "research/s5/evolution.mjs",
+      "bytes": 4798,
+      "sha256": "80d4d8b80ac7841b4530ce9796b6d65f8acb2c9e685a9be0be16ccc5511160af",
+      "category": "canonical-engine-implementation"
+    },
+    {
+      "path": "research/s5/first-player.mjs",
+      "bytes": 5910,
+      "sha256": "c94d7d2a8db6ef7a945940610ba67b4c85be4a5c07ad22bc7fbf182b636580f8",
+      "category": "canonical-engine-implementation"
+    },
+    {
+      "path": "research/s5/lifecycle.mjs",
+      "bytes": 16213,
+      "sha256": "72eba1f783120b0d02a1d08853168fdc3bf245e4a4baf35f7aa2401a9cf4e6f3",
+      "category": "canonical-engine-implementation"
+    },
+    {
+      "path": "research/s5/market.mjs",
+      "bytes": 8332,
+      "sha256": "d2cc24ead6cec9d328c01d907aa117c13a9c860b9431d94f017c295f48693627",
+      "category": "canonical-engine-implementation"
+    },
+    {
+      "path": "research/s5/model.mjs",
+      "bytes": 2286,
+      "sha256": "0afd6574f55a7fb9c278e81537cb1df3118bc4371e4ec78c417ecb58323b19c9",
+      "category": "canonical-engine-implementation"
+    },
+    {
+      "path": "research/s5/power-rules.mjs",
+      "bytes": 13449,
+      "sha256": "c15655487ad4880f9aec209f69e9466bd208b20ef68e7aab8c73e3a1fb374acd",
+      "category": "canonical-engine-implementation"
+    },
+    {
+      "path": "research/s5/registry.mjs",
+      "bytes": 3995,
+      "sha256": "8945f986861010b5302f21dc77bed60c340cfa535802223227f319de818a5e2b",
+      "category": "canonical-engine-implementation"
+    },
+    {
+      "path": "research/s5/reroll-actions.mjs",
+      "bytes": 805,
+      "sha256": "59e9631a731b2fc9f458abf78882927298ac23571135a3025193887cd40fe22b",
+      "category": "canonical-engine-implementation"
+    },
+    {
+      "path": "research/s5/roll.mjs",
+      "bytes": 11186,
+      "sha256": "c974fdc711dff344e133fb3161f6a88b8d8020712f869bbcf26cecc47bbc977e",
+      "category": "canonical-engine-implementation"
+    },
+    {
+      "path": "research/s5/rules.mjs",
+      "bytes": 3990,
+      "sha256": "73d27597c63a599661be1c6ea62e62cb91bbcc5c0f5ee23a47388ffe5b296674",
+      "category": "canonical-engine-implementation"
+    },
+    {
+      "path": "research/s5/runtime.mjs",
+      "bytes": 9102,
+      "sha256": "4f7e673199af1c8ba4527b6757c672a760a1bdea42cf3dd1f4a14e138d44a18d",
+      "category": "canonical-engine-implementation"
+    },
+    {
+      "path": "research/s5/s6-combat-rules.mjs",
+      "bytes": 6994,
+      "sha256": "282483db28b87b670309f72cbea8c1186df5ab5df288f049fd92dac5a170076b",
+      "category": "canonical-engine-implementation"
+    },
+    {
+      "path": "research/s5/s6-final-combat.mjs",
+      "bytes": 4443,
+      "sha256": "4a1792e98ebf42c40e84f377917b95ca9539e6d4bfb0bb768533a80152a524d0",
+      "category": "canonical-engine-implementation"
+    },
+    {
+      "path": "research/s5/s6-final-market.mjs",
+      "bytes": 1879,
+      "sha256": "a67893df432f059da506b579c0b4bdafd1f4cbeb70188c84ff4225c6a8f288c8",
+      "category": "canonical-engine-implementation"
+    },
+    {
+      "path": "research/s5/s6-final-roll.mjs",
+      "bytes": 3638,
+      "sha256": "89405d217173cd30584b90ccceb633d00cd49e5acb1733b8c3d37c7a995e1be6",
+      "category": "canonical-engine-implementation"
+    },
+    {
+      "path": "research/s5/s6-market-rules.mjs",
+      "bytes": 6486,
+      "sha256": "0c2a8141b8d9a2947b7d9642bd1bc7c2336fc602a3cd9388b41d7ce6dff5ed8c",
+      "category": "canonical-engine-implementation"
+    },
+    {
+      "path": "research/s5/s6-roll-rules.mjs",
+      "bytes": 8058,
+      "sha256": "96ef601a0fac37ffd020d49f62d27dcc21b15ce35fb56c49ff28e4a3fd23afbf",
+      "category": "canonical-engine-implementation"
+    },
+    {
+      "path": "research/s5/state.mjs",
+      "bytes": 15105,
+      "sha256": "fb786ffbbf012a5251da910c4db910305d0691168a638c908402b8034fdf6c28",
+      "category": "canonical-engine-implementation"
+    },
+    {
+      "path": "research/s5/trace.mjs",
+      "bytes": 1598,
+      "sha256": "572f6da132d6ff0bc9e6364f2f42a8d695eec66004fd02e96b80cbb2fc59aa82",
+      "category": "canonical-engine-implementation"
+    },
+    {
+      "path": "research/s2/card-mechanics.json",
+      "bytes": 126815,
+      "sha256": "3ff755d539dca14c0b3e5d95d117147d2643caf76709698b05815f4f1fd89d52",
+      "category": "expressive-gameplay-data-or-translation"
+    },
+    {
+      "path": "research/s2/reference_rules.mjs",
+      "bytes": 5843,
+      "sha256": "732d8d928fe395b46340a49efd4023718f2b7101fc961b92b21818c06b76f9b5",
+      "category": "gameplay-reference-and-presentation-copy"
+    },
+    {
+      "path": "research/s2/reference_community_cases.mjs",
+      "bytes": 5254,
+      "sha256": "e3dea7836f596dc71a1bfca15e11e61ad1c5e6212a8ba99ab661917c6fc50803",
+      "category": "gameplay-reference-and-presentation-copy"
+    },
+    {
+      "path": "research/s2/house_rule_core.mjs",
+      "bytes": 8491,
+      "sha256": "87b2bd96d592a3c933ac7ade2db97dcbf73f61a1c2f390ba9279fc1095a9f3bb",
+      "category": "gameplay-reference-and-presentation-copy"
+    },
+    {
+      "path": "research/s7/cinematic/i18n/cards.vi.json",
+      "bytes": 23634,
+      "sha256": "1cf7e3a9c4ca21e9ca6989e68fee4a360b91578d306398b23e9af0f6e55237fe",
+      "category": "expressive-gameplay-data-or-translation"
+    },
+    {
+      "path": "research/s7/cinematic/i18n/locale.mjs",
+      "bytes": 23277,
+      "sha256": "0a9695a4de9b3fafbfc375649bb897a2db39e902a72bd33ddbdc1ed15526fb72",
+      "category": "gameplay-reference-and-presentation-copy"
+    },
+    {
+      "path": "research/s7/cinematic/choice-copy.mjs",
+      "bytes": 8879,
+      "sha256": "f5b6300e39a93344a049604ae3fd6167ceef5e3a156ab3ff0de23801c702a8ea",
+      "category": "gameplay-reference-and-presentation-copy"
+    },
+    {
+      "path": "research/s7/cinematic/feedback.mjs",
+      "bytes": 11844,
+      "sha256": "ceec9aa7fc49b583fcde2ccd4f6f17c9f26e636ece186ca219fb5cf291e2c2b8",
+      "category": "gameplay-reference-and-presentation-copy"
+    },
+    {
+      "path": "research/s7/cinematic/auto-setup.mjs",
+      "bytes": 3408,
+      "sha256": "f12d822840a864a8e2abf781b1e8cb2d72400a1e0686846560b826f7548853cd",
+      "category": "gameplay-reference-and-presentation-copy"
+    },
+    {
+      "path": "research/s7/session.mjs",
+      "bytes": 1639,
+      "sha256": "2dcd00aadccf94ec087dedb84632a5d9eb1b0a87272003f6d78186b48f0f544f",
+      "category": "gameplay-reference-and-presentation-copy"
+    },
+    {
+      "path": "research/s7/actions.mjs",
+      "bytes": 9932,
+      "sha256": "8446e0369940f0605a154764fa2f896fec4ff85d91d9b04e703ecddc2ea11297",
+      "category": "gameplay-reference-and-presentation-copy"
+    }
+  ]
+}

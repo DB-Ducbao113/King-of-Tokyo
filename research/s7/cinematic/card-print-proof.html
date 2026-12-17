@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Đối chiếu tên và biểu tượng gốc — Chỉ dịch cơ chế</title>
+  <style>
+    :root{color-scheme:dark;font:15px/1.5 system-ui,-apple-system,sans-serif;background:#171917;color:#e9e5dc}
+    *{box-sizing:border-box}
+    body{margin:0}
+    header{display:flex;gap:14px;align-items:center;flex-wrap:wrap;padding:14px 20px;
+      border-bottom:1px solid #494b44;background:#232824}
+    h1{margin:0;font-size:16px;letter-spacing:.035em}
+    header a{margin-left:auto;color:#e6c69b;text-decoration:none}
+    main{padding:16px;max-width:1800px;margin:auto}
+    .controls{display:flex;align-items:center;flex-wrap:wrap;gap:12px;margin-bottom:14px}
+    select,button{font:inherit;padding:12px 14px;border:1px solid #82857b;background:#2b322d;color:#f6f5eb;border-radius:8px;min-height:44px}
+    select{max-width:100%}
+    .explain{font-size:13px;color:#bec4b8;max-width:1020px;margin:8px 0 22px}
+    .grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:15px}
+    figure{margin:0;background:#222922;padding:12px;border-radius:12px;border:1px solid #50584d;
+      display:flex;flex-direction:column;gap:10px}
+    figcaption{font-weight:750;font-size:14px}
+    .art{height:min(68vh,740px);width:100%;display:flex;align-items:center;justify-content:center;
+      overflow:hidden;background:repeating-conic-gradient(#44483f 0% 25%,#393d37 0% 50%) 0/20px 20px}
+    .art img{max-width:100%;max-height:100%;object-fit:contain;cursor:zoom-in}
+    figure p{font-size:12px;margin:0;color:#c7c7bc}
+    .facts{padding:15px 0;color:#e0dece;font-size:13px}
+    @media(max-width:750px){main{padding:10px}.grid{grid-template-columns:1fr}.art{height:auto;max-height:700px;min-height:220px}
+      .art img{max-height:670px}.controls{align-items:stretch}}
+  </style>
+</head>
+<body>
+<header>
+  <h1>ĐỐI CHIẾU THẺ VI — CHỈ DỊCH CƠ CHẾ</h1>
+  <a id="studioLink" href="card3d-gallery.html?lang=vi">Xem thẻ này trong 3D</a>
+</header>
+<main>
+  <div class="controls">
+    <label for="sample">Thẻ cần kiểm tra</label>
+    <select id="sample">
+      <option value="energy-urban-remodeler">Power · Urban Remodeler</option>
+      <option value="energy-alpha-scavenger">Power · Alpha Scavenger</option>
+      <option value="event-city-in-flames">Event · City in Flames</option>
+      <option value="event-blinding-spotlights">Event · Blinding Spotlights</option>
+      <option value="evo-ghidorah-3-headed">Evolution · Ghidorah / 3 Headed</option>
+      <option value="evo-godzilla-amphibious">Evolution · Godzilla / Amphibious</option>
+    </select>
+    <button id="compare" type="button">Kiểm tra ảnh theo kích thước gốc</button>
+  </div>
+  <p class="explain">
+    Bản bên phải là ảnh VI đang dùng trong game: giữ nguyên tên thẻ,
+    artwork, nhãn KEEP / DISCARD / EVENT và biểu tượng trên thẻ.
+    Chỉ phần cơ chế được in lại bằng tiếng Việt, với tim, vuốt và các
+    hình xúc xắc được cắt từ ảnh in gốc. Những pixel ẩn dưới chữ tiếng
+    Anh trong scan phẳng chỉ có thể phục hồi gần đúng.
+  </p>
+  <div class="grid">
+    <figure>
+      <figcaption>1 · Ảnh EN gốc (không thay đổi)</figcaption>
+      <div class="art"><img id="original" alt="Thẻ in tiếng Anh gốc"></div>
+      <p>Ảnh scan gốc dùng để so sánh toàn bộ màu nền và hình minh họa.</p>
+    </figure>
+    <figure>
+      <figcaption>2 · Bản VI cũ (dịch cả tên thẻ)</figcaption>
+      <div class="art"><img id="old" alt="Bản in Việt cũ"></div>
+      <p>Cách cũ đã vẽ lại bảng tên hoặc nền giấy. Đây là lỗi cần loại bỏ.</p>
+    </figure>
+    <figure>
+      <figcaption>3 · Bản VI mới (chỉ dịch luật; giữ tên và icon gốc)</figcaption>
+      <div class="art"><img id="new" alt="Ảnh in luật tiếng Việt, tên thẻ tiếng Anh gốc"></div>
+      <p>Chỉ vùng mô tả cơ chế được thay bằng chữ Việt và biểu tượng gốc.</p>
+    </figure>
+  </div>
+  <p class="facts" id="stats" aria-live="polite">Đang nạp dữ liệu kiểm tra.</p>
+</main>
+<script type="module">
+  const root="../../../assets/card-scans/atlas-cards/";
+  const manifest=await fetch(root+"vi-mechanics-only/manifest.json").then(r=>r.json());
+  const byId=new Map(manifest.items.map(item=>[item.id,item]));
+  const select=document.getElementById("sample");
+  const requested=new URLSearchParams(location.search).get("id");
+  const initial=requested&&byId.has(requested)?requested:select.value;
+  const all=[...byId.values()].sort((a,b)=>a.kind.localeCompare(b.kind)||a.id.localeCompare(b.id));
+  select.replaceChildren(...all.map(item=>{
+    const option=document.createElement("option");
+    option.value=item.id;
+    option.textContent=item.kind.toUpperCase()+" · "+item.id;
+    return option;
+  }));
+  select.value=initial;
+  const draw=()=>{
+    const id=select.value,stats=byId.get(id);
+    const asset=[
+      ["original",root+"native/"+id+".png"],
+      ["old",root+"vi-print/preview/"+id+".webp"],
+      ["new",root+"vi-mechanics-only/preview/"+id+".webp"],
+    ];
+    for(const [element,url] of asset){
+      const image=document.getElementById(element);
+      image.src=url;
+      image.onclick=()=>window.open(url,"_blank","noopener");
+    }
+    const percentage=stats?(stats.modifiedNativePixels/
+      (stats.native[0]*stats.native[1])*100).toFixed(2)+"%":"—";
+    const iconCount=stats?.originalIconsRetainedInVietnameseRules??0;
+    document.getElementById("stats").textContent=
+      "Mẫu: "+id+" · Pixel ảnh nguồn thay ở ô luật: "+percentage+
+      " · Ngoài ô luật: "+(stats?.backgroundPixelsChangedOutsideRules??"—")+
+      " pixel · Icon gốc in trong cơ chế: "+iconCount+
+      " · Tên và minh họa gốc được giữ.";
+    document.getElementById("studioLink").href=
+      "card3d-gallery.html?lang=vi&quality=4k&id="+
+      encodeURIComponent(id);
+  };
+  select.addEventListener("change",draw);
+  document.getElementById("compare").addEventListener("click",()=>{
+    const image=document.getElementById("new");window.open(image.src,"_blank","noopener");
+  });
+  draw();
+</script>
+</body>
+</html>

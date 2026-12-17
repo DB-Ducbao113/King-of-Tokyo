@@ -1,0 +1,4209 @@
+{
+  "cards": [
+    {
+      "id": "evo-godzilla-regeneration",
+      "name": "Regeneration",
+      "deck": "evolution",
+      "type": "permanent",
+      "monster": "godzilla",
+      "cost": null,
+      "effect_paraphrase": "Whenever Godzilla gains Health, add 1 additional Health to that gain.",
+      "timing": [
+        "on_health_gain"
+      ],
+      "conditions": [],
+      "actions": [
+        {
+          "kind": "add_to_health_gain",
+          "amount": 1,
+          "target": "self",
+          "resource": "hp"
+        }
+      ],
+      "duration": "while_active",
+      "ambiguities": [
+        "Interaction with multiple simultaneous healing modifiers and the health cap is not specified on the card."
+      ],
+      "confidence": "verified_print",
+      "evidence": {
+        "sheet": "godzillaPU.jpg",
+        "row": 0,
+        "col": 0,
+        "image": "assets/card-scans/atlas-cards/native/evo-godzilla-regeneration.png"
+      },
+      "s2_status": "PRINT_VERIFIED_RULE_QUESTION",
+      "gameplay_implementation_verified": false
+    },
+    {
+      "id": "evo-godzilla-heat-ray",
+      "name": "Heat Ray",
+      "deck": "evolution",
+      "type": "permanent",
+      "monster": "godzilla",
+      "cost": null,
+      "effect_paraphrase": "Every Monster damaged by Godzilla's rolled Smash results loses 1 additional Health.",
+      "timing": [
+        "on_smash_damage"
+      ],
+      "conditions": [
+        {
+          "kind": "target_damaged_by_owner_smash"
+        }
+      ],
+      "actions": [
+        {
+          "kind": "additional_health_loss",
+          "amount": 1,
+          "target": "each_monster_hit_by_own_smash",
+          "resource": "hp"
+        }
+      ],
+      "duration": "while_active",
+      "ambiguities": [
+        "Ordering against damage prevention and other Smash damage modifiers is not printed."
+      ],
+      "confidence": "verified_print",
+      "evidence": {
+        "sheet": "godzillaPU.jpg",
+        "row": 0,
+        "col": 1,
+        "image": "assets/card-scans/atlas-cards/native/evo-godzilla-heat-ray.png"
+      },
+      "s2_status": "PRINT_VERIFIED_RULE_QUESTION",
+      "gameplay_implementation_verified": false
+    },
+    {
+      "id": "evo-godzilla-amphibious",
+      "name": "Amphibious",
+      "deck": "evolution",
+      "type": "permanent",
+      "monster": "godzilla",
+      "cost": null,
+      "effect_paraphrase": "Godzilla cannot lose Health while this remains active; on each of Godzilla's turns, either forgo that turn and recover 3 Health or discard this Evolution.",
+      "timing": [
+        "on_health_loss",
+        "on_own_turn"
+      ],
+      "conditions": [],
+      "actions": [
+        {
+          "kind": "prevent_health_loss",
+          "amount": null,
+          "target": "self",
+          "resource": "hp"
+        },
+        {
+          "kind": "choose_one",
+          "amount": null,
+          "target": "self",
+          "resource": "turn_or_evolution",
+          "options": [
+            {
+              "kind": "skip_turn_and_gain_health",
+              "amount": 3,
+              "resource": "hp"
+            },
+            {
+              "kind": "discard_this_evolution",
+              "amount": null,
+              "resource": "evolution_card"
+            }
+          ]
+        }
+      ],
+      "duration": "while_active_until_discarded",
+      "ambiguities": [
+        "The precise point on the owner's turn when the compulsory skip-versus-discard choice occurs, and its priority relative to start-of-turn rewards, is not specified."
+      ],
+      "confidence": "verified_print",
+      "evidence": {
+        "sheet": "godzillaPU.jpg",
+        "row": 0,
+        "col": 2,
+        "image": "assets/card-scans/atlas-cards/native/evo-godzilla-amphibious.png"
+      },
+      "s2_status": "PRINT_VERIFIED_RULE_QUESTION",
+      "gameplay_implementation_verified": false
+    },
+    {
+      "id": "evo-godzilla-rugged-armor",
+      "name": "Rugged Armor",
+      "deck": "evolution",
+      "type": "permanent",
+      "monster": "godzilla",
+      "cost": null,
+      "effect_paraphrase": "May turn this Evolution face down to prevent 1 Health of an impending loss; restore it face up at the beginning of Godzilla's turn.",
+      "timing": [
+        "on_health_loss",
+        "on_own_turn_start"
+      ],
+      "conditions": [
+        {
+          "kind": "card_is_face_up_for_prevention"
+        }
+      ],
+      "actions": [
+        {
+          "kind": "flip_face_down",
+          "amount": null,
+          "target": "this_evolution",
+          "resource": "card_state"
+        },
+        {
+          "kind": "prevent_health_loss",
+          "amount": 1,
+          "target": "self",
+          "resource": "hp"
+        },
+        {
+          "kind": "flip_face_up_at_turn_start",
+          "amount": null,
+          "target": "this_evolution",
+          "resource": "card_state"
+        }
+      ],
+      "duration": "repeatable_when_face_up;face_down_until_next_owner_turn",
+      "ambiguities": [
+        "Timing among simultaneous health-loss prevention effects is not resolved by the card."
+      ],
+      "confidence": "verified_print",
+      "evidence": {
+        "sheet": "godzillaPU.jpg",
+        "row": 0,
+        "col": 3,
+        "image": "assets/card-scans/atlas-cards/native/evo-godzilla-rugged-armor.png"
+      },
+      "s2_status": "PRINT_VERIFIED_RULE_QUESTION",
+      "gameplay_implementation_verified": false
+    },
+    {
+      "id": "evo-godzilla-cultural-ambassador",
+      "name": "Cultural Ambassador",
+      "deck": "evolution",
+      "type": "permanent",
+      "monster": "godzilla",
+      "cost": null,
+      "effect_paraphrase": "Receive 1 additional Victory Point when beginning Godzilla's turn in Tokyo.",
+      "timing": [
+        "on_own_turn_start"
+      ],
+      "conditions": [
+        {
+          "kind": "owner_in_tokyo_at_turn_start"
+        }
+      ],
+      "actions": [
+        {
+          "kind": "gain",
+          "amount": 1,
+          "target": "self",
+          "resource": "vp"
+        }
+      ],
+      "duration": "while_active",
+      "ambiguities": [
+        "Priority with normal Tokyo turn-start scoring or competing turn-start modifiers is not specified."
+      ],
+      "confidence": "verified_print",
+      "evidence": {
+        "sheet": "godzillaPU.jpg",
+        "row": 1,
+        "col": 0,
+        "image": "assets/card-scans/atlas-cards/native/evo-godzilla-cultural-ambassador.png"
+      },
+      "s2_status": "PRINT_VERIFIED_RULE_QUESTION",
+      "gameplay_implementation_verified": false
+    },
+    {
+      "id": "evo-godzilla-king-of-monsters",
+      "name": "King of Monsters",
+      "deck": "evolution",
+      "type": "temporary",
+      "monster": "godzilla",
+      "cost": null,
+      "effect_paraphrase": "If Godzilla has defeated any Monster during the current turn, gain 5 Victory Points.",
+      "timing": [
+        "on_use"
+      ],
+      "conditions": [
+        {
+          "kind": "owner_defeated_monster_this_turn"
+        }
+      ],
+      "actions": [
+        {
+          "kind": "gain",
+          "amount": 5,
+          "target": "self",
+          "resource": "vp"
+        }
+      ],
+      "duration": "single_use_then_discard",
+      "ambiguities": [
+        "Whether defeating a Monster and a separate endgame check can interrupt this activation is not specified."
+      ],
+      "confidence": "verified_print",
+      "evidence": {
+        "sheet": "godzillaPU.jpg",
+        "row": 1,
+        "col": 1,
+        "image": "assets/card-scans/atlas-cards/native/evo-godzilla-king-of-monsters.png"
+      },
+      "s2_status": "PRINT_VERIFIED_RULE_QUESTION",
+      "gameplay_implementation_verified": false
+    },
+    {
+      "id": "evo-godzilla-hand-to-hand",
+      "name": "Hand to Hand",
+      "deck": "evolution",
+      "type": "temporary",
+      "monster": "godzilla",
+      "cost": null,
+      "effect_paraphrase": "When another Monster's Smash roll causes Godzilla to lose Health, that Monster loses 3 Health in retaliation.",
+      "timing": [
+        "on_health_loss_from_smash",
+        "on_opponent_turn"
+      ],
+      "conditions": [
+        {
+          "kind": "owner_loses_health_from_other_monsters_rolled_smash"
+        }
+      ],
+      "actions": [
+        {
+          "kind": "lose",
+          "amount": 3,
+          "target": "attacking_monster",
+          "resource": "hp"
+        }
+      ],
+      "duration": "single_use_then_discard",
+      "ambiguities": [
+        "Reaction priority with health-loss prevention and elimination is not printed; the reaction can arise on an opponent's turn."
+      ],
+      "confidence": "verified_print",
+      "evidence": {
+        "sheet": "godzillaPU.jpg",
+        "row": 1,
+        "col": 2,
+        "image": "assets/card-scans/atlas-cards/native/evo-godzilla-hand-to-hand.png"
+      },
+      "s2_status": "PRINT_VERIFIED_RULE_QUESTION",
+      "gameplay_implementation_verified": false
+    },
+    {
+      "id": "evo-godzilla-it-learns",
+      "name": "It Learns",
+      "deck": "evolution",
+      "type": "temporary",
+      "monster": "godzilla",
+      "cost": null,
+      "effect_paraphrase": "Gain 2 Dice Tokens if Godzilla has bought at least two Power cards during this turn.",
+      "timing": [
+        "on_use",
+        "after_power_purchase"
+      ],
+      "conditions": [
+        {
+          "kind": "power_cards_bought_this_turn_at_least",
+          "amount": 2
+        }
+      ],
+      "actions": [
+        {
+          "kind": "gain",
+          "amount": 2,
+          "target": "self",
+          "resource": "dice_token"
+        }
+      ],
+      "duration": "single_use_then_discard",
+      "ambiguities": [
+        "The card does not establish a precise play window after the qualifying purchases."
+      ],
+      "confidence": "verified_print",
+      "evidence": {
+        "sheet": "godzillaPU.jpg",
+        "row": 1,
+        "col": 3,
+        "image": "assets/card-scans/atlas-cards/native/evo-godzilla-it-learns.png"
+      },
+      "s2_status": "PRINT_VERIFIED_RULE_QUESTION",
+      "gameplay_implementation_verified": false
+    },
+    {
+      "id": "event-city-alarms",
+      "name": "City Alarms",
+      "deck": "energy",
+      "type": "event",
+      "cost": 3,
+      "effect_paraphrase": "While this Event remains face up, every monster rolls one fewer die. When the Event is bought and discarded, its purchaser gains three Dice Tokens.",
+      "timing": [
+        "while_in_play",
+        "on_discard"
+      ],
+      "conditions": [
+        {
+          "kind": "description",
+          "text": "Applies to every monster while the Event is face up."
+        }
+      ],
+      "actions": [
+        {
+          "timing": "while_in_play",
+          "kind": "reduce_dice_rolled",
+          "amount": 1,
+          "target": "all_monsters",
+          "resource": "dice"
+        },
+        {
+          "timing": "on_discard",
+          "kind": "gain",
+          "amount": 3,
+          "target": "purchaser",
+          "resource": "dice_token"
+        }
+      ],
+      "duration": "while_in_play",
+      "ambiguities": [],
+      "confidence": "verified_print",
+      "evidence": {
+        "sheet": "powerDeck.jpg",
+        "row": 0,
+        "col": 0,
+        "image": "assets/card-scans/atlas-cards/native/event-city-alarms.png"
+      },
+      "monster": null,
+      "s2_status": "PRINT_VERIFIED",
+      "gameplay_implementation_verified": false
+    },
+    {
+      "id": "energy-omega-power-plant",
+      "name": "Omega Power Plant",
+      "deck": "energy",
+      "type": "keep",
+      "monster": null,
+      "cost": 7,
+      "effect_paraphrase": "Each time the owner rerolls a die showing Energy, gain one Energy.",
+      "timing": [
+        "on_reroll"
+      ],
+      "conditions": [
+        {
+          "kind": "description",
+          "text": "die being rerolled shows energy"
+        }
+      ],
+      "actions": [
+        {
+          "kind": "gain_per_matching_die_rerolled",
+          "amount": 1,
+          "target": "self",
+          "resource": "energy"
+        }
+      ],
+      "duration": "while held",
+      "ambiguities": [],
+      "confidence": "verified_print",
+      "evidence": {
+        "sheet": "powerDeck.jpg",
+        "row": 0,
+        "col": 1,
+        "image": "assets/card-scans/atlas-cards/native/energy-omega-power-plant.png"
+      },
+      "resolved_from_print_and_rulebook": [
+        "Direct 2026 card face explicitly says gain one Energy for each Energy die face rerolled; no ambiguity with resolving it."
+      ],
+      "s2_status": "PRINT_VERIFIED",
+      "gameplay_implementation_verified": false
+    },
+    {
+      "id": "energy-omega-whip",
+      "name": "Omega Whip",
+      "deck": "energy",
+      "type": "keep",
+      "monster": null,
+      "cost": 7,
+      "effect_paraphrase": "Add one Smash to the owner's Roll for every Smash face the owner rerolled during this turn.",
+      "timing": [
+        "before_roll_resolve"
+      ],
+      "conditions": [
+        {
+          "kind": "description",
+          "text": "count smash faces rerolled this turn"
+        }
+      ],
+      "actions": [
+        {
+          "kind": "add_per_matching_die_rerolled",
+          "amount": 1,
+          "target": "self_roll",
+          "resource": "smash"
+        }
+      ],
+      "duration": "while held",
+      "ambiguities": [
+        "Ordering relative to other Roll modifiers is not printed."
+      ],
+      "confidence": "verified_print",
+      "evidence": {
+        "sheet": "powerDeck.jpg",
+        "row": 0,
+        "col": 2,
+        "image": "assets/card-scans/atlas-cards/native/energy-omega-whip.png"
+      },
+      "s2_status": "PRINT_VERIFIED_RULE_QUESTION",
+      "gameplay_implementation_verified": false
+    },
+    {
+      "id": "energy-beak-and-talons",
+      "name": "Beak and Talons",
+      "deck": "energy",
+      "type": "keep",
+      "monster": null,
+      "cost": 7,
+      "effect_paraphrase": "At the end of each of the owner's turns, gain 1 Dice Token.",
+      "timing": [
+        "on_turn_end"
+      ],
+      "conditions": [],
+      "actions": [
+        {
+          "kind": "gain",
+          "amount": 1,
+          "target": "self",
+          "resource": "dice_token"
+        }
+      ],
+      "duration": "while held",
+      "ambiguities": [],
+      "confidence": "verified_print",
+      "evidence": {
+        "sheet": "powerDeck.jpg",
+        "row": 0,
+        "col": 3,
+        "image": "assets/card-scans/atlas-cards/native/energy-beak-and-talons.png"
+      },
+      "s2_status": "PRINT_VERIFIED",
+      "gameplay_implementation_verified": false
+    },
+    {
+      "id": "energy-gravity-beams",
+      "name": "Gravity Beams",
+      "deck": "energy",
+      "type": "keep",
+      "monster": null,
+      "cost": 7,
+      "effect_paraphrase": "The owner's Smash faces target every other monster regardless of whether the owner occupies Tokyo.",
+      "timing": [
+        "on_smash_resolve"
+      ],
+      "conditions": [],
+      "actions": [
+        {
+          "kind": "override_smash_targets",
+          "amount": null,
+          "target": "all_other_monsters",
+          "resource": "smash"
+        }
+      ],
+      "duration": "while held",
+      "ambiguities": [],
+      "confidence": "verified_print",
+      "evidence": {
+        "sheet": "powerDeck.jpg",
+        "row": 0,
+        "col": 4,
+        "image": "assets/card-scans/atlas-cards/native/energy-gravity-beams.png"
+      },
+      "s2_status": "PRINT_VERIFIED",
+      "gameplay_implementation_verified": false
+    },
+    {
+      "id": "energy-energy-pulse",
+      "name": "Energy Pulse",
+      "deck": "energy",
+      "type": "keep",
+      "monster": null,
+      "cost": 6,
+      "effect_paraphrase": "The owner wins with 24 or more Energy and may resolve number-one faces as Energy faces.",
+      "timing": [
+        "while_held",
+        "before_roll_resolve"
+      ],
+      "conditions": [
+        {
+          "kind": "description",
+          "text": "alternate victory: self energy >= 24"
+        },
+        {
+          "kind": "description",
+          "text": "optional number_1 to energy conversion"
+        }
+      ],
+      "actions": [
+        {
+          "kind": "alternate_win_threshold",
+          "amount": 24,
+          "target": "self",
+          "resource": "energy"
+        },
+        {
+          "kind": "optional_convert_number_1_to_energy",
+          "amount": null,
+          "target": "self_roll",
+          "resource": "energy"
+        }
+      ],
+      "duration": "while held",
+      "ambiguities": [
+        "Exact victory check window and modifier precedence are not specified on face."
+      ],
+      "confidence": "verified_print",
+      "evidence": {
+        "sheet": "powerDeck.jpg",
+        "row": 0,
+        "col": 5,
+        "image": "assets/card-scans/atlas-cards/native/energy-energy-pulse.png"
+      },
+      "s2_status": "PRINT_VERIFIED_RULE_QUESTION",
+      "gameplay_implementation_verified": false
+    },
+    {
+      "id": "energy-monstrous-nuance",
+      "name": "Monstrous Nuance",
+      "deck": "energy",
+      "type": "keep",
+      "monster": null,
+      "cost": 6,
+      "effect_paraphrase": "Gain one victory point per number-one face in the owner's Roll.",
+      "timing": [
+        "on_roll_resolve"
+      ],
+      "conditions": [
+        {
+          "kind": "description",
+          "text": "count number_1 faces"
+        }
+      ],
+      "actions": [
+        {
+          "kind": "gain_per_matching_face",
+          "amount": 1,
+          "target": "self",
+          "resource": "vp"
+        }
+      ],
+      "duration": "while held",
+      "ambiguities": [
+        "Count relative to conversion modifiers is not specified."
+      ],
+      "confidence": "verified_print",
+      "evidence": {
+        "sheet": "powerDeck.jpg",
+        "row": 0,
+        "col": 6,
+        "image": "assets/card-scans/atlas-cards/native/energy-monstrous-nuance.png"
+      },
+      "s2_status": "PRINT_VERIFIED_RULE_QUESTION",
+      "gameplay_implementation_verified": false
+    },
+    {
+      "id": "energy-cross-attack-beam",
+      "name": "Cross Attack Beam",
+      "deck": "energy",
+      "type": "keep",
+      "monster": null,
+      "cost": 6,
+      "effect_paraphrase": "Add one Smash to the owner's Roll for each pair of Smash faces it contains.",
+      "timing": [
+        "before_roll_resolve"
+      ],
+      "conditions": [
+        {
+          "kind": "description",
+          "text": "one bonus per two smash faces in Roll"
+        }
+      ],
+      "actions": [
+        {
+          "kind": "add_per_two_matching_faces",
+          "amount": 1,
+          "target": "self_roll",
+          "resource": "smash"
+        }
+      ],
+      "duration": "while held",
+      "ambiguities": [
+        "Modifier ordering and whether added faces count for other cards are not printed; no recursive application assumed."
+      ],
+      "confidence": "verified_print",
+      "evidence": {
+        "sheet": "powerDeck.jpg",
+        "row": 0,
+        "col": 7,
+        "image": "assets/card-scans/atlas-cards/native/energy-cross-attack-beam.png"
+      },
+      "s2_status": "PRINT_VERIFIED_RULE_QUESTION",
+      "gameplay_implementation_verified": false
+    },
+    {
+      "id": "energy-predatory-nature",
+      "name": "Predatory Nature",
+      "deck": "energy",
+      "type": "keep",
+      "monster": null,
+      "cost": 5,
+      "effect_paraphrase": "Add one Smash to the owner's Roll for every number-one face in it.",
+      "timing": [
+        "before_roll_resolve"
+      ],
+      "conditions": [
+        {
+          "kind": "description",
+          "text": "count number_1 faces"
+        }
+      ],
+      "actions": [
+        {
+          "kind": "add_per_number_1_face",
+          "amount": 1,
+          "target": "self_roll",
+          "resource": "smash"
+        }
+      ],
+      "duration": "while held",
+      "ambiguities": [
+        "Modifier ordering is not printed."
+      ],
+      "confidence": "verified_print",
+      "evidence": {
+        "sheet": "powerDeck.jpg",
+        "row": 0,
+        "col": 8,
+        "image": "assets/card-scans/atlas-cards/native/energy-predatory-nature.png"
+      },
+      "s2_status": "PRINT_VERIFIED_RULE_QUESTION",
+      "gameplay_implementation_verified": false
+    },
+    {
+      "id": "energy-urban-remodeler",
+      "name": "Urban Remodeler",
+      "deck": "energy",
+      "type": "keep",
+      "monster": null,
+      "cost": 5,
+      "effect_paraphrase": "Gain 1 Dice Token whenever the owner enters Tokyo.",
+      "timing": [
+        "on_enter_tokyo"
+      ],
+      "conditions": [],
+      "actions": [
+        {
+          "kind": "gain",
+          "amount": 1,
+          "target": "self",
+          "resource": "dice_token"
+        }
+      ],
+      "duration": "while held",
+      "ambiguities": [],
+      "confidence": "verified_print",
+      "evidence": {
+        "sheet": "powerDeck.jpg",
+        "row": 0,
+        "col": 9,
+        "image": "assets/card-scans/atlas-cards/native/energy-urban-remodeler.png"
+      },
+      "s2_status": "PRINT_VERIFIED",
+      "gameplay_implementation_verified": false
+    },
+    {
+      "id": "energy-wings",
+      "name": "Wings",
+      "deck": "energy",
+      "type": "keep",
+      "monster": null,
+      "cost": 5,
+      "effect_paraphrase": "The owner avoids health loss if they choose to yield Tokyo.",
+      "timing": [
+        "on_yield_tokyo"
+      ],
+      "conditions": [
+        {
+          "kind": "description",
+          "text": "owner chooses to yield Tokyo"
+        }
+      ],
+      "actions": [
+        {
+          "kind": "prevent_health_loss",
+          "amount": null,
+          "target": "self",
+          "resource": "hp"
+        }
+      ],
+      "duration": "while held",
+      "ambiguities": [
+        "Exact ordering of Smash damage and the yield decision is a base-rule question; card does not specify unrelated damage prevention."
+      ],
+      "confidence": "verified_print",
+      "evidence": {
+        "sheet": "powerDeck.jpg",
+        "row": 1,
+        "col": 0,
+        "image": "assets/card-scans/atlas-cards/native/energy-wings.png"
+      },
+      "s2_status": "PRINT_VERIFIED_RULE_QUESTION",
+      "gameplay_implementation_verified": false
+    },
+    {
+      "id": "energy-tossing-cars",
+      "name": "Tossing Cars",
+      "deck": "energy",
+      "type": "keep",
+      "monster": null,
+      "cost": 5,
+      "effect_paraphrase": "Each purchase of a Power card by the owner causes every monster in the opposite Tokyo/outside-Tokyo location to lose one health; the purchase of Tossing Cars itself counts.",
+      "timing": [
+        "on_buy_power_card"
+      ],
+      "conditions": [
+        {
+          "kind": "description",
+          "text": "buyer is owner"
+        },
+        {
+          "kind": "description",
+          "text": "includes this card"
+        },
+        {
+          "kind": "description",
+          "text": "target Tokyo occupancy differs from owner's"
+        }
+      ],
+      "actions": [
+        {
+          "kind": "lose",
+          "amount": 1,
+          "target": "monsters_in_opposite_location",
+          "resource": "hp"
+        }
+      ],
+      "duration": "while held",
+      "ambiguities": [],
+      "confidence": "verified_print",
+      "evidence": {
+        "sheet": "powerDeck.jpg",
+        "row": 1,
+        "col": 1,
+        "image": "assets/card-scans/atlas-cards/native/energy-tossing-cars.png"
+      },
+      "s2_status": "PRINT_VERIFIED",
+      "gameplay_implementation_verified": false
+    },
+    {
+      "id": "energy-magnetic-field",
+      "name": "Magnetic Field",
+      "deck": "energy",
+      "type": "keep",
+      "monster": null,
+      "cost": 5,
+      "effect_paraphrase": "If the owner's Roll contains four or more identical faces, steal one victory point from the monster or monsters with the highest victory-point total.",
+      "timing": [
+        "on_roll_resolve"
+      ],
+      "conditions": [
+        {
+          "kind": "description",
+          "text": "at least four of a kind"
+        }
+      ],
+      "actions": [
+        {
+          "kind": "steal",
+          "amount": 1,
+          "target": "monster_or_monsters_with_most_victory_points",
+          "resource": "vp"
+        }
+      ],
+      "duration": "while held",
+      "ambiguities": [
+        "Print explicitly permits plural highest-score monsters; whether owner is excluded when highest and whether two qualifying sets trigger twice are not specified."
+      ],
+      "confidence": "verified_print",
+      "evidence": {
+        "sheet": "powerDeck.jpg",
+        "row": 1,
+        "col": 2,
+        "image": "assets/card-scans/atlas-cards/native/energy-magnetic-field.png"
+      },
+      "s2_status": "PRINT_VERIFIED_RULE_QUESTION",
+      "gameplay_implementation_verified": false
+    },
+    {
+      "id": "energy-out-of-reach",
+      "name": "Out of Reach",
+      "deck": "energy",
+      "type": "keep",
+      "monster": null,
+      "cost": 5,
+      "effect_paraphrase": "A monster attacking the owner with Smash must forfeit one die without resolving it; otherwise its Smash causes no damage.",
+      "timing": [
+        "before_smash_resolve"
+      ],
+      "conditions": [
+        {
+          "kind": "description",
+          "text": "other monster smashing owner"
+        },
+        {
+          "kind": "description",
+          "text": "attacker chooses whether to discard one unresolved die"
+        }
+      ],
+      "actions": [
+        {
+          "kind": "discard_unresolved_die",
+          "amount": 1,
+          "target": "attacker",
+          "resource": "die"
+        },
+        {
+          "kind": "prevent_smash_damage_if_no_die_discarded",
+          "amount": null,
+          "target": "self",
+          "resource": "hp"
+        }
+      ],
+      "duration": "while held",
+      "ambiguities": [
+        "No restriction on the discarded die face is printed. Scope of damage cancellation if the attacker has multiple targets is not explicit."
+      ],
+      "confidence": "verified_print",
+      "evidence": {
+        "sheet": "powerDeck.jpg",
+        "row": 1,
+        "col": 3,
+        "image": "assets/card-scans/atlas-cards/native/energy-out-of-reach.png"
+      },
+      "s2_status": "PRINT_VERIFIED_RULE_QUESTION",
+      "gameplay_implementation_verified": false
+    },
+    {
+      "id": "energy-film-crew",
+      "name": "Film Crew",
+      "deck": "energy",
+      "type": "keep",
+      "monster": null,
+      "cost": 5,
+      "effect_paraphrase": "Gain one victory point at the beginning of each of the owner's turns.",
+      "timing": [
+        "on_turn_start"
+      ],
+      "conditions": [],
+      "actions": [
+        {
+          "kind": "gain",
+          "amount": 1,
+          "target": "self",
+          "resource": "vp"
+        }
+      ],
+      "duration": "while held",
+      "ambiguities": [],
+      "confidence": "verified_print",
+      "evidence": {
+        "sheet": "powerDeck.jpg",
+        "row": 1,
+        "col": 4,
+        "image": "assets/card-scans/atlas-cards/native/energy-film-crew.png"
+      },
+      "s2_status": "PRINT_VERIFIED",
+      "gameplay_implementation_verified": false
+    },
+    {
+      "id": "energy-giant-brain",
+      "name": "Giant Brain",
+      "deck": "energy",
+      "type": "keep",
+      "monster": null,
+      "cost": 5,
+      "effect_paraphrase": "The owner gets one additional reroll on each turn.",
+      "timing": [
+        "on_turn_start"
+      ],
+      "conditions": [],
+      "actions": [
+        {
+          "kind": "increase_reroll_allowance",
+          "amount": 1,
+          "target": "self",
+          "resource": "reroll"
+        }
+      ],
+      "duration": "while held",
+      "ambiguities": [],
+      "confidence": "verified_print",
+      "evidence": {
+        "sheet": "powerDeck.jpg",
+        "row": 1,
+        "col": 5,
+        "image": "assets/card-scans/atlas-cards/native/energy-giant-brain.png"
+      },
+      "s2_status": "PRINT_VERIFIED",
+      "gameplay_implementation_verified": false
+    },
+    {
+      "id": "energy-protective-barrier",
+      "name": "Protective Barrier",
+      "deck": "energy",
+      "type": "keep",
+      "monster": null,
+      "cost": 5,
+      "effect_paraphrase": "The owner may use Heart faces as Smash faces or Smash faces as Heart faces.",
+      "timing": [
+        "before_roll_resolve"
+      ],
+      "conditions": [
+        {
+          "kind": "description",
+          "text": "optional conversion in either direction"
+        }
+      ],
+      "actions": [
+        {
+          "kind": "optional_convert_heart_to_smash",
+          "amount": null,
+          "target": "self_roll",
+          "resource": "smash"
+        },
+        {
+          "kind": "optional_convert_smash_to_heart",
+          "amount": null,
+          "target": "self_roll",
+          "resource": "hp"
+        }
+      ],
+      "duration": "while held",
+      "ambiguities": [
+        "Ordering relative to other modifiers and base Tokyo Heart restrictions is not printed."
+      ],
+      "confidence": "verified_print",
+      "evidence": {
+        "sheet": "powerDeck.jpg",
+        "row": 1,
+        "col": 6,
+        "image": "assets/card-scans/atlas-cards/native/energy-protective-barrier.png"
+      },
+      "s2_status": "PRINT_VERIFIED_RULE_QUESTION",
+      "gameplay_implementation_verified": false
+    },
+    {
+      "id": "energy-pep-song",
+      "name": "Pep Song",
+      "deck": "energy",
+      "type": "keep",
+      "monster": null,
+      "cost": 5,
+      "effect_paraphrase": "The owner may always reroll any Smash faces they have.",
+      "timing": [
+        "on_reroll",
+        "before_roll_resolve"
+      ],
+      "conditions": [
+        {
+          "kind": "description",
+          "text": "dice showing smash"
+        }
+      ],
+      "actions": [
+        {
+          "kind": "allow_reroll_matching_faces",
+          "amount": null,
+          "target": "self_roll",
+          "resource": "smash"
+        }
+      ],
+      "duration": "while held",
+      "ambiguities": [
+        "The card uses unrestricted wording; exact additional reroll window and interaction with regular reroll limit need rulebook clarification."
+      ],
+      "confidence": "verified_print",
+      "evidence": {
+        "sheet": "powerDeck.jpg",
+        "row": 1,
+        "col": 7,
+        "image": "assets/card-scans/atlas-cards/native/energy-pep-song.png"
+      },
+      "s2_status": "PRINT_VERIFIED_RULE_QUESTION",
+      "gameplay_implementation_verified": false
+    },
+    {
+      "id": "energy-space-beams",
+      "name": "Space Beams",
+      "deck": "energy",
+      "type": "keep",
+      "monster": null,
+      "cost": 5,
+      "effect_paraphrase": "Add two Smash faces to the owner's Roll when it contains no number-one, number-two or number-three faces.",
+      "timing": [
+        "before_roll_resolve"
+      ],
+      "conditions": [
+        {
+          "kind": "description",
+          "text": "no number_1, number_2 or number_3 faces"
+        }
+      ],
+      "actions": [
+        {
+          "kind": "add",
+          "amount": 2,
+          "target": "self_roll",
+          "resource": "smash"
+        }
+      ],
+      "duration": "while held",
+      "ambiguities": [
+        "Order relative to face conversions is not specified."
+      ],
+      "confidence": "verified_print",
+      "evidence": {
+        "sheet": "powerDeck.jpg",
+        "row": 1,
+        "col": 8,
+        "image": "assets/card-scans/atlas-cards/native/energy-space-beams.png"
+      },
+      "s2_status": "PRINT_VERIFIED_RULE_QUESTION",
+      "gameplay_implementation_verified": false
+    },
+    {
+      "id": "energy-stasis-generator",
+      "name": "Stasis Generator",
+      "deck": "energy",
+      "type": "keep",
+      "monster": null,
+      "cost": 4,
+      "effect_paraphrase": "Other monsters cannot use Heart die faces while the owner occupies Tokyo.",
+      "timing": [
+        "while_held",
+        "on_roll_resolve"
+      ],
+      "conditions": [
+        {
+          "kind": "description",
+          "text": "owner in Tokyo"
+        }
+      ],
+      "actions": [
+        {
+          "kind": "prohibit_use",
+          "amount": null,
+          "target": "all_other_monsters",
+          "resource": "hp"
+        }
+      ],
+      "duration": "while held",
+      "ambiguities": [],
+      "confidence": "verified_print",
+      "evidence": {
+        "sheet": "powerDeck.jpg",
+        "row": 1,
+        "col": 9,
+        "image": "assets/card-scans/atlas-cards/native/energy-stasis-generator.png"
+      },
+      "resolved_from_print_and_rulebook": [
+        "2026 printed card forbids other Monsters from USING rolled Heart faces while owner is in Tokyo. It does not forbid non-dice healing; 2026 rulebook p8 grants an Evolution bonus after Resolve Dice if three Hearts were rolled, with no requirement to use those Hearts."
+      ],
+      "s2_status": "PRINT_VERIFIED",
+      "gameplay_implementation_verified": false
+    },
+    {
+      "id": "energy-smoke-cannister",
+      "name": "Smoke Cannister",
+      "deck": "energy",
+      "type": "keep",
+      "monster": null,
+      "cost": 4,
+      "effect_paraphrase": "Discard this kept Power card while any Monster is resolving their current Roll. The Smash results of that Monster are not resolved.",
+      "timing": [
+        "during_roll_resolution"
+      ],
+      "conditions": [
+        {
+          "kind": "any_monster_resolving_roll"
+        }
+      ],
+      "actions": [
+        {
+          "kind": "discard_self"
+        },
+        {
+          "kind": "suppress_die_face",
+          "face": "claw",
+          "target": "that_monster",
+          "amount": null
+        }
+      ],
+      "duration": "until_discarded",
+      "ambiguities": [],
+      "confidence": "verified_print",
+      "evidence": {
+        "sheet": "powerDeck.jpg",
+        "row": 2,
+        "col": 0,
+        "image": "assets/card-scans/atlas-cards/native/energy-smoke-cannister.png"
+      },
+      "resolved_from_official_rulebook": [
+        {
+          "page": 5,
+          "conclusion": "The active player may resolve die faces in any order; the card can interrupt resolution before the affected faces are used."
+        }
+      ],
+      "s2_status": "PRINT_VERIFIED",
+      "gameplay_implementation_verified": false
+    },
+    {
+      "id": "energy-alpha-scavenger",
+      "name": "Alpha Scavenger",
+      "deck": "energy",
+      "type": "keep",
+      "monster": null,
+      "cost": 4,
+      "effect_paraphrase": "While kept, buy non-Event Power cards from the discard pile at a 2-Energy discount; purchased Discard cards return to the deck bottom instead of the discard pile.",
+      "timing": [
+        "on_purchase"
+      ],
+      "conditions": [
+        {
+          "kind": "purchased_card_from_power_discard_pile"
+        },
+        {
+          "kind": "exclude_card_type",
+          "type": "event"
+        }
+      ],
+      "actions": [
+        {
+          "kind": "allow_purchase_source",
+          "source": "power_discard_pile",
+          "type_excluded": "event"
+        },
+        {
+          "kind": "reduce_purchase_price",
+          "resource": "energy",
+          "amount": 2
+        },
+        {
+          "kind": "return_discard_power_to_deck_bottom"
+        }
+      ],
+      "duration": "while_kept",
+      "ambiguities": [],
+      "confidence": "verified_print",
+      "evidence": {
+        "sheet": "powerDeck.jpg",
+        "row": 2,
+        "col": 1,
+        "image": "assets/card-scans/atlas-cards/native/energy-alpha-scavenger.png"
+      },
+      "s2_status": "PRINT_VERIFIED",
+      "gameplay_implementation_verified": false
+    },
+    {
+      "id": "energy-chronocure",
+      "name": "Chronocure",
+      "deck": "energy",
+      "type": "keep",
+      "monster": null,
+      "cost": 4,
+      "effect_paraphrase": "When the final roll contains at least four Heart faces, you may take an additional turn after the current one.",
+      "timing": [
+        "after_roll_resolve"
+      ],
+      "conditions": [
+        {
+          "kind": "minimum_faces",
+          "face": "heart",
+          "amount": 4
+        }
+      ],
+      "actions": [
+        {
+          "kind": "grant_extra_turn",
+          "amount": 1,
+          "target": "owner",
+          "after": "current_turn"
+        }
+      ],
+      "duration": "while_kept",
+      "ambiguities": [],
+      "confidence": "verified_print",
+      "evidence": {
+        "sheet": "powerDeck.jpg",
+        "row": 2,
+        "col": 2,
+        "image": "assets/card-scans/atlas-cards/native/energy-chronocure.png"
+      },
+      "s2_status": "PRINT_VERIFIED",
+      "gameplay_implementation_verified": false
+    },
+    {
+      "id": "energy-static-collector",
+      "name": "Static Collector",
+      "deck": "energy",
+      "type": "keep",
+      "monster": null,
+      "cost": 4,
+      "effect_paraphrase": "Gain 3 Energy on purchase of this card and gain 1 Energy whenever you purchase a Power card while the card is active.",
+      "timing": [
+        "on_self_purchase",
+        "on_power_purchase"
+      ],
+      "conditions": [
+        {
+          "kind": "self_purchase_or_owns_kept_card"
+        }
+      ],
+      "actions": [
+        {
+          "kind": "gain_resource",
+          "resource": "energy",
+          "amount": 3,
+          "target": "owner",
+          "when": "on_self_purchase"
+        },
+        {
+          "kind": "gain_resource",
+          "resource": "energy",
+          "amount": 1,
+          "target": "owner",
+          "when": "on_power_purchase"
+        }
+      ],
+      "duration": "while_kept",
+      "ambiguities": [
+        "Whether this card's own purchase activates its 1-Energy generic Power-purchase trigger in addition to the printed 3-Energy instant bonus requires simultaneous-purchase timing rules."
+      ],
+      "confidence": "verified_print",
+      "evidence": {
+        "sheet": "powerDeck.jpg",
+        "row": 2,
+        "col": 3,
+        "image": "assets/card-scans/atlas-cards/native/energy-static-collector.png"
+      },
+      "s2_status": "PRINT_VERIFIED_RULE_QUESTION",
+      "gameplay_implementation_verified": false
+    },
+    {
+      "id": "energy-mechanical-armageddon",
+      "name": "Mechanical Armageddon",
+      "deck": "energy",
+      "type": "keep",
+      "monster": null,
+      "cost": 4,
+      "effect_paraphrase": "Each other Monster whose roll contains no Smash face loses 2 Health when the effect applies.",
+      "timing": [
+        "after_other_monster_roll"
+      ],
+      "conditions": [
+        {
+          "kind": "zero_faces",
+          "face": "claw",
+          "target": "other_monster"
+        }
+      ],
+      "actions": [
+        {
+          "kind": "lose_resource",
+          "resource": "hp",
+          "amount": 2,
+          "target": "other_monster_without_claw"
+        }
+      ],
+      "duration": "while_kept",
+      "ambiguities": [],
+      "confidence": "verified_print",
+      "evidence": {
+        "sheet": "powerDeck.jpg",
+        "row": 2,
+        "col": 4,
+        "image": "assets/card-scans/atlas-cards/native/energy-mechanical-armageddon.png"
+      },
+      "resolved_from_print_and_rulebook": [
+        "2026 printed card checks which other Monsters have no Smash in their Roll; official rulebook p5 defines Roll as the dice kept after the rolling phase, not intermediate rerolls."
+      ],
+      "s2_status": "PRINT_VERIFIED",
+      "gameplay_implementation_verified": false
+    },
+    {
+      "id": "energy-quantum-teleporter",
+      "name": "Quantum Teleporter",
+      "deck": "energy",
+      "type": "keep",
+      "monster": null,
+      "cost": 4,
+      "effect_paraphrase": "At the end of your turn, you may store any amount of Energy on this card. Spend one stored Energy to prevent one Health loss; remove all remaining stored Energy at the start of your turn.",
+      "timing": [
+        "on_turn_end",
+        "before_damage",
+        "on_turn_start"
+      ],
+      "conditions": [
+        {
+          "kind": "stored_energy_at_least_one",
+          "where": "this_card",
+          "when": "before_damage"
+        }
+      ],
+      "actions": [
+        {
+          "kind": "store_resource_on_card",
+          "resource": "energy",
+          "amount": null,
+          "target": "this_card",
+          "when": "on_turn_end"
+        },
+        {
+          "kind": "prevent_resource_loss",
+          "resource": "hp",
+          "amount": 1,
+          "spend_stored_energy": 1,
+          "when": "before_damage"
+        },
+        {
+          "kind": "clear_stored_resource",
+          "resource": "energy",
+          "when": "on_turn_start"
+        }
+      ],
+      "duration": "while_kept",
+      "ambiguities": [
+        "Source card does not establish priority among multiple competing damage-replacement effects; unit tests required."
+      ],
+      "confidence": "verified_print",
+      "evidence": {
+        "sheet": "powerDeck.jpg",
+        "row": 2,
+        "col": 5,
+        "image": "assets/card-scans/atlas-cards/native/energy-quantum-teleporter.png"
+      },
+      "s2_status": "PRINT_VERIFIED_RULE_QUESTION",
+      "gameplay_implementation_verified": false
+    },
+    {
+      "id": "energy-wind-gust",
+      "name": "Wind Gust",
+      "deck": "energy",
+      "type": "keep",
+      "monster": null,
+      "cost": 4,
+      "effect_paraphrase": "Gain one Dice Token if your resolved Roll contains at least four identical die faces.",
+      "timing": [
+        "after_roll_resolve"
+      ],
+      "conditions": [
+        {
+          "kind": "at_least_n_of_a_kind",
+          "amount": 4
+        }
+      ],
+      "actions": [
+        {
+          "kind": "gain_resource",
+          "resource": "dice_token",
+          "amount": 1,
+          "target": "owner"
+        }
+      ],
+      "duration": "while_kept",
+      "ambiguities": [],
+      "confidence": "verified_print",
+      "evidence": {
+        "sheet": "powerDeck.jpg",
+        "row": 2,
+        "col": 6,
+        "image": "assets/card-scans/atlas-cards/native/energy-wind-gust.png"
+      },
+      "s2_status": "PRINT_VERIFIED",
+      "gameplay_implementation_verified": false
+    },
+    {
+      "id": "energy-stink-cannister",
+      "name": "Stink Cannister",
+      "deck": "energy",
+      "type": "keep",
+      "monster": null,
+      "cost": 4,
+      "effect_paraphrase": "Discard this kept Power card while any Monster is resolving their current Roll. The Heart results of that Monster are not resolved.",
+      "timing": [
+        "during_roll_resolution"
+      ],
+      "conditions": [
+        {
+          "kind": "any_monster_resolving_roll"
+        }
+      ],
+      "actions": [
+        {
+          "kind": "discard_self"
+        },
+        {
+          "kind": "suppress_die_face",
+          "face": "heart",
+          "target": "that_monster",
+          "amount": null
+        }
+      ],
+      "duration": "until_discarded",
+      "ambiguities": [],
+      "confidence": "verified_print",
+      "evidence": {
+        "sheet": "powerDeck.jpg",
+        "row": 2,
+        "col": 7,
+        "image": "assets/card-scans/atlas-cards/native/energy-stink-cannister.png"
+      },
+      "resolved_from_official_rulebook": [
+        {
+          "page": 5,
+          "conclusion": "The active player may resolve die faces in any order; the card can interrupt resolution before the affected faces are used."
+        }
+      ],
+      "s2_status": "PRINT_VERIFIED",
+      "gameplay_implementation_verified": false
+    },
+    {
+      "id": "energy-primal-roar",
+      "name": "Primal Roar",
+      "deck": "energy",
+      "type": "keep",
+      "monster": null,
+      "cost": 3,
+      "effect_paraphrase": "Each other Monster loses 1 Energy for every reroll opportunity you did not use during your turn.",
+      "timing": [
+        "on_turn_end"
+      ],
+      "conditions": [
+        {
+          "kind": "unused_rerolls_during_owners_turn"
+        }
+      ],
+      "actions": [
+        {
+          "kind": "lose_resource",
+          "resource": "energy",
+          "amount": null,
+          "per": "unused_reroll",
+          "target": "all_other_monsters"
+        }
+      ],
+      "duration": "while_kept",
+      "ambiguities": [
+        "Exact count of unused rerolls when extra turns, optional dice tokens or forced rerolls apply requires a ruling/test."
+      ],
+      "confidence": "verified_print",
+      "evidence": {
+        "sheet": "powerDeck.jpg",
+        "row": 2,
+        "col": 8,
+        "image": "assets/card-scans/atlas-cards/native/energy-primal-roar.png"
+      },
+      "s2_status": "PRINT_VERIFIED_RULE_QUESTION",
+      "gameplay_implementation_verified": false
+    },
+    {
+      "id": "energy-heat-ray",
+      "name": "Heat Ray",
+      "deck": "energy",
+      "type": "keep",
+      "monster": null,
+      "cost": 3,
+      "effect_paraphrase": "When your resolved roll contains at least three '2' faces, add two Smash faces to that roll.",
+      "timing": [
+        "before_roll_resolve"
+      ],
+      "conditions": [
+        {
+          "kind": "minimum_faces",
+          "face": "2",
+          "amount": 3
+        }
+      ],
+      "actions": [
+        {
+          "kind": "add_virtual_faces",
+          "face": "claw",
+          "amount": 2,
+          "target": "owners_roll"
+        }
+      ],
+      "duration": "while_kept",
+      "ambiguities": [],
+      "confidence": "verified_print",
+      "evidence": {
+        "sheet": "powerDeck.jpg",
+        "row": 2,
+        "col": 9,
+        "image": "assets/card-scans/atlas-cards/native/energy-heat-ray.png"
+      },
+      "s2_status": "PRINT_VERIFIED",
+      "gameplay_implementation_verified": false
+    },
+    {
+      "id": "energy-unstable-shape",
+      "name": "Unstable Shape",
+      "deck": "energy",
+      "type": "keep",
+      "monster": null,
+      "cost": 3,
+      "effect_paraphrase": "Gain 1 Health if you have Smashed at least one other Monster during your turn.",
+      "timing": [
+        "after_attack_resolved"
+      ],
+      "conditions": [
+        {
+          "kind": "hit_any_monster_this_turn",
+          "face": "claw"
+        }
+      ],
+      "actions": [
+        {
+          "kind": "gain_resource",
+          "resource": "hp",
+          "amount": 1,
+          "target": "owner"
+        }
+      ],
+      "duration": "while_kept",
+      "ambiguities": [
+        "Card doesn't explicitly define when this turn-aggregate reward is paid if multiple attacks and other effects modify Smash resolution."
+      ],
+      "confidence": "verified_print",
+      "evidence": {
+        "sheet": "powerDeck.jpg",
+        "row": 3,
+        "col": 0,
+        "image": "assets/card-scans/atlas-cards/native/energy-unstable-shape.png"
+      },
+      "s2_status": "PRINT_VERIFIED_RULE_QUESTION",
+      "gameplay_implementation_verified": false
+    },
+    {
+      "id": "energy-metamorphosis",
+      "name": "Metamorphosis",
+      "deck": "energy",
+      "type": "keep",
+      "monster": null,
+      "cost": 3,
+      "effect_paraphrase": "When you Yield Tokyo after being Smashed, you may swap this kept Power card for a Power card you choose from the attacking Monster's cards.",
+      "timing": [
+        "on_yield_tokyo"
+      ],
+      "conditions": [
+        {
+          "kind": "owner_yielded_tokyo_due_to_smash"
+        }
+      ],
+      "actions": [
+        {
+          "kind": "exchange_owned_cards",
+          "give": "this_card",
+          "receive": "chosen_opponent_power_card",
+          "target": "monster_who_smashed_owner"
+        }
+      ],
+      "duration": "while_kept",
+      "ambiguities": [],
+      "confidence": "verified_print",
+      "evidence": {
+        "sheet": "powerDeck.jpg",
+        "row": 3,
+        "col": 1,
+        "image": "assets/card-scans/atlas-cards/native/energy-metamorphosis.png"
+      },
+      "s2_status": "PRINT_VERIFIED",
+      "gameplay_implementation_verified": false
+    },
+    {
+      "id": "energy-and-action",
+      "name": "And... Action!",
+      "deck": "energy",
+      "type": "keep",
+      "monster": null,
+      "cost": 3,
+      "effect_paraphrase": "Before resolving your Roll, you may discard this kept card; end your current turn without resolving that roll and immediately take another turn.",
+      "timing": [
+        "before_roll_resolve"
+      ],
+      "conditions": [
+        {
+          "kind": "owner_has_a_roll_to_resolve"
+        }
+      ],
+      "actions": [
+        {
+          "kind": "discard_self"
+        },
+        {
+          "kind": "skip_current_roll_resolution"
+        },
+        {
+          "kind": "end_current_turn"
+        },
+        {
+          "kind": "grant_extra_turn",
+          "amount": 1,
+          "target": "owner",
+          "after": "skipped_turn"
+        }
+      ],
+      "duration": "until_discarded",
+      "ambiguities": [
+        "Determine whether end-of-turn triggers still resolve for the skipped turn and whether later voluntary actions are permitted; scenario tests required."
+      ],
+      "confidence": "verified_print",
+      "evidence": {
+        "sheet": "powerDeck.jpg",
+        "row": 3,
+        "col": 2,
+        "image": "assets/card-scans/atlas-cards/native/energy-and-action.png"
+      },
+      "s2_status": "PRINT_VERIFIED_RULE_QUESTION",
+      "gameplay_implementation_verified": false
+    },
+    {
+      "id": "energy-ambulance",
+      "name": "Ambulance",
+      "deck": "energy",
+      "type": "keep",
+      "monster": null,
+      "cost": 3,
+      "effect_paraphrase": "Gain 1 Health whenever you buy a Power card, including the purchase of Ambulance itself.",
+      "timing": [
+        "on_power_purchase"
+      ],
+      "conditions": [
+        {
+          "kind": "owner_purchases_power_card"
+        }
+      ],
+      "actions": [
+        {
+          "kind": "gain_resource",
+          "resource": "hp",
+          "amount": 1,
+          "target": "owner"
+        }
+      ],
+      "duration": "while_kept",
+      "ambiguities": [],
+      "confidence": "verified_print",
+      "evidence": {
+        "sheet": "powerDeck.jpg",
+        "row": 3,
+        "col": 3,
+        "image": "assets/card-scans/atlas-cards/native/energy-ambulance.png"
+      },
+      "s2_status": "PRINT_VERIFIED",
+      "gameplay_implementation_verified": false
+    },
+    {
+      "id": "energy-neo-barrier",
+      "name": "Neo Barrier",
+      "deck": "energy",
+      "type": "discard",
+      "monster": null,
+      "cost": 5,
+      "effect_paraphrase": "Immediately gain 1 Victory Point, 2 Health and 2 Energy when this Discard Power card is purchased.",
+      "timing": [
+        "on_self_purchase"
+      ],
+      "conditions": [],
+      "actions": [
+        {
+          "kind": "gain_resource",
+          "resource": "vp",
+          "amount": 1,
+          "target": "buyer"
+        },
+        {
+          "kind": "gain_resource",
+          "resource": "hp",
+          "amount": 2,
+          "target": "buyer"
+        },
+        {
+          "kind": "gain_resource",
+          "resource": "energy",
+          "amount": 2,
+          "target": "buyer"
+        }
+      ],
+      "duration": "instant",
+      "ambiguities": [],
+      "confidence": "verified_print",
+      "evidence": {
+        "sheet": "powerDeck.jpg",
+        "row": 3,
+        "col": 4,
+        "image": "assets/card-scans/atlas-cards/native/energy-neo-barrier.png"
+      },
+      "s2_status": "PRINT_VERIFIED",
+      "gameplay_implementation_verified": false
+    },
+    {
+      "id": "energy-hedrium-attack",
+      "name": "Hedrium Attack",
+      "deck": "energy",
+      "type": "discard",
+      "monster": null,
+      "cost": 4,
+      "effect_paraphrase": "If your roll this turn includes all six distinct faces (1, 2, 3, Heart, Smash and Energy), gain 4 VP, 4 Health and 4 Energy, and each other Monster loses 4 Health.",
+      "timing": [
+        "on_self_purchase"
+      ],
+      "conditions": [
+        {
+          "kind": "owners_roll_in_this_turn_contains_every_die_face",
+          "faces": [
+            "1",
+            "2",
+            "3",
+            "heart",
+            "claw",
+            "energy"
+          ]
+        }
+      ],
+      "actions": [
+        {
+          "kind": "gain_resource",
+          "resource": "vp",
+          "amount": 4,
+          "target": "buyer"
+        },
+        {
+          "kind": "gain_resource",
+          "resource": "hp",
+          "amount": 4,
+          "target": "buyer"
+        },
+        {
+          "kind": "gain_resource",
+          "resource": "energy",
+          "amount": 4,
+          "target": "buyer"
+        },
+        {
+          "kind": "lose_resource",
+          "resource": "hp",
+          "amount": 4,
+          "target": "all_other_monsters"
+        }
+      ],
+      "duration": "instant",
+      "ambiguities": [
+        "If purchased with no resolved roll this turn, effect is not satisfied; the rulebook does not define whether bonus-added/converted symbols count toward the six-face test."
+      ],
+      "confidence": "verified_print",
+      "evidence": {
+        "sheet": "powerDeck.jpg",
+        "row": 3,
+        "col": 5,
+        "image": "assets/card-scans/atlas-cards/native/energy-hedrium-attack.png"
+      },
+      "s2_status": "PRINT_VERIFIED_RULE_QUESTION",
+      "gameplay_implementation_verified": false
+    },
+    {
+      "id": "energy-the-power-within",
+      "name": "The Power Within",
+      "deck": "energy",
+      "type": "discard",
+      "monster": null,
+      "cost": 3,
+      "effect_paraphrase": "Immediately gain 3 Energy per die showing face '1' in your roll this turn.",
+      "timing": [
+        "on_self_purchase"
+      ],
+      "conditions": [
+        {
+          "kind": "count_faces_in_owners_roll_this_turn",
+          "face": "1"
+        }
+      ],
+      "actions": [
+        {
+          "kind": "gain_resource",
+          "resource": "energy",
+          "amount": 3,
+          "per": "face_1_in_roll",
+          "target": "buyer"
+        }
+      ],
+      "duration": "instant",
+      "ambiguities": [
+        "What is counted as 'in your Roll this turn' when die faces were modified or the card bought after another effect has used/cleared dice requires a scenario test."
+      ],
+      "confidence": "verified_print",
+      "evidence": {
+        "sheet": "powerDeck.jpg",
+        "row": 3,
+        "col": 6,
+        "image": "assets/card-scans/atlas-cards/native/energy-the-power-within.png"
+      },
+      "s2_status": "PRINT_VERIFIED_RULE_QUESTION",
+      "gameplay_implementation_verified": false
+    },
+    {
+      "id": "energy-easily-scared",
+      "name": "Easily Scared",
+      "deck": "energy",
+      "type": "discard",
+      "monster": null,
+      "cost": 2,
+      "effect_paraphrase": "Choose either: all other Monsters lose 1 Health and immediately pass this card to the player on your left to resolve again, or end the chain by discarding the card.",
+      "timing": [
+        "on_self_purchase",
+        "on_received_from_left"
+      ],
+      "conditions": [],
+      "actions": [
+        {
+          "kind": "choose_one",
+          "options": [
+            {
+              "kind": "damage_and_pass",
+              "resource": "hp",
+              "amount": 1,
+              "target": "all_other_monsters",
+              "then": "pass_card_to_left_player_for_immediate_resolution"
+            },
+            {
+              "kind": "discard_self"
+            }
+          ]
+        }
+      ],
+      "duration": "instant_chained",
+      "ambiguities": [
+        "The printed text provides no explicit limit on repeated passing; implement iterative chain with a voluntary stop and no artificial cap, while preserving player order and death handling."
+      ],
+      "confidence": "verified_print",
+      "evidence": {
+        "sheet": "powerDeck.jpg",
+        "row": 3,
+        "col": 7,
+        "image": "assets/card-scans/atlas-cards/native/energy-easily-scared.png"
+      },
+      "s2_status": "PRINT_VERIFIED_RULE_QUESTION",
+      "gameplay_implementation_verified": false
+    },
+    {
+      "id": "event-satellite-dish",
+      "name": "Satellite Dish",
+      "deck": "energy",
+      "type": "event",
+      "cost": 6,
+      "effect_paraphrase": "At the end of each monster's turn while this Event is face up, that monster must either lose two Health or place one Energy on this Event. When bought and discarded, the purchaser gains two Victory Points and takes all Energy accumulated on the Event.",
+      "timing": [
+        "while_in_play",
+        "on_discard"
+      ],
+      "conditions": [
+        {
+          "kind": "description",
+          "text": "At the end of every monster's turn, choose exactly one of the two printed alternatives."
+        }
+      ],
+      "actions": [
+        {
+          "timing": "while_in_play",
+          "kind": "choose_one",
+          "target": "turn_ending_monster",
+          "options": [
+            {
+              "kind": "lose",
+              "amount": 2,
+              "resource": "hp",
+              "target": "turn_ending_monster"
+            },
+            {
+              "kind": "deposit",
+              "amount": 1,
+              "resource": "energy",
+              "target": "this_event"
+            }
+          ]
+        },
+        {
+          "timing": "on_discard",
+          "kind": "gain",
+          "amount": 2,
+          "resource": "vp",
+          "target": "purchaser"
+        },
+        {
+          "timing": "on_discard",
+          "kind": "collect_stored",
+          "resource": "energy",
+          "source": "this_event",
+          "target": "purchaser"
+        }
+      ],
+      "duration": "while_in_play",
+      "ambiguities": [
+        "The card does not describe the case of a monster with no Energy available to deposit; do not infer an alternative payment rule."
+      ],
+      "confidence": "verified_print",
+      "evidence": {
+        "sheet": "powerDeck.jpg",
+        "row": 3,
+        "col": 8,
+        "image": "assets/card-scans/atlas-cards/native/event-satellite-dish.png"
+      },
+      "monster": null,
+      "s2_status": "PRINT_VERIFIED_RULE_QUESTION",
+      "gameplay_implementation_verified": false
+    },
+    {
+      "id": "event-freezing-rain",
+      "name": "Freezing Rain",
+      "deck": "energy",
+      "type": "event",
+      "cost": 6,
+      "effect_paraphrase": "While this Event is in play, no monster can buy Power cards other than this Event itself. On purchase and discard, examine the top three Power cards of the deck, choose one to keep, and discard the other two.",
+      "timing": [
+        "while_in_play",
+        "on_discard"
+      ],
+      "conditions": [
+        {
+          "kind": "description",
+          "text": "Buying the current Freezing Rain Event is the only printed exception to its market purchase restriction."
+        }
+      ],
+      "actions": [
+        {
+          "timing": "while_in_play",
+          "kind": "prevent_purchase",
+          "resource": "power_cards",
+          "target": "all_monsters",
+          "exception": "this_event"
+        },
+        {
+          "timing": "on_discard",
+          "kind": "look_top_of_deck",
+          "amount": 3,
+          "resource": "power_cards",
+          "target": "purchaser"
+        },
+        {
+          "timing": "on_discard",
+          "kind": "choose_to_keep",
+          "amount": 1,
+          "resource": "power_cards",
+          "target": "purchaser"
+        },
+        {
+          "timing": "on_discard",
+          "kind": "discard_unselected",
+          "amount": 2,
+          "resource": "power_cards",
+          "target": "power_discard_pile"
+        }
+      ],
+      "duration": "while_in_play",
+      "ambiguities": [
+        "The printed phrase 'Choose 1 to keep' does not specify whether a chosen normally one-shot/discard Power card is played or owned; use separate official rulebook evidence."
+      ],
+      "confidence": "verified_print",
+      "evidence": {
+        "sheet": "powerDeck.jpg",
+        "row": 3,
+        "col": 9,
+        "image": "assets/card-scans/atlas-cards/native/event-freezing-rain.png"
+      },
+      "monster": null,
+      "s2_status": "PRINT_VERIFIED_RULE_QUESTION",
+      "gameplay_implementation_verified": false
+    },
+    {
+      "id": "event-electrical-phenomenon",
+      "name": "Electrical Phenomenon",
+      "deck": "energy",
+      "type": "event",
+      "cost": 6,
+      "effect_paraphrase": "Immediately when revealed, every monster loses half of their current Energy, rounding the amount lost upward. When this Event is purchased and discarded, its purchaser gains ten Energy.",
+      "timing": [
+        "on_reveal",
+        "on_discard"
+      ],
+      "conditions": [
+        {
+          "kind": "description",
+          "text": "On reveal, compute each monster's loss independently and round the loss upward."
+        }
+      ],
+      "actions": [
+        {
+          "timing": "on_reveal",
+          "kind": "lose_fraction",
+          "amount": 0.5,
+          "round": "up",
+          "target": "all_monsters",
+          "resource": "energy"
+        },
+        {
+          "timing": "on_discard",
+          "kind": "gain",
+          "amount": 10,
+          "target": "purchaser",
+          "resource": "energy"
+        }
+      ],
+      "duration": "instant",
+      "ambiguities": [],
+      "confidence": "verified_print",
+      "evidence": {
+        "sheet": "powerDeck.jpg",
+        "row": 4,
+        "col": 0,
+        "image": "assets/card-scans/atlas-cards/native/event-electrical-phenomenon.png"
+      },
+      "monster": null,
+      "s2_status": "PRINT_VERIFIED",
+      "gameplay_implementation_verified": false
+    },
+    {
+      "id": "event-type-66-maser-beam-tank",
+      "name": "Type-66 Maser Beam Tank",
+      "deck": "energy",
+      "type": "event",
+      "cost": 5,
+      "effect_paraphrase": "While this Event remains in play, each monster loses one Health for each Victory Point it gains. When the Event is purchased and discarded, the purchaser gains three Victory Points.",
+      "timing": [
+        "while_in_play",
+        "on_discard"
+      ],
+      "conditions": [
+        {
+          "kind": "description",
+          "text": "The loss applies whenever a monster gains Victory Points while the Event is in play."
+        }
+      ],
+      "actions": [
+        {
+          "timing": "while_in_play",
+          "kind": "lose_per_resource_gained",
+          "amount": 1,
+          "resource": "hp",
+          "per": "victory_point_gained",
+          "target": "monster_gaining_victory_points"
+        },
+        {
+          "timing": "on_discard",
+          "kind": "gain",
+          "amount": 3,
+          "resource": "vp",
+          "target": "purchaser"
+        }
+      ],
+      "duration": "while_in_play",
+      "ambiguities": [
+        "Victory-threshold and damage ordering are not stated on this card and require general rules."
+      ],
+      "confidence": "verified_print",
+      "evidence": {
+        "sheet": "powerDeck.jpg",
+        "row": 4,
+        "col": 1,
+        "image": "assets/card-scans/atlas-cards/native/event-type-66-maser-beam-tank.png"
+      },
+      "monster": null,
+      "s2_status": "PRINT_VERIFIED_RULE_QUESTION",
+      "gameplay_implementation_verified": false
+    },
+    {
+      "id": "event-national-guard",
+      "name": "National Guard",
+      "deck": "energy",
+      "type": "event",
+      "cost": 5,
+      "effect_paraphrase": "When revealed, every monster loses two Victory Points. When bought and discarded, the purchaser gains four Victory Points.",
+      "timing": [
+        "on_reveal",
+        "on_discard"
+      ],
+      "conditions": [],
+      "actions": [
+        {
+          "timing": "on_reveal",
+          "kind": "lose",
+          "amount": 2,
+          "resource": "vp",
+          "target": "all_monsters"
+        },
+        {
+          "timing": "on_discard",
+          "kind": "gain",
+          "amount": 4,
+          "resource": "vp",
+          "target": "purchaser"
+        }
+      ],
+      "duration": "instant",
+      "ambiguities": [],
+      "confidence": "verified_print",
+      "evidence": {
+        "sheet": "powerDeck.jpg",
+        "row": 4,
+        "col": 2,
+        "image": "assets/card-scans/atlas-cards/native/event-national-guard.png"
+      },
+      "monster": null,
+      "s2_status": "PRINT_VERIFIED",
+      "gameplay_implementation_verified": false
+    },
+    {
+      "id": "event-circe-s-mutation",
+      "name": "Circe's Mutation",
+      "deck": "energy",
+      "type": "event",
+      "cost": 5,
+      "effect_paraphrase": "When revealed, discard every other face-up card available to buy and do not replace them with new Power cards. When this Event is bought and discarded, choose and play one card from the discard pile, then reveal three new Power cards.",
+      "timing": [
+        "on_reveal",
+        "on_discard"
+      ],
+      "conditions": [
+        {
+          "kind": "description",
+          "text": "The reveal instruction applies to all other buyable face-up cards, with this Event remaining."
+        },
+        {
+          "kind": "description",
+          "text": "On discard, select a card from the discard pile to play before revealing three new Power cards."
+        }
+      ],
+      "actions": [
+        {
+          "timing": "on_reveal",
+          "kind": "discard_other_available_face_up_cards",
+          "target": "market",
+          "resource": "buyable_cards",
+          "exception": "this_event"
+        },
+        {
+          "timing": "on_reveal",
+          "kind": "suppress_market_replenishment",
+          "target": "market",
+          "resource": "power_cards"
+        },
+        {
+          "timing": "on_discard",
+          "kind": "choose_and_play_from_discard",
+          "amount": 1,
+          "target": "purchaser",
+          "resource": "card"
+        },
+        {
+          "timing": "on_discard",
+          "kind": "reveal_new_market_cards",
+          "amount": 3,
+          "target": "market",
+          "resource": "power_cards"
+        }
+      ],
+      "duration": "instant",
+      "ambiguities": [
+        "The card says 'a card from the discard pile' without additional type restriction; do not assume only Keep or only Discard types.",
+        "The card does not itself resolve edge cases involving an empty discard pile."
+      ],
+      "confidence": "verified_print",
+      "evidence": {
+        "sheet": "powerDeck.jpg",
+        "row": 4,
+        "col": 3,
+        "image": "assets/card-scans/atlas-cards/native/event-circe-s-mutation.png"
+      },
+      "monster": null,
+      "s2_status": "PRINT_VERIFIED_RULE_QUESTION",
+      "gameplay_implementation_verified": false
+    },
+    {
+      "id": "event-super-soldiers",
+      "name": "Super Soldiers",
+      "deck": "energy",
+      "type": "event",
+      "cost": 4,
+      "effect_paraphrase": "When revealed, every monster loses two Victory Points and two Energy. When this Event is bought and discarded, the purchaser gains two Victory Points, plus four more if they have or are tied for the fewest Victory Points.",
+      "timing": [
+        "on_reveal",
+        "on_discard"
+      ],
+      "conditions": [
+        {
+          "kind": "description",
+          "text": "Additional four Victory Points apply if the purchaser has or is tied for the fewest Victory Points at the time the conditional reward is checked."
+        }
+      ],
+      "actions": [
+        {
+          "timing": "on_reveal",
+          "kind": "lose",
+          "amount": 2,
+          "target": "all_monsters",
+          "resource": "vp"
+        },
+        {
+          "timing": "on_reveal",
+          "kind": "lose",
+          "amount": 2,
+          "target": "all_monsters",
+          "resource": "energy"
+        },
+        {
+          "timing": "on_discard",
+          "kind": "gain",
+          "amount": 2,
+          "target": "purchaser",
+          "resource": "vp"
+        },
+        {
+          "timing": "on_discard",
+          "kind": "gain_conditional",
+          "amount": 4,
+          "target": "purchaser",
+          "resource": "vp",
+          "condition": "has_or_tied_for_fewest_victory_points"
+        }
+      ],
+      "duration": "instant",
+      "ambiguities": [
+        "The card does not state whether the 'fewest Victory Points' check occurs before or after adding the unconditional two; resolve using official timing rules."
+      ],
+      "confidence": "verified_print",
+      "evidence": {
+        "sheet": "powerDeck.jpg",
+        "row": 4,
+        "col": 4,
+        "image": "assets/card-scans/atlas-cards/native/event-super-soldiers.png"
+      },
+      "monster": null,
+      "s2_status": "PRINT_VERIFIED_RULE_QUESTION",
+      "gameplay_implementation_verified": false
+    },
+    {
+      "id": "event-giant-nets",
+      "name": "Giant Nets",
+      "deck": "energy",
+      "type": "event",
+      "cost": 4,
+      "effect_paraphrase": "While in play, monsters gain no Victory Points for entering Tokyo. When bought and discarded, the purchaser gains three Victory Points.",
+      "timing": [
+        "while_in_play",
+        "on_discard"
+      ],
+      "conditions": [
+        {
+          "kind": "description",
+          "text": "Only the Victory Point reward for entering Tokyo is suppressed; no other Tokyo scoring change is printed."
+        }
+      ],
+      "actions": [
+        {
+          "timing": "while_in_play",
+          "kind": "suppress_entry_reward",
+          "target": "all_monsters",
+          "resource": "vp",
+          "location": "tokyo"
+        },
+        {
+          "timing": "on_discard",
+          "kind": "gain",
+          "amount": 3,
+          "target": "purchaser",
+          "resource": "vp"
+        }
+      ],
+      "duration": "while_in_play",
+      "ambiguities": [],
+      "confidence": "verified_print",
+      "evidence": {
+        "sheet": "powerDeck.jpg",
+        "row": 4,
+        "col": 5,
+        "image": "assets/card-scans/atlas-cards/native/event-giant-nets.png"
+      },
+      "monster": null,
+      "s2_status": "PRINT_VERIFIED",
+      "gameplay_implementation_verified": false
+    },
+    {
+      "id": "event-dark-miasma",
+      "name": "Dark Miasma",
+      "deck": "energy",
+      "type": "event",
+      "cost": 4,
+      "effect_paraphrase": "While this Event remains in play, no monster may gain Health. When the Event is bought and discarded, its purchaser gains four Health.",
+      "timing": [
+        "while_in_play",
+        "on_discard"
+      ],
+      "conditions": [
+        {
+          "kind": "description",
+          "text": "The prevention applies to all monster Health gains while the Event is in play."
+        }
+      ],
+      "actions": [
+        {
+          "timing": "while_in_play",
+          "kind": "prevent_gain",
+          "target": "all_monsters",
+          "resource": "hp"
+        },
+        {
+          "timing": "on_discard",
+          "kind": "gain",
+          "amount": 4,
+          "target": "purchaser",
+          "resource": "hp"
+        }
+      ],
+      "duration": "while_in_play",
+      "ambiguities": [],
+      "confidence": "verified_print",
+      "evidence": {
+        "sheet": "powerDeck.jpg",
+        "row": 4,
+        "col": 6,
+        "image": "assets/card-scans/atlas-cards/native/event-dark-miasma.png"
+      },
+      "resolved_from_official_rulebook": [
+        "Official printed p7 says while-in-play effect continues only until the Event is bought; purchasing removes prohibition before discard Health reward."
+      ],
+      "monster": null,
+      "s2_status": "PRINT_VERIFIED",
+      "gameplay_implementation_verified": false
+    },
+    {
+      "id": "event-aggravating-drones",
+      "name": "Aggravating Drones",
+      "deck": "energy",
+      "type": "event",
+      "cost": 3,
+      "effect_paraphrase": "While this Event is in play, every monster may always reroll dice showing the Energy symbol. When bought and discarded, the purchaser gains one Victory Point for each Keep card they have.",
+      "timing": [
+        "while_in_play",
+        "on_discard"
+      ],
+      "conditions": [
+        {
+          "kind": "description",
+          "text": "Reroll permission refers to dice showing the lightning-bolt Energy face."
+        },
+        {
+          "kind": "description",
+          "text": "The purchase reward scales with the number of Keep cards the purchaser has."
+        }
+      ],
+      "actions": [
+        {
+          "timing": "while_in_play",
+          "kind": "allow_reroll",
+          "target": "all_monsters",
+          "resource": "energy_die_face"
+        },
+        {
+          "timing": "on_discard",
+          "kind": "gain_per_owned_card",
+          "amount": 1,
+          "target": "purchaser",
+          "resource": "vp",
+          "per": "owned_keep_card"
+        }
+      ],
+      "duration": "while_in_play",
+      "ambiguities": [
+        "The printed word 'always' does not explain whether normal reroll-phase limits are suspended; preserve the printed permission and consult general rules before implementing."
+      ],
+      "confidence": "verified_print",
+      "evidence": {
+        "sheet": "powerDeck.jpg",
+        "row": 4,
+        "col": 7,
+        "image": "assets/card-scans/atlas-cards/native/event-aggravating-drones.png"
+      },
+      "monster": null,
+      "s2_status": "PRINT_VERIFIED_RULE_QUESTION",
+      "gameplay_implementation_verified": false
+    },
+    {
+      "id": "event-blinding-spotlights",
+      "name": "Blinding Spotlights",
+      "deck": "energy",
+      "type": "event",
+      "cost": 3,
+      "effect_paraphrase": "While this Event is in play, every monster has one fewer reroll per turn. When bought and discarded, the purchaser gains two Victory Points.",
+      "timing": [
+        "while_in_play",
+        "on_discard"
+      ],
+      "conditions": [
+        {
+          "kind": "description",
+          "text": "The restriction concerns reroll opportunities, not the number of dice rolled."
+        }
+      ],
+      "actions": [
+        {
+          "timing": "while_in_play",
+          "kind": "reduce_rerolls_per_turn",
+          "amount": 1,
+          "target": "all_monsters",
+          "resource": "rerolls"
+        },
+        {
+          "timing": "on_discard",
+          "kind": "gain",
+          "amount": 2,
+          "target": "purchaser",
+          "resource": "vp"
+        }
+      ],
+      "duration": "while_in_play",
+      "ambiguities": [],
+      "confidence": "verified_print",
+      "evidence": {
+        "sheet": "powerDeck.jpg",
+        "row": 4,
+        "col": 8,
+        "image": "assets/card-scans/atlas-cards/native/event-blinding-spotlights.png"
+      },
+      "monster": null,
+      "s2_status": "PRINT_VERIFIED",
+      "gameplay_implementation_verified": false
+    },
+    {
+      "id": "event-city-in-flames",
+      "name": "City in Flames",
+      "deck": "energy",
+      "type": "event",
+      "cost": 3,
+      "effect_paraphrase": "While in play, whenever any monster rolls at least four dice with the same face, every monster loses one Health. When bought and discarded, every other monster loses one Health.",
+      "timing": [
+        "while_in_play",
+        "on_discard"
+      ],
+      "conditions": [
+        {
+          "kind": "description",
+          "text": "The ongoing trigger is a roll containing at least four matching dice faces."
+        },
+        {
+          "kind": "description",
+          "text": "The discard effect excludes the purchaser."
+        }
+      ],
+      "actions": [
+        {
+          "timing": "while_in_play",
+          "kind": "lose",
+          "amount": 1,
+          "target": "all_monsters",
+          "resource": "hp",
+          "trigger": "any_monster_rolls_at_least_four_of_a_kind"
+        },
+        {
+          "timing": "on_discard",
+          "kind": "lose",
+          "amount": 1,
+          "target": "other_monsters",
+          "resource": "hp"
+        }
+      ],
+      "duration": "while_in_play",
+      "ambiguities": [],
+      "confidence": "verified_print",
+      "evidence": {
+        "sheet": "powerDeck.jpg",
+        "row": 4,
+        "col": 9,
+        "image": "assets/card-scans/atlas-cards/native/event-city-in-flames.png"
+      },
+      "resolved_from_official_rulebook": [
+        "Official printed p5 defines the Roll as kept dice after the final reroll/stop; the four-of-a-kind check therefore applies to final Roll, not intermediate rerolls."
+      ],
+      "monster": null,
+      "s2_status": "PRINT_VERIFIED",
+      "gameplay_implementation_verified": false
+    },
+    {
+      "id": "evo-ghidorah-3-headed",
+      "name": "3 Headed",
+      "deck": "evolution",
+      "type": "permanent",
+      "monster": "ghidorah",
+      "cost": null,
+      "effect_paraphrase": "Gain 1 Dice Token whenever Ghidorah's Roll contains exactly three matching die faces.",
+      "timing": [
+        "on_own_roll_resolve"
+      ],
+      "conditions": [
+        {
+          "kind": "exactly_three_of_a_kind_in_roll"
+        }
+      ],
+      "actions": [
+        {
+          "kind": "gain",
+          "amount": 1,
+          "target": "self",
+          "resource": "dice_token"
+        }
+      ],
+      "duration": "while_active",
+      "ambiguities": [
+        "Whether die modifications are applied before evaluating the exact triple depends on roll-resolution priority."
+      ],
+      "confidence": "verified_print",
+      "evidence": {
+        "sheet": "ghidorahPU.jpg",
+        "row": 0,
+        "col": 0,
+        "image": "assets/card-scans/atlas-cards/native/evo-ghidorah-3-headed.png"
+      },
+      "s2_status": "PRINT_VERIFIED_RULE_QUESTION",
+      "gameplay_implementation_verified": false
+    },
+    {
+      "id": "evo-ghidorah-monster-zero",
+      "name": "Monster Zero",
+      "deck": "evolution",
+      "type": "permanent",
+      "monster": "ghidorah",
+      "cost": null,
+      "effect_paraphrase": "When Ghidorah's Roll shows exactly three matching faces, choose to gain either 1 Victory Point or 1 Health.",
+      "timing": [
+        "on_own_roll_resolve"
+      ],
+      "conditions": [
+        {
+          "kind": "exactly_three_of_a_kind_in_roll"
+        }
+      ],
+      "actions": [
+        {
+          "kind": "choose_one",
+          "amount": 1,
+          "target": "self",
+          "resource": "victory_points_or_health",
+          "options": [
+            {
+              "kind": "gain",
+              "amount": 1,
+              "resource": "vp"
+            },
+            {
+              "kind": "gain",
+              "amount": 1,
+              "resource": "hp"
+            }
+          ]
+        }
+      ],
+      "duration": "while_active",
+      "ambiguities": [
+        "Evaluation order with effects that add or change dice faces is not printed."
+      ],
+      "confidence": "verified_print",
+      "evidence": {
+        "sheet": "ghidorahPU.jpg",
+        "row": 0,
+        "col": 1,
+        "image": "assets/card-scans/atlas-cards/native/evo-ghidorah-monster-zero.png"
+      },
+      "s2_status": "PRINT_VERIFIED_RULE_QUESTION",
+      "gameplay_implementation_verified": false
+    },
+    {
+      "id": "evo-ghidorah-ghidorah-wings",
+      "name": "Ghidorah Wings",
+      "deck": "evolution",
+      "type": "permanent",
+      "monster": "ghidorah",
+      "cost": null,
+      "effect_paraphrase": "When another Monster's Roll has exactly three matching faces, Ghidorah takes no Health loss from that Roll.",
+      "timing": [
+        "on_other_monster_roll",
+        "on_health_loss"
+      ],
+      "conditions": [
+        {
+          "kind": "another_monster_roll_has_exactly_three_of_a_kind"
+        }
+      ],
+      "actions": [
+        {
+          "kind": "prevent_health_loss",
+          "amount": null,
+          "target": "self",
+          "resource": "health_from_that_monsters_roll"
+        }
+      ],
+      "duration": "while_active",
+      "ambiguities": [
+        "Damage prevention is tied to the qualifying Roll; the card does not specify ordering with separately triggered bonus damage."
+      ],
+      "confidence": "verified_print",
+      "evidence": {
+        "sheet": "ghidorahPU.jpg",
+        "row": 0,
+        "col": 2,
+        "image": "assets/card-scans/atlas-cards/native/evo-ghidorah-ghidorah-wings.png"
+      },
+      "s2_status": "PRINT_VERIFIED_RULE_QUESTION",
+      "gameplay_implementation_verified": false
+    },
+    {
+      "id": "evo-ghidorah-gravity-beam",
+      "name": "Gravity Beam",
+      "deck": "evolution",
+      "type": "permanent",
+      "monster": "ghidorah",
+      "cost": null,
+      "effect_paraphrase": "When Ghidorah's Roll has exactly three of a kind, add one Smash result to that Roll.",
+      "timing": [
+        "on_own_roll_resolve",
+        "before_roll_resolve"
+      ],
+      "conditions": [
+        {
+          "kind": "exactly_three_of_a_kind_in_roll"
+        }
+      ],
+      "actions": [
+        {
+          "kind": "add_die_result",
+          "amount": 1,
+          "target": "own_roll",
+          "resource": "smash_face"
+        }
+      ],
+      "duration": "while_active",
+      "ambiguities": [
+        "Priority of the added Smash versus replacement/conversion effects, and whether it affects triple-matching checks, is not specified."
+      ],
+      "confidence": "verified_print",
+      "evidence": {
+        "sheet": "ghidorahPU.jpg",
+        "row": 0,
+        "col": 3,
+        "image": "assets/card-scans/atlas-cards/native/evo-ghidorah-gravity-beam.png"
+      },
+      "s2_status": "PRINT_VERIFIED_RULE_QUESTION",
+      "gameplay_implementation_verified": false
+    },
+    {
+      "id": "evo-ghidorah-stomp-from-above",
+      "name": "Stomp From Above",
+      "deck": "evolution",
+      "type": "temporary",
+      "monster": "ghidorah",
+      "cost": null,
+      "effect_paraphrase": "Monsters that surrender Tokyo after Ghidorah smashes them suffer 3 additional Health loss.",
+      "timing": [
+        "on_tokyo_yield_after_smash"
+      ],
+      "conditions": [
+        {
+          "kind": "monster_yields_tokyo_after_own_smash"
+        }
+      ],
+      "actions": [
+        {
+          "kind": "additional_health_loss",
+          "amount": 3,
+          "target": "each_qualifying_yielding_monster",
+          "resource": "hp"
+        }
+      ],
+      "duration": "single_use_then_discard",
+      "ambiguities": [
+        "Exact window to play the temporary Evolution relative to Tokyo yielding and lethal damage remains unspecified."
+      ],
+      "confidence": "verified_print",
+      "evidence": {
+        "sheet": "ghidorahPU.jpg",
+        "row": 1,
+        "col": 0,
+        "image": "assets/card-scans/atlas-cards/native/evo-ghidorah-stomp-from-above.png"
+      },
+      "s2_status": "PRINT_VERIFIED_RULE_QUESTION",
+      "gameplay_implementation_verified": false
+    },
+    {
+      "id": "evo-ghidorah-gravity-flux",
+      "name": "Gravity Flux",
+      "deck": "evolution",
+      "type": "permanent",
+      "monster": "ghidorah",
+      "cost": null,
+      "effect_paraphrase": "Ghidorah may prevent a Monster from yielding Tokyo when that Monster has more Health than its attacker.",
+      "timing": [
+        "on_monster_attempts_to_yield_tokyo",
+        "on_opponent_turn"
+      ],
+      "conditions": [
+        {
+          "kind": "yielding_monster_health_greater_than_attacker_health"
+        }
+      ],
+      "actions": [
+        {
+          "kind": "prevent_tokyo_yield",
+          "amount": null,
+          "target": "yielding_monster",
+          "resource": "tokyo_position"
+        }
+      ],
+      "duration": "while_active",
+      "ambiguities": [
+        "The comparison point for Health totals during the attack/yield sequence and tie resolution are not specified."
+      ],
+      "confidence": "verified_print",
+      "evidence": {
+        "sheet": "ghidorahPU.jpg",
+        "row": 1,
+        "col": 1,
+        "image": "assets/card-scans/atlas-cards/native/evo-ghidorah-gravity-flux.png"
+      },
+      "s2_status": "PRINT_VERIFIED_RULE_QUESTION",
+      "gameplay_implementation_verified": false
+    },
+    {
+      "id": "evo-ghidorah-from-another-world",
+      "name": "From Another World",
+      "deck": "evolution",
+      "type": "temporary",
+      "monster": "ghidorah",
+      "cost": null,
+      "effect_paraphrase": "Recover 2 Health and obtain up to two additional dice rerolls during the current turn.",
+      "timing": [
+        "on_use",
+        "during_own_turn"
+      ],
+      "conditions": [],
+      "actions": [
+        {
+          "kind": "gain",
+          "amount": 2,
+          "target": "self",
+          "resource": "hp"
+        },
+        {
+          "kind": "grant_additional_rerolls",
+          "amount": 2,
+          "target": "self",
+          "resource": "rerolls_this_turn",
+          "maximum": 2
+        }
+      ],
+      "duration": "single_use_then_discard",
+      "ambiguities": [
+        "The card does not define the deadline for taking extra rerolls once dice resolution has progressed."
+      ],
+      "confidence": "verified_print",
+      "evidence": {
+        "sheet": "ghidorahPU.jpg",
+        "row": 1,
+        "col": 2,
+        "image": "assets/card-scans/atlas-cards/native/evo-ghidorah-from-another-world.png"
+      },
+      "s2_status": "PRINT_VERIFIED_RULE_QUESTION",
+      "gameplay_implementation_verified": false
+    },
+    {
+      "id": "evo-ghidorah-cunning-plan",
+      "name": "Cunning Plan",
+      "deck": "evolution",
+      "type": "temporary",
+      "monster": "ghidorah",
+      "cost": null,
+      "effect_paraphrase": "Gain 1 Victory Point for every Energy-symbol die face present in Ghidorah's Roll this turn.",
+      "timing": [
+        "on_use",
+        "on_own_roll_resolve"
+      ],
+      "conditions": [
+        {
+          "kind": "count_energy_faces_in_own_roll_this_turn"
+        }
+      ],
+      "actions": [
+        {
+          "kind": "gain_per_matching_die_face",
+          "amount": 1,
+          "target": "self",
+          "resource": "vp",
+          "die_face": "energy"
+        }
+      ],
+      "duration": "single_use_then_discard",
+      "ambiguities": [
+        "Priority relative to other effects that change the final die faces is not printed."
+      ],
+      "confidence": "verified_print",
+      "evidence": {
+        "sheet": "ghidorahPU.jpg",
+        "row": 1,
+        "col": 3,
+        "image": "assets/card-scans/atlas-cards/native/evo-ghidorah-cunning-plan.png"
+      },
+      "s2_status": "PRINT_VERIFIED_RULE_QUESTION",
+      "gameplay_implementation_verified": false
+    },
+    {
+      "id": "evo-mothra-shobijin",
+      "name": "Shobijin",
+      "deck": "evolution",
+      "type": "permanent",
+      "monster": "mothra",
+      "cost": null,
+      "effect_paraphrase": "Once per turn, Mothra may reroll the dice showing Smash.",
+      "timing": [
+        "during_own_roll"
+      ],
+      "conditions": [
+        {
+          "kind": "once_per_turn"
+        },
+        {
+          "kind": "own_dice_showing_smash"
+        }
+      ],
+      "actions": [
+        {
+          "kind": "reroll",
+          "amount": null,
+          "target": "own_smash_results",
+          "resource": "dice"
+        }
+      ],
+      "duration": "while_active",
+      "ambiguities": [
+        "The printed plural Smash icon does not expressly say whether every qualifying die must be rerolled or the player may select a subset."
+      ],
+      "confidence": "verified_print",
+      "evidence": {
+        "sheet": "mothraPU.jpg",
+        "row": 0,
+        "col": 0,
+        "image": "assets/card-scans/atlas-cards/native/evo-mothra-shobijin.png"
+      },
+      "s2_status": "PRINT_VERIFIED_RULE_QUESTION",
+      "gameplay_implementation_verified": false
+    },
+    {
+      "id": "evo-mothra-energy-beams",
+      "name": "Energy Beams",
+      "deck": "evolution",
+      "type": "permanent",
+      "monster": "mothra",
+      "cost": null,
+      "effect_paraphrase": "Before Mothra resolves dice, Mothra may change one die result to Smash.",
+      "timing": [
+        "before_roll_resolve"
+      ],
+      "conditions": [],
+      "actions": [
+        {
+          "kind": "change_die_face",
+          "amount": 1,
+          "target": "one_own_die",
+          "resource": "smash_face"
+        }
+      ],
+      "duration": "while_active",
+      "ambiguities": [
+        "Priority with other before-resolution dice changes is not printed."
+      ],
+      "confidence": "verified_print",
+      "evidence": {
+        "sheet": "mothraPU.jpg",
+        "row": 0,
+        "col": 1,
+        "image": "assets/card-scans/atlas-cards/native/evo-mothra-energy-beams.png"
+      },
+      "s2_status": "PRINT_VERIFIED_RULE_QUESTION",
+      "gameplay_implementation_verified": false
+    },
+    {
+      "id": "evo-mothra-moth-wings",
+      "name": "Moth Wings",
+      "deck": "evolution",
+      "type": "permanent",
+      "monster": "mothra",
+      "cost": null,
+      "effect_paraphrase": "A Monster whose rolled Smash would cost Mothra Health must spend 1 Energy; otherwise Mothra loses no Health from that attack.",
+      "timing": [
+        "on_incoming_smash_damage",
+        "on_opponent_turn"
+      ],
+      "conditions": [
+        {
+          "kind": "other_monsters_smash_would_make_owner_lose_health"
+        }
+      ],
+      "actions": [
+        {
+          "kind": "require_resource_payment_or_prevent_damage",
+          "amount": 1,
+          "target": "attacking_monster",
+          "resource": "energy",
+          "otherwise": {
+            "kind": "prevent_all_smash_health_loss",
+            "target": "self",
+            "resource": "hp",
+            "amount": null
+          }
+        }
+      ],
+      "duration": "while_active",
+      "ambiguities": [
+        "Exact payment window, and interaction with stacked damage-prevention effects, are not specified."
+      ],
+      "confidence": "verified_print",
+      "evidence": {
+        "sheet": "mothraPU.jpg",
+        "row": 0,
+        "col": 2,
+        "image": "assets/card-scans/atlas-cards/native/evo-mothra-moth-wings.png"
+      },
+      "s2_status": "PRINT_VERIFIED_RULE_QUESTION",
+      "gameplay_implementation_verified": false
+    },
+    {
+      "id": "evo-mothra-caterpillar-form",
+      "name": "Caterpillar Form",
+      "deck": "evolution",
+      "type": "permanent",
+      "monster": "mothra",
+      "cost": null,
+      "effect_paraphrase": "Mothra may count Smash die results as Heart results.",
+      "timing": [
+        "on_dice_resolve"
+      ],
+      "conditions": [],
+      "actions": [
+        {
+          "kind": "treat_die_face_as",
+          "amount": null,
+          "target": "own_smash_results",
+          "resource": "heart_face"
+        }
+      ],
+      "duration": "while_active",
+      "ambiguities": [
+        "Ordering of optional Smash-to-Heart use with other dice replacements and Tokyo healing restrictions is not printed."
+      ],
+      "confidence": "verified_print",
+      "evidence": {
+        "sheet": "mothraPU.jpg",
+        "row": 0,
+        "col": 3,
+        "image": "assets/card-scans/atlas-cards/native/evo-mothra-caterpillar-form.png"
+      },
+      "s2_status": "PRINT_VERIFIED_RULE_QUESTION",
+      "gameplay_implementation_verified": false
+    },
+    {
+      "id": "evo-mothra-rebirth",
+      "name": "Rebirth",
+      "deck": "evolution",
+      "type": "temporary",
+      "monster": "mothra",
+      "cost": null,
+      "effect_paraphrase": "On reaching the defeat/death state, Mothra may give up 5 Victory Points to recover 8 Health and remain in the game.",
+      "timing": [
+        "on_would_be_eliminated"
+      ],
+      "conditions": [
+        {
+          "kind": "owner_reaches_death_skull_state"
+        },
+        {
+          "kind": "owner_chooses_to_spend_victory_points"
+        }
+      ],
+      "actions": [
+        {
+          "kind": "lose",
+          "amount": 5,
+          "target": "self",
+          "resource": "vp"
+        },
+        {
+          "kind": "gain",
+          "amount": 8,
+          "target": "self",
+          "resource": "hp"
+        },
+        {
+          "kind": "avoid_elimination",
+          "amount": null,
+          "target": "self",
+          "resource": "game_status"
+        }
+      ],
+      "duration": "single_use_then_discard",
+      "ambiguities": [
+        "The card does not state whether a player with fewer than 5 Victory Points can use it or how its death prevention is prioritized against other lethal effects."
+      ],
+      "confidence": "verified_print",
+      "evidence": {
+        "sheet": "mothraPU.jpg",
+        "row": 1,
+        "col": 0,
+        "image": "assets/card-scans/atlas-cards/native/evo-mothra-rebirth.png"
+      },
+      "s2_status": "PRINT_VERIFIED_RULE_QUESTION",
+      "gameplay_implementation_verified": false
+    },
+    {
+      "id": "evo-mothra-rescue-priestess",
+      "name": "Rescue Priestess",
+      "deck": "evolution",
+      "type": "temporary",
+      "monster": "mothra",
+      "cost": null,
+      "effect_paraphrase": "When Mothra begins their turn in Tokyo, Mothra may gain 4 Victory Points.",
+      "timing": [
+        "on_own_turn_start"
+      ],
+      "conditions": [
+        {
+          "kind": "owner_in_tokyo_at_turn_start"
+        }
+      ],
+      "actions": [
+        {
+          "kind": "gain",
+          "amount": 4,
+          "target": "self",
+          "resource": "vp"
+        }
+      ],
+      "duration": "single_use_then_discard",
+      "ambiguities": [
+        "Activation order with normal start-of-turn Tokyo scoring is unspecified."
+      ],
+      "confidence": "verified_print",
+      "evidence": {
+        "sheet": "mothraPU.jpg",
+        "row": 1,
+        "col": 1,
+        "image": "assets/card-scans/atlas-cards/native/evo-mothra-rescue-priestess.png"
+      },
+      "s2_status": "PRINT_VERIFIED_RULE_QUESTION",
+      "gameplay_implementation_verified": false
+    },
+    {
+      "id": "evo-mothra-defender",
+      "name": "Defender",
+      "deck": "evolution",
+      "type": "temporary",
+      "monster": "mothra",
+      "cost": null,
+      "effect_paraphrase": "Gain 3 Victory Points after losing at least 3 Health in a single instance while in Tokyo, provided Mothra does not yield Tokyo.",
+      "timing": [
+        "on_health_loss",
+        "after_tokyo_yield_decision"
+      ],
+      "conditions": [
+        {
+          "kind": "owner_was_in_tokyo"
+        },
+        {
+          "kind": "health_lost_in_single_instance_at_least",
+          "amount": 3
+        },
+        {
+          "kind": "owner_did_not_yield_tokyo"
+        }
+      ],
+      "actions": [
+        {
+          "kind": "gain",
+          "amount": 3,
+          "target": "self",
+          "resource": "vp"
+        }
+      ],
+      "duration": "single_use_then_discard",
+      "ambiguities": [
+        "The point at which the single damage instance, the yield decision, and card activation are checked is not specified."
+      ],
+      "confidence": "verified_print",
+      "evidence": {
+        "sheet": "mothraPU.jpg",
+        "row": 1,
+        "col": 2,
+        "image": "assets/card-scans/atlas-cards/native/evo-mothra-defender.png"
+      },
+      "s2_status": "PRINT_VERIFIED_RULE_QUESTION",
+      "gameplay_implementation_verified": false
+    },
+    {
+      "id": "evo-mothra-night-flight",
+      "name": "Night Flight",
+      "deck": "evolution",
+      "type": "temporary",
+      "monster": "mothra",
+      "cost": null,
+      "effect_paraphrase": "Gain 3 Energy.",
+      "timing": [
+        "on_use"
+      ],
+      "conditions": [],
+      "actions": [
+        {
+          "kind": "gain",
+          "amount": 3,
+          "target": "self",
+          "resource": "energy"
+        }
+      ],
+      "duration": "single_use_then_discard",
+      "ambiguities": [],
+      "confidence": "verified_print",
+      "evidence": {
+        "sheet": "mothraPU.jpg",
+        "row": 1,
+        "col": 3,
+        "image": "assets/card-scans/atlas-cards/native/evo-mothra-night-flight.png"
+      },
+      "s2_status": "PRINT_VERIFIED",
+      "gameplay_implementation_verified": false
+    },
+    {
+      "id": "evo-rodan-wing-thunderclap",
+      "name": "Wing Thunderclap",
+      "deck": "evolution",
+      "type": "permanent",
+      "monster": "rodan",
+      "cost": null,
+      "effect_paraphrase": "With three or more Energy symbols in your Roll, add one Claw symbol to that Roll.",
+      "timing": [
+        "on_roll_resolve"
+      ],
+      "conditions": [
+        {
+          "kind": "description",
+          "text": "Owner has at least 3 energy symbols in their Roll."
+        }
+      ],
+      "actions": [
+        {
+          "kind": "add_roll_symbol",
+          "amount": 1,
+          "target": "owner_roll",
+          "resource": "claw"
+        }
+      ],
+      "duration": "While this permanent Evolution is active.",
+      "ambiguities": [
+        "The print does not state whether the additional Claw can itself trigger other roll effects before resolution."
+      ],
+      "confidence": "verified_print",
+      "evidence": {
+        "sheet": "rodanPU.jpg",
+        "row": 0,
+        "col": 0,
+        "image": "assets/card-scans/atlas-cards/native/evo-rodan-wing-thunderclap.png"
+      },
+      "s2_status": "PRINT_VERIFIED_RULE_QUESTION",
+      "gameplay_implementation_verified": false
+    },
+    {
+      "id": "evo-rodan-rodan-shriek",
+      "name": "Rodan Shriek",
+      "deck": "evolution",
+      "type": "permanent",
+      "monster": "rodan",
+      "cost": null,
+      "effect_paraphrase": "A monster smashed by your Claws suffers twice the normal Health loss unless that monster pays one Energy.",
+      "timing": [
+        "on_smash"
+      ],
+      "conditions": [
+        {
+          "kind": "description",
+          "text": "Owner smashes a monster with claw symbols."
+        },
+        {
+          "kind": "description",
+          "text": "Smashed monster may spend 1 energy to avoid doubled Health loss."
+        }
+      ],
+      "actions": [
+        {
+          "kind": "offer_resource_payment_to_avoid_effect",
+          "amount": 1,
+          "target": "smashed_monster",
+          "resource": "energy"
+        },
+        {
+          "kind": "multiply_health_loss_if_unpaid",
+          "amount": 2,
+          "target": "smashed_monster",
+          "resource": "hp"
+        }
+      ],
+      "duration": "While this permanent Evolution is active.",
+      "ambiguities": [
+        "The card does not describe how its doubling interacts with other damage modifiers."
+      ],
+      "confidence": "verified_print",
+      "evidence": {
+        "sheet": "rodanPU.jpg",
+        "row": 0,
+        "col": 1,
+        "image": "assets/card-scans/atlas-cards/native/evo-rodan-rodan-shriek.png"
+      },
+      "s2_status": "PRINT_VERIFIED_RULE_QUESTION",
+      "gameplay_implementation_verified": false
+    },
+    {
+      "id": "evo-rodan-pteranodon-wings",
+      "name": "Pteranodon Wings",
+      "deck": "evolution",
+      "type": "permanent",
+      "monster": "rodan",
+      "cost": null,
+      "effect_paraphrase": "If you choose to yield Tokyo, the Health you lose is halved, rounding down.",
+      "timing": [
+        "on_yield_tokyo",
+        "on_health_loss"
+      ],
+      "conditions": [
+        {
+          "kind": "description",
+          "text": "Owner elects to yield Tokyo."
+        }
+      ],
+      "actions": [
+        {
+          "kind": "halve_health_loss_round_down",
+          "amount": null,
+          "target": "owner",
+          "resource": "hp"
+        }
+      ],
+      "duration": "While this permanent Evolution is active.",
+      "ambiguities": [],
+      "confidence": "verified_print",
+      "evidence": {
+        "sheet": "rodanPU.jpg",
+        "row": 0,
+        "col": 2,
+        "image": "assets/card-scans/atlas-cards/native/evo-rodan-pteranodon-wings.png"
+      },
+      "resolved_from_official_rulebook": [
+        "Official printed p6 says a Monster who Yields Tokyo still loses the Health from the qualifying Smash; this is the loss the card halves."
+      ],
+      "s2_status": "PRINT_VERIFIED",
+      "gameplay_implementation_verified": false
+    },
+    {
+      "id": "evo-rodan-high-altitude",
+      "name": "High Altitude",
+      "deck": "evolution",
+      "type": "permanent",
+      "monster": "rodan",
+      "cost": null,
+      "effect_paraphrase": "Gain one Dice Token if you do not resolve all your dice during your turn.",
+      "timing": [
+        "during_owner_turn",
+        "on_roll_resolution_complete"
+      ],
+      "conditions": [
+        {
+          "kind": "description",
+          "text": "At least one of the owner's dice is not resolved during their turn."
+        }
+      ],
+      "actions": [
+        {
+          "kind": "gain_resource",
+          "amount": 1,
+          "target": "owner",
+          "resource": "dice_token"
+        }
+      ],
+      "duration": "While this permanent Evolution is active.",
+      "ambiguities": [
+        "The exact checkpoint for awarding the Dice Token is not printed."
+      ],
+      "confidence": "verified_print",
+      "evidence": {
+        "sheet": "rodanPU.jpg",
+        "row": 0,
+        "col": 3,
+        "image": "assets/card-scans/atlas-cards/native/evo-rodan-high-altitude.png"
+      },
+      "s2_status": "PRINT_VERIFIED_RULE_QUESTION",
+      "gameplay_implementation_verified": false
+    },
+    {
+      "id": "evo-rodan-swoop",
+      "name": "Swoop",
+      "deck": "evolution",
+      "type": "temporary",
+      "monster": "rodan",
+      "cost": null,
+      "effect_paraphrase": "During another monster's turn, if no monster loses Health, the active monster loses three Health.",
+      "timing": [
+        "another_monster_turn",
+        "after_no_health_loss_during_turn"
+      ],
+      "conditions": [
+        {
+          "kind": "description",
+          "text": "It is another monster's turn."
+        },
+        {
+          "kind": "description",
+          "text": "No monster loses Health during that turn."
+        }
+      ],
+      "actions": [
+        {
+          "kind": "lose_health",
+          "amount": 3,
+          "target": "active_monster",
+          "resource": "hp"
+        }
+      ],
+      "duration": "One temporary Evolution use, conditional on another monster's turn.",
+      "ambiguities": [
+        "The print does not specify the precise checkpoint at which absence of Health loss is checked or the card must be played."
+      ],
+      "confidence": "verified_print",
+      "evidence": {
+        "sheet": "rodanPU.jpg",
+        "row": 1,
+        "col": 0,
+        "image": "assets/card-scans/atlas-cards/native/evo-rodan-swoop.png"
+      },
+      "s2_status": "PRINT_VERIFIED_RULE_QUESTION",
+      "gameplay_implementation_verified": false
+    },
+    {
+      "id": "evo-rodan-opportunist",
+      "name": "Opportunist",
+      "deck": "evolution",
+      "type": "temporary",
+      "monster": "rodan",
+      "cost": null,
+      "effect_paraphrase": "Immediately after a monster's Health reaches the skull/death mark, gain four Victory Points.",
+      "timing": [
+        "on_monster_health_reaches_skull"
+      ],
+      "conditions": [
+        {
+          "kind": "description",
+          "text": "A monster's Health has just reached the printed skull symbol."
+        }
+      ],
+      "actions": [
+        {
+          "kind": "gain_victory_points",
+          "amount": 4,
+          "target": "owner",
+          "resource": "vp"
+        }
+      ],
+      "duration": "One temporary Evolution use at the stated trigger.",
+      "ambiguities": [
+        "The card says a Monster, without explicitly excluding its owner."
+      ],
+      "confidence": "verified_print",
+      "evidence": {
+        "sheet": "rodanPU.jpg",
+        "row": 1,
+        "col": 1,
+        "image": "assets/card-scans/atlas-cards/native/evo-rodan-opportunist.png"
+      },
+      "s2_status": "PRINT_VERIFIED_RULE_QUESTION",
+      "gameplay_implementation_verified": false
+    },
+    {
+      "id": "evo-rodan-warm-blooded",
+      "name": "Warm-Blooded",
+      "deck": "evolution",
+      "type": "permanent",
+      "monster": "rodan",
+      "cost": null,
+      "effect_paraphrase": "Gain one Energy when your Roll contains no Energy symbols.",
+      "timing": [
+        "on_roll_resolve"
+      ],
+      "conditions": [
+        {
+          "kind": "description",
+          "text": "Owner has zero energy symbols in their Roll."
+        }
+      ],
+      "actions": [
+        {
+          "kind": "gain_resource",
+          "amount": 1,
+          "target": "owner",
+          "resource": "energy"
+        }
+      ],
+      "duration": "While this permanent Evolution is active.",
+      "ambiguities": [],
+      "confidence": "verified_print",
+      "evidence": {
+        "sheet": "rodanPU.jpg",
+        "row": 1,
+        "col": 2,
+        "image": "assets/card-scans/atlas-cards/native/evo-rodan-warm-blooded.png"
+      },
+      "s2_status": "PRINT_VERIFIED",
+      "gameplay_implementation_verified": false
+    },
+    {
+      "id": "evo-rodan-unstoppable",
+      "name": "Unstoppable",
+      "deck": "evolution",
+      "type": "temporary",
+      "monster": "rodan",
+      "cost": null,
+      "effect_paraphrase": "Set your Health to exactly five. This card is playable only on your own turn.",
+      "timing": [
+        "on_play",
+        "during_owner_turn"
+      ],
+      "conditions": [
+        {
+          "kind": "description",
+          "text": "The active turn belongs to this card's owner."
+        }
+      ],
+      "actions": [
+        {
+          "kind": "set_resource_exactly",
+          "amount": 5,
+          "target": "owner",
+          "resource": "hp"
+        }
+      ],
+      "duration": "One temporary Evolution use, restricted to the owner's turn.",
+      "ambiguities": [],
+      "confidence": "verified_print",
+      "evidence": {
+        "sheet": "rodanPU.jpg",
+        "row": 1,
+        "col": 3,
+        "image": "assets/card-scans/atlas-cards/native/evo-rodan-unstoppable.png"
+      },
+      "s2_status": "PRINT_VERIFIED",
+      "gameplay_implementation_verified": false
+    },
+    {
+      "id": "evo-hedorah-cat-eyes",
+      "name": "Cat Eyes",
+      "deck": "evolution",
+      "type": "permanent",
+      "monster": "hedorah",
+      "cost": null,
+      "effect_paraphrase": "While you occupy Tokyo, you may compel other monsters to reroll one die before they resolve their Rolls.",
+      "timing": [
+        "before_other_monster_roll_resolve",
+        "another_monster_turn"
+      ],
+      "conditions": [
+        {
+          "kind": "description",
+          "text": "Owner is in Tokyo."
+        },
+        {
+          "kind": "description",
+          "text": "Another monster has not resolved its Roll."
+        }
+      ],
+      "actions": [
+        {
+          "kind": "force_die_reroll",
+          "amount": 1,
+          "target": "other_monster_roll",
+          "resource": "die"
+        }
+      ],
+      "duration": "While this permanent Evolution is active and the owner is in Tokyo.",
+      "ambiguities": [
+        "The card does not specify whether it can be used once per monster, once per Roll, or repeatedly before resolution."
+      ],
+      "confidence": "verified_print",
+      "evidence": {
+        "sheet": "hedorahPU.jpg",
+        "row": 0,
+        "col": 0,
+        "image": "assets/card-scans/atlas-cards/native/evo-hedorah-cat-eyes.png"
+      },
+      "s2_status": "PRINT_VERIFIED_RULE_QUESTION",
+      "gameplay_implementation_verified": false
+    },
+    {
+      "id": "evo-hedorah-amorphous",
+      "name": "Amorphous",
+      "deck": "evolution",
+      "type": "permanent",
+      "monster": "hedorah",
+      "cost": null,
+      "effect_paraphrase": "Your total Health loss is capped at four within any single turn.",
+      "timing": [
+        "on_health_loss",
+        "any_monster_turn"
+      ],
+      "conditions": [
+        {
+          "kind": "description",
+          "text": "Health would be lost by the owner during a turn."
+        }
+      ],
+      "actions": [
+        {
+          "kind": "cap_total_health_loss_per_turn",
+          "amount": 4,
+          "target": "owner",
+          "resource": "hp"
+        }
+      ],
+      "duration": "While this permanent Evolution is active; the four-Health limit resets each turn.",
+      "ambiguities": [],
+      "confidence": "verified_print",
+      "evidence": {
+        "sheet": "hedorahPU.jpg",
+        "row": 0,
+        "col": 1,
+        "image": "assets/card-scans/atlas-cards/native/evo-hedorah-amorphous.png"
+      },
+      "s2_status": "PRINT_VERIFIED",
+      "gameplay_implementation_verified": false
+    },
+    {
+      "id": "evo-hedorah-pollution-spray",
+      "name": "Pollution Spray",
+      "deck": "evolution",
+      "type": "permanent",
+      "monster": "hedorah",
+      "cost": null,
+      "effect_paraphrase": "When your Roll includes at least four matching symbols, every other monster loses one Health.",
+      "timing": [
+        "on_roll_resolve"
+      ],
+      "conditions": [
+        {
+          "kind": "description",
+          "text": "Owner has at least four dice of one kind in their Roll."
+        }
+      ],
+      "actions": [
+        {
+          "kind": "lose_health",
+          "amount": 1,
+          "target": "all_other_monsters",
+          "resource": "hp"
+        }
+      ],
+      "duration": "While this permanent Evolution is active.",
+      "ambiguities": [],
+      "confidence": "verified_print",
+      "evidence": {
+        "sheet": "hedorahPU.jpg",
+        "row": 0,
+        "col": 2,
+        "image": "assets/card-scans/atlas-cards/native/evo-hedorah-pollution-spray.png"
+      },
+      "s2_status": "PRINT_VERIFIED",
+      "gameplay_implementation_verified": false
+    },
+    {
+      "id": "evo-hedorah-filth-eater",
+      "name": "Filth Eater",
+      "deck": "evolution",
+      "type": "permanent",
+      "monster": "hedorah",
+      "cost": null,
+      "effect_paraphrase": "Gain one Energy if there is at least one unresolved die among the other monsters' Rolls.",
+      "timing": [
+        "while_other_monster_roll_unresolved"
+      ],
+      "conditions": [
+        {
+          "kind": "description",
+          "text": "At least one die in another monster's Roll remains unresolved."
+        }
+      ],
+      "actions": [
+        {
+          "kind": "gain_resource",
+          "amount": 1,
+          "target": "owner",
+          "resource": "energy"
+        }
+      ],
+      "duration": "While this permanent Evolution is active.",
+      "ambiguities": [
+        "The printed conditional does not specify a particular timing window or how often the one-Energy gain can be claimed while it remains true."
+      ],
+      "confidence": "verified_print",
+      "evidence": {
+        "sheet": "hedorahPU.jpg",
+        "row": 0,
+        "col": 3,
+        "image": "assets/card-scans/atlas-cards/native/evo-hedorah-filth-eater.png"
+      },
+      "s2_status": "PRINT_VERIFIED_RULE_QUESTION",
+      "gameplay_implementation_verified": false
+    },
+    {
+      "id": "evo-hedorah-sludge",
+      "name": "Sludge",
+      "deck": "evolution",
+      "type": "temporary",
+      "monster": "hedorah",
+      "cost": null,
+      "effect_paraphrase": "If you enter Tokyo, all other monsters lose two Health.",
+      "timing": [
+        "on_enter_tokyo"
+      ],
+      "conditions": [
+        {
+          "kind": "description",
+          "text": "Owner enters Tokyo."
+        }
+      ],
+      "actions": [
+        {
+          "kind": "lose_health",
+          "amount": 2,
+          "target": "all_other_monsters",
+          "resource": "hp"
+        }
+      ],
+      "duration": "One temporary Evolution use linked to entering Tokyo.",
+      "ambiguities": [
+        "The print does not specify whether the temporary card must be played before or immediately after entering Tokyo."
+      ],
+      "confidence": "verified_print",
+      "evidence": {
+        "sheet": "hedorahPU.jpg",
+        "row": 1,
+        "col": 0,
+        "image": "assets/card-scans/atlas-cards/native/evo-hedorah-sludge.png"
+      },
+      "s2_status": "PRINT_VERIFIED_RULE_QUESTION",
+      "gameplay_implementation_verified": false
+    },
+    {
+      "id": "evo-hedorah-from-orion",
+      "name": "From Orion",
+      "deck": "evolution",
+      "type": "temporary",
+      "monster": "hedorah",
+      "cost": null,
+      "effect_paraphrase": "Take a combined total of three Health and Energy, divided between the two resources however you choose.",
+      "timing": [
+        "on_play"
+      ],
+      "conditions": [
+        {
+          "kind": "description",
+          "text": "Choose nonnegative Health and Energy gains whose sum is 3."
+        }
+      ],
+      "actions": [
+        {
+          "kind": "gain_resources_in_chosen_split",
+          "amount": 3,
+          "target": "owner",
+          "resource": "health_and_energy"
+        }
+      ],
+      "duration": "One temporary Evolution use.",
+      "ambiguities": [],
+      "confidence": "verified_print",
+      "evidence": {
+        "sheet": "hedorahPU.jpg",
+        "row": 1,
+        "col": 1,
+        "image": "assets/card-scans/atlas-cards/native/evo-hedorah-from-orion.png"
+      },
+      "resolved_from_official_rulebook": [
+        "Official printed p6 caps Health at 10, resolving ordinary overflow."
+      ],
+      "s2_status": "PRINT_VERIFIED",
+      "gameplay_implementation_verified": false
+    },
+    {
+      "id": "evo-hedorah-flooded-streets",
+      "name": "Flooded Streets",
+      "deck": "evolution",
+      "type": "permanent",
+      "monster": "hedorah",
+      "cost": null,
+      "effect_paraphrase": "Each other monster rolls one fewer die. Discard this Evolution as soon as you lose Health.",
+      "timing": [
+        "on_other_monster_roll",
+        "on_owner_health_loss"
+      ],
+      "conditions": [
+        {
+          "kind": "description",
+          "text": "Other monsters are rolling dice."
+        },
+        {
+          "kind": "description",
+          "text": "Owner loses any Health to trigger discard."
+        }
+      ],
+      "actions": [
+        {
+          "kind": "modify_dice_rolled",
+          "amount": -1,
+          "target": "each_other_monster",
+          "resource": "dice"
+        },
+        {
+          "kind": "discard_this_card",
+          "amount": null,
+          "target": "self_card",
+          "resource": "evolution_card"
+        }
+      ],
+      "duration": "Permanent until the owner loses Health, at which point this card is discarded.",
+      "ambiguities": [],
+      "confidence": "verified_print",
+      "evidence": {
+        "sheet": "hedorahPU.jpg",
+        "row": 1,
+        "col": 2,
+        "image": "assets/card-scans/atlas-cards/native/evo-hedorah-flooded-streets.png"
+      },
+      "s2_status": "PRINT_VERIFIED",
+      "gameplay_implementation_verified": false
+    },
+    {
+      "id": "evo-hedorah-wires-in-the-city",
+      "name": "Wires in the City",
+      "deck": "evolution",
+      "type": "temporary",
+      "monster": "hedorah",
+      "cost": null,
+      "effect_paraphrase": "If you have full Health, gain two Dice Tokens.",
+      "timing": [
+        "on_play"
+      ],
+      "conditions": [
+        {
+          "kind": "description",
+          "text": "Owner has full Health."
+        }
+      ],
+      "actions": [
+        {
+          "kind": "gain_resource",
+          "amount": 2,
+          "target": "owner",
+          "resource": "dice_token"
+        }
+      ],
+      "duration": "One temporary Evolution use.",
+      "ambiguities": [],
+      "confidence": "verified_print",
+      "evidence": {
+        "sheet": "hedorahPU.jpg",
+        "row": 1,
+        "col": 3,
+        "image": "assets/card-scans/atlas-cards/native/evo-hedorah-wires-in-the-city.png"
+      },
+      "s2_status": "PRINT_VERIFIED",
+      "gameplay_implementation_verified": false
+    },
+    {
+      "id": "evo-mechagodzilla-absolute-zero-cannon",
+      "name": "Absolute Zero Cannon",
+      "deck": "evolution",
+      "type": "permanent",
+      "monster": "mechagodzilla",
+      "cost": null,
+      "effect_paraphrase": "Give this card to a monster you smash with Claws. That monster rolls one fewer die on its next turn and then gives the card back.",
+      "timing": [
+        "on_smash",
+        "on_target_next_turn",
+        "after_target_next_turn"
+      ],
+      "conditions": [
+        {
+          "kind": "description",
+          "text": "Owner smashes a monster with claw symbols."
+        },
+        {
+          "kind": "description",
+          "text": "Affected monster reaches its next turn."
+        }
+      ],
+      "actions": [
+        {
+          "kind": "transfer_card_temporarily",
+          "amount": null,
+          "target": "smashed_monster",
+          "resource": "self_card"
+        },
+        {
+          "kind": "modify_dice_rolled_next_turn",
+          "amount": -1,
+          "target": "smashed_monster",
+          "resource": "dice"
+        },
+        {
+          "kind": "return_card_to_owner",
+          "amount": null,
+          "target": "original_owner",
+          "resource": "self_card"
+        }
+      ],
+      "duration": "Handed to the smashed monster through its next turn; returned afterward.",
+      "ambiguities": [
+        "The print does not establish what happens if the affected monster cannot take a next turn."
+      ],
+      "confidence": "verified_print",
+      "evidence": {
+        "sheet": "mechaPU.jpg",
+        "row": 0,
+        "col": 0,
+        "image": "assets/card-scans/atlas-cards/native/evo-mechagodzilla-absolute-zero-cannon.png"
+      },
+      "s2_status": "PRINT_VERIFIED_RULE_QUESTION",
+      "gameplay_implementation_verified": false
+    },
+    {
+      "id": "evo-mechagodzilla-twin-masers",
+      "name": "Twin Masers",
+      "deck": "evolution",
+      "type": "permanent",
+      "monster": "mechagodzilla",
+      "cost": null,
+      "effect_paraphrase": "With at least three Claw symbols in your Roll, select two monsters seated next to one another; each loses one Health.",
+      "timing": [
+        "on_roll_resolve"
+      ],
+      "conditions": [
+        {
+          "kind": "description",
+          "text": "Owner has at least 3 claw symbols in their Roll."
+        },
+        {
+          "kind": "description",
+          "text": "Two chosen monsters are adjacent in seating order."
+        }
+      ],
+      "actions": [
+        {
+          "kind": "lose_health",
+          "amount": 1,
+          "target": "each_of_two_adjacent_chosen_monsters",
+          "resource": "hp"
+        }
+      ],
+      "duration": "While this permanent Evolution is active.",
+      "ambiguities": [
+        "The card does not explicitly exclude the owner as a possible member of the adjacent pair."
+      ],
+      "confidence": "verified_print",
+      "evidence": {
+        "sheet": "mechaPU.jpg",
+        "row": 0,
+        "col": 1,
+        "image": "assets/card-scans/atlas-cards/native/evo-mechagodzilla-twin-masers.png"
+      },
+      "s2_status": "PRINT_VERIFIED_RULE_QUESTION",
+      "gameplay_implementation_verified": false
+    },
+    {
+      "id": "evo-mechagodzilla-rail-guns",
+      "name": "Rail Guns",
+      "deck": "evolution",
+      "type": "permanent",
+      "monster": "mechagodzilla",
+      "cost": null,
+      "effect_paraphrase": "When you smash a monster with Claws, you may spend two Energy to add two more Claw symbols to your Roll.",
+      "timing": [
+        "on_smash",
+        "during_roll_resolution"
+      ],
+      "conditions": [
+        {
+          "kind": "description",
+          "text": "Owner smashes any monster with claw symbols."
+        },
+        {
+          "kind": "description",
+          "text": "Owner pays 2 energy to activate the addition."
+        }
+      ],
+      "actions": [
+        {
+          "kind": "spend_resource",
+          "amount": 2,
+          "target": "owner",
+          "resource": "energy"
+        },
+        {
+          "kind": "add_roll_symbol",
+          "amount": 2,
+          "target": "owner_roll",
+          "resource": "claw"
+        }
+      ],
+      "duration": "While this permanent Evolution is active.",
+      "ambiguities": [
+        "The print does not say whether this payment may be repeated during a single smash or how the added symbols interact with the already-resolving attack."
+      ],
+      "confidence": "verified_print",
+      "evidence": {
+        "sheet": "mechaPU.jpg",
+        "row": 0,
+        "col": 2,
+        "image": "assets/card-scans/atlas-cards/native/evo-mechagodzilla-rail-guns.png"
+      },
+      "s2_status": "PRINT_VERIFIED_RULE_QUESTION",
+      "gameplay_implementation_verified": false
+    },
+    {
+      "id": "evo-mechagodzilla-internal-reactor",
+      "name": "Internal Reactor",
+      "deck": "evolution",
+      "type": "permanent",
+      "monster": "mechagodzilla",
+      "cost": null,
+      "effect_paraphrase": "Gain one Energy for every pair of Energy symbols in your Roll.",
+      "timing": [
+        "on_roll_resolve"
+      ],
+      "conditions": [
+        {
+          "kind": "description",
+          "text": "Owner has at least 2 energy symbols in their Roll."
+        }
+      ],
+      "actions": [
+        {
+          "kind": "gain_resource_per_symbol_pair",
+          "amount": 1,
+          "target": "owner",
+          "resource": "energy"
+        }
+      ],
+      "duration": "While this permanent Evolution is active.",
+      "ambiguities": [
+        "The printed rule depicts two adjacent Energy icons as a unit; overlapping pairs and the way leftovers are counted are not defined in the card text."
+      ],
+      "confidence": "verified_print",
+      "evidence": {
+        "sheet": "mechaPU.jpg",
+        "row": 0,
+        "col": 3,
+        "image": "assets/card-scans/atlas-cards/native/evo-mechagodzilla-internal-reactor.png"
+      },
+      "s2_status": "PRINT_VERIFIED_RULE_QUESTION",
+      "gameplay_implementation_verified": false
+    },
+    {
+      "id": "evo-mechagodzilla-heavily-armed",
+      "name": "Heavily Armed",
+      "deck": "evolution",
+      "type": "temporary",
+      "monster": "mechagodzilla",
+      "cost": null,
+      "effect_paraphrase": "All monsters currently at full Health lose three Health; if Godzilla is in play, those same monsters lose one additional Health.",
+      "timing": [
+        "on_play"
+      ],
+      "conditions": [
+        {
+          "kind": "description",
+          "text": "Targets are monsters that are at full Health when played."
+        },
+        {
+          "kind": "description",
+          "text": "Additional loss applies if Godzilla is in play."
+        }
+      ],
+      "actions": [
+        {
+          "kind": "lose_health",
+          "amount": 3,
+          "target": "all_full_health_monsters",
+          "resource": "hp"
+        },
+        {
+          "kind": "lose_health_if_godzilla_in_play",
+          "amount": 1,
+          "target": "same_full_health_monsters",
+          "resource": "hp"
+        }
+      ],
+      "duration": "One temporary Evolution use.",
+      "ambiguities": [],
+      "confidence": "verified_print",
+      "evidence": {
+        "sheet": "mechaPU.jpg",
+        "row": 1,
+        "col": 0,
+        "image": "assets/card-scans/atlas-cards/native/evo-mechagodzilla-heavily-armed.png"
+      },
+      "resolved_from_print_and_rulebook": [
+        "Full printed face shows All fully healed Monsters, including the owner if fully healed. Then they lose one extra Heart if Godzilla is in play: they unambiguously refers to the initial selected group, without rechecking full Health after the first loss."
+      ],
+      "s2_status": "PRINT_VERIFIED",
+      "gameplay_implementation_verified": false
+    },
+    {
+      "id": "evo-mechagodzilla-airlift",
+      "name": "Airlift",
+      "deck": "evolution",
+      "type": "temporary",
+      "monster": "mechagodzilla",
+      "cost": null,
+      "effect_paraphrase": "When another monster is about to enter Tokyo, you enter Tokyo instead of it.",
+      "timing": [
+        "before_other_monster_enters_tokyo"
+      ],
+      "conditions": [
+        {
+          "kind": "description",
+          "text": "A monster other than the owner would enter Tokyo."
+        }
+      ],
+      "actions": [
+        {
+          "kind": "replace_tokyo_entrant",
+          "amount": null,
+          "target": "owner_instead_of_other_monster",
+          "resource": "tokyo_occupation"
+        }
+      ],
+      "duration": "One temporary Evolution use at another monster's prospective Tokyo entry.",
+      "ambiguities": [
+        "The card does not specify how to resolve this replacement if Tokyo has more than one occupiable slot."
+      ],
+      "confidence": "verified_print",
+      "evidence": {
+        "sheet": "mechaPU.jpg",
+        "row": 1,
+        "col": 1,
+        "image": "assets/card-scans/atlas-cards/native/evo-mechagodzilla-airlift.png"
+      },
+      "s2_status": "PRINT_VERIFIED_RULE_QUESTION",
+      "gameplay_implementation_verified": false
+    },
+    {
+      "id": "evo-mechagodzilla-built-for-defense",
+      "name": "Built for Defense",
+      "deck": "evolution",
+      "type": "permanent",
+      "monster": "mechagodzilla",
+      "cost": null,
+      "effect_paraphrase": "Gain one Victory Point when a monster yields Tokyo during your turn.",
+      "timing": [
+        "on_yield_tokyo",
+        "during_owner_turn"
+      ],
+      "conditions": [
+        {
+          "kind": "description",
+          "text": "A monster yields Tokyo during the owner's turn."
+        }
+      ],
+      "actions": [
+        {
+          "kind": "gain_victory_points",
+          "amount": 1,
+          "target": "owner",
+          "resource": "vp"
+        }
+      ],
+      "duration": "While this permanent Evolution is active.",
+      "ambiguities": [
+        "The card refers to a Monster without explicitly restricting the yielding monster to an opponent."
+      ],
+      "confidence": "verified_print",
+      "evidence": {
+        "sheet": "mechaPU.jpg",
+        "row": 1,
+        "col": 2,
+        "image": "assets/card-scans/atlas-cards/native/evo-mechagodzilla-built-for-defense.png"
+      },
+      "s2_status": "PRINT_VERIFIED_RULE_QUESTION",
+      "gameplay_implementation_verified": false
+    },
+    {
+      "id": "evo-mechagodzilla-doesn-t-need-to-hide",
+      "name": "Doesn't Need to Hide",
+      "deck": "evolution",
+      "type": "temporary",
+      "monster": "mechagodzilla",
+      "cost": null,
+      "effect_paraphrase": "Spend two Energy to prevent all Health loss to yourself for the remainder of the current turn.",
+      "timing": [
+        "on_play",
+        "during_current_turn"
+      ],
+      "conditions": [
+        {
+          "kind": "description",
+          "text": "Owner has 2 energy to spend."
+        }
+      ],
+      "actions": [
+        {
+          "kind": "spend_resource",
+          "amount": 2,
+          "target": "owner",
+          "resource": "energy"
+        },
+        {
+          "kind": "prevent_health_loss",
+          "amount": null,
+          "target": "owner",
+          "resource": "hp"
+        }
+      ],
+      "duration": "Until the end of the turn in which the temporary Evolution is played.",
+      "ambiguities": [
+        "The card does not restrict play to the owner's turn.",
+        "It does not explicitly say whether Health lost earlier in the turn is retroactively restored; no such restoration is assumed."
+      ],
+      "confidence": "verified_print",
+      "evidence": {
+        "sheet": "mechaPU.jpg",
+        "row": 1,
+        "col": 3,
+        "image": "assets/card-scans/atlas-cards/native/evo-mechagodzilla-doesn-t-need-to-hide.png"
+      },
+      "s2_status": "PRINT_VERIFIED_RULE_QUESTION",
+      "gameplay_implementation_verified": false
+    }
+  ]
+}

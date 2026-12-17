@@ -1,0 +1,2839 @@
+{
+  "version": "s7-vi-native-printed-card-v1",
+  "generator": "scripts/render_s7_vietnamese_card_faces.py",
+  "count": 98,
+  "fidelity": "Vietnamese type is printed directly into one opaque face texture; original source English typeset regions removed, illustrations retained.",
+  "license": "private research derivative, upstream reuse rights unverified",
+  "native4kSource": false,
+  "items": [
+    {
+      "id": "energy-alpha-scavenger",
+      "kind": "power",
+      "size": [
+        2881,
+        4032
+      ],
+      "native": [
+        736,
+        1030
+      ],
+      "name": "Kẻ nhặt phế liệu Alpha",
+      "originalEmbeddedEnglishRemoved": true,
+      "ruleInk": {
+        "fontPx": 101,
+        "lines": 5
+      },
+      "nameInk": {
+        "fontPx": 198,
+        "lines": 2
+      },
+      "kindInk": "GIỮ",
+      "webp4k": "assets/card-scans/atlas-cards/vi-print/4k/energy-alpha-scavenger.webp",
+      "webpPreview": "assets/card-scans/atlas-cards/vi-print/preview/energy-alpha-scavenger.webp",
+      "webp4kSha256": "b9ecb91ead1d1ab86bf93449832a14cbc08f741c027d48b2949923042465bb1d",
+      "sourceNative4k": false
+    },
+    {
+      "id": "energy-ambulance",
+      "kind": "power",
+      "size": [
+        2884,
+        4032
+      ],
+      "native": [
+        736,
+        1029
+      ],
+      "name": "Xe cứu thương",
+      "originalEmbeddedEnglishRemoved": true,
+      "ruleInk": {
+        "fontPx": 91,
+        "lines": 3
+      },
+      "nameInk": {
+        "fontPx": 161,
+        "lines": 1
+      },
+      "kindInk": "GIỮ",
+      "webp4k": "assets/card-scans/atlas-cards/vi-print/4k/energy-ambulance.webp",
+      "webpPreview": "assets/card-scans/atlas-cards/vi-print/preview/energy-ambulance.webp",
+      "webp4kSha256": "f7ba24ed491134dbac80e156d7299b08c757dff72e4e9417bf8f1c2928ca85bb",
+      "sourceNative4k": false
+    },
+    {
+      "id": "energy-and-action",
+      "kind": "power",
+      "size": [
+        2884,
+        4032
+      ],
+      "native": [
+        736,
+        1029
+      ],
+      "name": "Và... diễn!",
+      "originalEmbeddedEnglishRemoved": true,
+      "ruleInk": {
+        "fontPx": 98,
+        "lines": 4
+      },
+      "nameInk": {
+        "fontPx": 178,
+        "lines": 1
+      },
+      "kindInk": "GIỮ",
+      "webp4k": "assets/card-scans/atlas-cards/vi-print/4k/energy-and-action.webp",
+      "webpPreview": "assets/card-scans/atlas-cards/vi-print/preview/energy-and-action.webp",
+      "webp4kSha256": "d0a79e95ae756b7ea28de3fb3b7134bb7d246f5b22d58b12253d34bb262317af",
+      "sourceNative4k": false
+    },
+    {
+      "id": "energy-beak-and-talons",
+      "kind": "power",
+      "size": [
+        2884,
+        4032
+      ],
+      "native": [
+        736,
+        1029
+      ],
+      "name": "Mỏ và vuốt sắc",
+      "originalEmbeddedEnglishRemoved": true,
+      "ruleInk": {
+        "fontPx": 92,
+        "lines": 2
+      },
+      "nameInk": {
+        "fontPx": 161,
+        "lines": 1
+      },
+      "kindInk": "GIỮ",
+      "webp4k": "assets/card-scans/atlas-cards/vi-print/4k/energy-beak-and-talons.webp",
+      "webpPreview": "assets/card-scans/atlas-cards/vi-print/preview/energy-beak-and-talons.webp",
+      "webp4kSha256": "3cd0faa6bbf3f3b563428429b73ae66e17a26cde2e59b5c401f27ea9972261f1",
+      "sourceNative4k": false
+    },
+    {
+      "id": "energy-chronocure",
+      "kind": "power",
+      "size": [
+        2881,
+        4032
+      ],
+      "native": [
+        736,
+        1030
+      ],
+      "name": "Chữa lành thời gian",
+      "originalEmbeddedEnglishRemoved": true,
+      "ruleInk": {
+        "fontPx": 108,
+        "lines": 4
+      },
+      "nameInk": {
+        "fontPx": 196,
+        "lines": 2
+      },
+      "kindInk": "GIỮ",
+      "webp4k": "assets/card-scans/atlas-cards/vi-print/4k/energy-chronocure.webp",
+      "webpPreview": "assets/card-scans/atlas-cards/vi-print/preview/energy-chronocure.webp",
+      "webp4kSha256": "0cf5aa28df066134508c8d904b22f1f569e497a505ea84efa41e4f38dd4b2ccd",
+      "sourceNative4k": false
+    },
+    {
+      "id": "energy-cross-attack-beam",
+      "kind": "power",
+      "size": [
+        2884,
+        4032
+      ],
+      "native": [
+        736,
+        1029
+      ],
+      "name": "Tia tấn công giao nhau",
+      "originalEmbeddedEnglishRemoved": true,
+      "ruleInk": {
+        "fontPx": 80,
+        "lines": 2
+      },
+      "nameInk": {
+        "fontPx": 155,
+        "lines": 2
+      },
+      "kindInk": "GIỮ",
+      "webp4k": "assets/card-scans/atlas-cards/vi-print/4k/energy-cross-attack-beam.webp",
+      "webpPreview": "assets/card-scans/atlas-cards/vi-print/preview/energy-cross-attack-beam.webp",
+      "webp4kSha256": "8a3d43a925a1524fe03576cb5c7966490ac581a4b74a74fddf76a406a237f62c",
+      "sourceNative4k": false
+    },
+    {
+      "id": "energy-easily-scared",
+      "kind": "power",
+      "size": [
+        2884,
+        4032
+      ],
+      "native": [
+        736,
+        1029
+      ],
+      "name": "Dễ hoảng sợ",
+      "originalEmbeddedEnglishRemoved": true,
+      "ruleInk": {
+        "fontPx": 101,
+        "lines": 5
+      },
+      "nameInk": {
+        "fontPx": 115,
+        "lines": 1
+      },
+      "kindInk": "BỎ",
+      "webp4k": "assets/card-scans/atlas-cards/vi-print/4k/energy-easily-scared.webp",
+      "webpPreview": "assets/card-scans/atlas-cards/vi-print/preview/energy-easily-scared.webp",
+      "webp4kSha256": "d923dbee71aa5861df0117118be486cb07bfc6161fcea05e67a6e981b71f4b77",
+      "sourceNative4k": false
+    },
+    {
+      "id": "energy-energy-pulse",
+      "kind": "power",
+      "size": [
+        2884,
+        4032
+      ],
+      "native": [
+        736,
+        1029
+      ],
+      "name": "Xung năng lượng",
+      "originalEmbeddedEnglishRemoved": true,
+      "ruleInk": {
+        "fontPx": 91,
+        "lines": 3
+      },
+      "nameInk": {
+        "fontPx": 202,
+        "lines": 1
+      },
+      "kindInk": "GIỮ",
+      "webp4k": "assets/card-scans/atlas-cards/vi-print/4k/energy-energy-pulse.webp",
+      "webpPreview": "assets/card-scans/atlas-cards/vi-print/preview/energy-energy-pulse.webp",
+      "webp4kSha256": "7f008037f266f4fd77983d433822b55ed69163c3105e2a4239f46a1632953046",
+      "sourceNative4k": false
+    },
+    {
+      "id": "energy-film-crew",
+      "kind": "power",
+      "size": [
+        2884,
+        4032
+      ],
+      "native": [
+        736,
+        1029
+      ],
+      "name": "Đoàn làm phim",
+      "originalEmbeddedEnglishRemoved": true,
+      "ruleInk": {
+        "fontPx": 96,
+        "lines": 2
+      },
+      "nameInk": {
+        "fontPx": 147,
+        "lines": 1
+      },
+      "kindInk": "GIỮ",
+      "webp4k": "assets/card-scans/atlas-cards/vi-print/4k/energy-film-crew.webp",
+      "webpPreview": "assets/card-scans/atlas-cards/vi-print/preview/energy-film-crew.webp",
+      "webp4kSha256": "26b5074decfb85f7c14d2ae50dd0d02e8de00856a5cfebded1094771657f7fd7",
+      "sourceNative4k": false
+    },
+    {
+      "id": "energy-giant-brain",
+      "kind": "power",
+      "size": [
+        2884,
+        4032
+      ],
+      "native": [
+        736,
+        1029
+      ],
+      "name": "Bộ não khổng lồ",
+      "originalEmbeddedEnglishRemoved": true,
+      "ruleInk": {
+        "fontPx": 78,
+        "lines": 2
+      },
+      "nameInk": {
+        "fontPx": 220,
+        "lines": 1
+      },
+      "kindInk": "GIỮ",
+      "webp4k": "assets/card-scans/atlas-cards/vi-print/4k/energy-giant-brain.webp",
+      "webpPreview": "assets/card-scans/atlas-cards/vi-print/preview/energy-giant-brain.webp",
+      "webp4kSha256": "6655e3a58f3b1f84c735039937a35ff1f874d906f2c33fa638310ef401a1823d",
+      "sourceNative4k": false
+    },
+    {
+      "id": "energy-gravity-beams",
+      "kind": "power",
+      "size": [
+        2884,
+        4032
+      ],
+      "native": [
+        736,
+        1029
+      ],
+      "name": "Tia trọng lực",
+      "originalEmbeddedEnglishRemoved": true,
+      "ruleInk": {
+        "fontPx": 90,
+        "lines": 3
+      },
+      "nameInk": {
+        "fontPx": 187,
+        "lines": 1
+      },
+      "kindInk": "GIỮ",
+      "webp4k": "assets/card-scans/atlas-cards/vi-print/4k/energy-gravity-beams.webp",
+      "webpPreview": "assets/card-scans/atlas-cards/vi-print/preview/energy-gravity-beams.webp",
+      "webp4kSha256": "910ee9e80163052223d8141dc6596e3a410735e836b41e6a844a3444591f2208",
+      "sourceNative4k": false
+    },
+    {
+      "id": "energy-heat-ray",
+      "kind": "power",
+      "size": [
+        2881,
+        4032
+      ],
+      "native": [
+        736,
+        1030
+      ],
+      "name": "Tia nhiệt cường hóa",
+      "originalEmbeddedEnglishRemoved": true,
+      "ruleInk": {
+        "fontPx": 108,
+        "lines": 2
+      },
+      "nameInk": {
+        "fontPx": 166,
+        "lines": 2
+      },
+      "kindInk": "GIỮ",
+      "webp4k": "assets/card-scans/atlas-cards/vi-print/4k/energy-heat-ray.webp",
+      "webpPreview": "assets/card-scans/atlas-cards/vi-print/preview/energy-heat-ray.webp",
+      "webp4kSha256": "6ce9096de912266b1b55ab802b60382f42354abbc76bc058be7257a31eb3ae9e",
+      "sourceNative4k": false
+    },
+    {
+      "id": "energy-hedrium-attack",
+      "kind": "power",
+      "size": [
+        2884,
+        4032
+      ],
+      "native": [
+        736,
+        1029
+      ],
+      "name": "Đòn tấn công Hedrium",
+      "originalEmbeddedEnglishRemoved": true,
+      "ruleInk": {
+        "fontPx": 100,
+        "lines": 5
+      },
+      "nameInk": {
+        "fontPx": 186,
+        "lines": 2
+      },
+      "kindInk": "BỎ",
+      "webp4k": "assets/card-scans/atlas-cards/vi-print/4k/energy-hedrium-attack.webp",
+      "webpPreview": "assets/card-scans/atlas-cards/vi-print/preview/energy-hedrium-attack.webp",
+      "webp4kSha256": "c050a721ae8be7e25e2645e3ada59b30c1eada37054c0f8dbbafbe68335f63da",
+      "sourceNative4k": false
+    },
+    {
+      "id": "energy-magnetic-field",
+      "kind": "power",
+      "size": [
+        2884,
+        4032
+      ],
+      "native": [
+        736,
+        1029
+      ],
+      "name": "Từ trường",
+      "originalEmbeddedEnglishRemoved": true,
+      "ruleInk": {
+        "fontPx": 96,
+        "lines": 4
+      },
+      "nameInk": {
+        "fontPx": 199,
+        "lines": 1
+      },
+      "kindInk": "GIỮ",
+      "webp4k": "assets/card-scans/atlas-cards/vi-print/4k/energy-magnetic-field.webp",
+      "webpPreview": "assets/card-scans/atlas-cards/vi-print/preview/energy-magnetic-field.webp",
+      "webp4kSha256": "7eab467a020b0ad7a9c5c36dfa983b894629d0182cdafb7670fa4a3d32bc743c",
+      "sourceNative4k": false
+    },
+    {
+      "id": "energy-mechanical-armageddon",
+      "kind": "power",
+      "size": [
+        2881,
+        4032
+      ],
+      "native": [
+        736,
+        1030
+      ],
+      "name": "Ngày tận thế máy móc",
+      "originalEmbeddedEnglishRemoved": true,
+      "ruleInk": {
+        "fontPx": 89,
+        "lines": 3
+      },
+      "nameInk": {
+        "fontPx": 247,
+        "lines": 2
+      },
+      "kindInk": "GIỮ",
+      "webp4k": "assets/card-scans/atlas-cards/vi-print/4k/energy-mechanical-armageddon.webp",
+      "webpPreview": "assets/card-scans/atlas-cards/vi-print/preview/energy-mechanical-armageddon.webp",
+      "webp4kSha256": "ccfcd27191aaa20d5f29be4413da973a1055b6dc8a7174043507790a07157dc6",
+      "sourceNative4k": false
+    },
+    {
+      "id": "energy-metamorphosis",
+      "kind": "power",
+      "size": [
+        2884,
+        4032
+      ],
+      "native": [
+        736,
+        1029
+      ],
+      "name": "Biến hình",
+      "originalEmbeddedEnglishRemoved": true,
+      "ruleInk": {
+        "fontPx": 97,
+        "lines": 4
+      },
+      "nameInk": {
+        "fontPx": 207,
+        "lines": 1
+      },
+      "kindInk": "GIỮ",
+      "webp4k": "assets/card-scans/atlas-cards/vi-print/4k/energy-metamorphosis.webp",
+      "webpPreview": "assets/card-scans/atlas-cards/vi-print/preview/energy-metamorphosis.webp",
+      "webp4kSha256": "56aeca9000f3973ea20f383328afc2ed4a4b330ab5e45e96f919a55cf46e97ae",
+      "sourceNative4k": false
+    },
+    {
+      "id": "energy-monstrous-nuance",
+      "kind": "power",
+      "size": [
+        2884,
+        4032
+      ],
+      "native": [
+        736,
+        1029
+      ],
+      "name": "Biến hóa quái vật",
+      "originalEmbeddedEnglishRemoved": true,
+      "ruleInk": {
+        "fontPx": 108,
+        "lines": 2
+      },
+      "nameInk": {
+        "fontPx": 219,
+        "lines": 1
+      },
+      "kindInk": "GIỮ",
+      "webp4k": "assets/card-scans/atlas-cards/vi-print/4k/energy-monstrous-nuance.webp",
+      "webpPreview": "assets/card-scans/atlas-cards/vi-print/preview/energy-monstrous-nuance.webp",
+      "webp4kSha256": "dc1e770a0f801b3c76f92e1fc5c55aa988fefea166170ddd39580d1eccce1e71",
+      "sourceNative4k": false
+    },
+    {
+      "id": "energy-neo-barrier",
+      "kind": "power",
+      "size": [
+        2884,
+        4032
+      ],
+      "native": [
+        736,
+        1029
+      ],
+      "name": "Lá chắn Neo",
+      "originalEmbeddedEnglishRemoved": true,
+      "ruleInk": {
+        "fontPx": 52,
+        "lines": 3
+      },
+      "nameInk": {
+        "fontPx": 212,
+        "lines": 1
+      },
+      "kindInk": "BỎ",
+      "webp4k": "assets/card-scans/atlas-cards/vi-print/4k/energy-neo-barrier.webp",
+      "webpPreview": "assets/card-scans/atlas-cards/vi-print/preview/energy-neo-barrier.webp",
+      "webp4kSha256": "713b91743349063a675b62a940cb848c92cb025ca071980ffaef943e3536fb66",
+      "sourceNative4k": false
+    },
+    {
+      "id": "energy-omega-power-plant",
+      "kind": "power",
+      "size": [
+        2884,
+        4032
+      ],
+      "native": [
+        736,
+        1029
+      ],
+      "name": "Nhà máy năng lượng Omega",
+      "originalEmbeddedEnglishRemoved": true,
+      "ruleInk": {
+        "fontPx": 78,
+        "lines": 2
+      },
+      "nameInk": {
+        "fontPx": 245,
+        "lines": 2
+      },
+      "kindInk": "GIỮ",
+      "webp4k": "assets/card-scans/atlas-cards/vi-print/4k/energy-omega-power-plant.webp",
+      "webpPreview": "assets/card-scans/atlas-cards/vi-print/preview/energy-omega-power-plant.webp",
+      "webp4kSha256": "bfcdd7d394380a05529c0a4eac7864435b987fabe25a610e214243f6b7e2da27",
+      "sourceNative4k": false
+    },
+    {
+      "id": "energy-omega-whip",
+      "kind": "power",
+      "size": [
+        2884,
+        4032
+      ],
+      "native": [
+        736,
+        1029
+      ],
+      "name": "Roi Omega",
+      "originalEmbeddedEnglishRemoved": true,
+      "ruleInk": {
+        "fontPx": 90,
+        "lines": 3
+      },
+      "nameInk": {
+        "fontPx": 204,
+        "lines": 1
+      },
+      "kindInk": "GIỮ",
+      "webp4k": "assets/card-scans/atlas-cards/vi-print/4k/energy-omega-whip.webp",
+      "webpPreview": "assets/card-scans/atlas-cards/vi-print/preview/energy-omega-whip.webp",
+      "webp4kSha256": "973405ac093568c7b6634bf12eec35f10a3afd3938535336af5a5f6719589959",
+      "sourceNative4k": false
+    },
+    {
+      "id": "energy-out-of-reach",
+      "kind": "power",
+      "size": [
+        2884,
+        4032
+      ],
+      "native": [
+        736,
+        1029
+      ],
+      "name": "Ngoài tầm với",
+      "originalEmbeddedEnglishRemoved": true,
+      "ruleInk": {
+        "fontPx": 77,
+        "lines": 5
+      },
+      "nameInk": {
+        "fontPx": 219,
+        "lines": 1
+      },
+      "kindInk": "GIỮ",
+      "webp4k": "assets/card-scans/atlas-cards/vi-print/4k/energy-out-of-reach.webp",
+      "webpPreview": "assets/card-scans/atlas-cards/vi-print/preview/energy-out-of-reach.webp",
+      "webp4kSha256": "c94d1696348f0c5fdbee98c09d476f79e1b17926263fc5d7039f5838413f9dbb",
+      "sourceNative4k": false
+    },
+    {
+      "id": "energy-pep-song",
+      "kind": "power",
+      "size": [
+        2884,
+        4032
+      ],
+      "native": [
+        736,
+        1029
+      ],
+      "name": "Khúc ca cổ vũ",
+      "originalEmbeddedEnglishRemoved": true,
+      "ruleInk": {
+        "fontPx": 108,
+        "lines": 2
+      },
+      "nameInk": {
+        "fontPx": 196,
+        "lines": 1
+      },
+      "kindInk": "GIỮ",
+      "webp4k": "assets/card-scans/atlas-cards/vi-print/4k/energy-pep-song.webp",
+      "webpPreview": "assets/card-scans/atlas-cards/vi-print/preview/energy-pep-song.webp",
+      "webp4kSha256": "e929103a548718a7ce73aff2e1f19521e54057031fcfae3009b1f8e24526595d",
+      "sourceNative4k": false
+    },
+    {
+      "id": "energy-predatory-nature",
+      "kind": "power",
+      "size": [
+        2884,
+        4032
+      ],
+      "native": [
+        736,
+        1029
+      ],
+      "name": "Bản năng săn mồi",
+      "originalEmbeddedEnglishRemoved": true,
+      "ruleInk": {
+        "fontPx": 78,
+        "lines": 2
+      },
+      "nameInk": {
+        "fontPx": 196,
+        "lines": 2
+      },
+      "kindInk": "GIỮ",
+      "webp4k": "assets/card-scans/atlas-cards/vi-print/4k/energy-predatory-nature.webp",
+      "webpPreview": "assets/card-scans/atlas-cards/vi-print/preview/energy-predatory-nature.webp",
+      "webp4kSha256": "e336738d18194d253e8d180e1f6419f354bc7035cd532399e2622a7e9e31761b",
+      "sourceNative4k": false
+    },
+    {
+      "id": "energy-primal-roar",
+      "kind": "power",
+      "size": [
+        2881,
+        4032
+      ],
+      "native": [
+        736,
+        1030
+      ],
+      "name": "Tiếng gầm nguyên thủy",
+      "originalEmbeddedEnglishRemoved": true,
+      "ruleInk": {
+        "fontPx": 95,
+        "lines": 4
+      },
+      "nameInk": {
+        "fontPx": 176,
+        "lines": 2
+      },
+      "kindInk": "GIỮ",
+      "webp4k": "assets/card-scans/atlas-cards/vi-print/4k/energy-primal-roar.webp",
+      "webpPreview": "assets/card-scans/atlas-cards/vi-print/preview/energy-primal-roar.webp",
+      "webp4kSha256": "5fde553917eebde38505fbdca725321409db92ffe327b36fea1ce9a33131e53b",
+      "sourceNative4k": false
+    },
+    {
+      "id": "energy-protective-barrier",
+      "kind": "power",
+      "size": [
+        2884,
+        4032
+      ],
+      "native": [
+        736,
+        1029
+      ],
+      "name": "Lá chắn bảo vệ",
+      "originalEmbeddedEnglishRemoved": true,
+      "ruleInk": {
+        "fontPx": 108,
+        "lines": 3
+      },
+      "nameInk": {
+        "fontPx": 212,
+        "lines": 1
+      },
+      "kindInk": "GIỮ",
+      "webp4k": "assets/card-scans/atlas-cards/vi-print/4k/energy-protective-barrier.webp",
+      "webpPreview": "assets/card-scans/atlas-cards/vi-print/preview/energy-protective-barrier.webp",
+      "webp4kSha256": "f0f41535e1c2efa03e1d424f44011e582927963b8be7ffcdf364db9bc50596eb",
+      "sourceNative4k": false
+    },
+    {
+      "id": "energy-quantum-teleporter",
+      "kind": "power",
+      "size": [
+        2881,
+        4032
+      ],
+      "native": [
+        736,
+        1030
+      ],
+      "name": "Máy dịch chuyển lượng tử",
+      "originalEmbeddedEnglishRemoved": true,
+      "ruleInk": {
+        "fontPx": 108,
+        "lines": 5
+      },
+      "nameInk": {
+        "fontPx": 184,
+        "lines": 2
+      },
+      "kindInk": "GIỮ",
+      "webp4k": "assets/card-scans/atlas-cards/vi-print/4k/energy-quantum-teleporter.webp",
+      "webpPreview": "assets/card-scans/atlas-cards/vi-print/preview/energy-quantum-teleporter.webp",
+      "webp4kSha256": "13d752e1a161351585dbc4a167b6c2785a1fa1ce8cc595fba4dd06fb2b16af61",
+      "sourceNative4k": false
+    },
+    {
+      "id": "energy-smoke-cannister",
+      "kind": "power",
+      "size": [
+        2881,
+        4032
+      ],
+      "native": [
+        736,
+        1030
+      ],
+      "name": "Bình khói mù",
+      "originalEmbeddedEnglishRemoved": true,
+      "ruleInk": {
+        "fontPx": 80,
+        "lines": 3
+      },
+      "nameInk": {
+        "fontPx": 138,
+        "lines": 1
+      },
+      "kindInk": "GIỮ",
+      "webp4k": "assets/card-scans/atlas-cards/vi-print/4k/energy-smoke-cannister.webp",
+      "webpPreview": "assets/card-scans/atlas-cards/vi-print/preview/energy-smoke-cannister.webp",
+      "webp4kSha256": "086684cdb1e5c4f5b71b97146a28721d564022ca80b97bd7888c7c2e431f3425",
+      "sourceNative4k": false
+    },
+    {
+      "id": "energy-space-beams",
+      "kind": "power",
+      "size": [
+        2884,
+        4032
+      ],
+      "native": [
+        736,
+        1029
+      ],
+      "name": "Tia năng lượng vũ trụ",
+      "originalEmbeddedEnglishRemoved": true,
+      "ruleInk": {
+        "fontPx": 92,
+        "lines": 3
+      },
+      "nameInk": {
+        "fontPx": 176,
+        "lines": 2
+      },
+      "kindInk": "GIỮ",
+      "webp4k": "assets/card-scans/atlas-cards/vi-print/4k/energy-space-beams.webp",
+      "webpPreview": "assets/card-scans/atlas-cards/vi-print/preview/energy-space-beams.webp",
+      "webp4kSha256": "6635a34574f2b4c5facf30b7693265273e0fa8bd10b57fffe1bfa16ca828fb26",
+      "sourceNative4k": false
+    },
+    {
+      "id": "energy-stasis-generator",
+      "kind": "power",
+      "size": [
+        2884,
+        4032
+      ],
+      "native": [
+        736,
+        1029
+      ],
+      "name": "Máy tạo trường đình trệ",
+      "originalEmbeddedEnglishRemoved": true,
+      "ruleInk": {
+        "fontPx": 92,
+        "lines": 3
+      },
+      "nameInk": {
+        "fontPx": 197,
+        "lines": 2
+      },
+      "kindInk": "GIỮ",
+      "webp4k": "assets/card-scans/atlas-cards/vi-print/4k/energy-stasis-generator.webp",
+      "webpPreview": "assets/card-scans/atlas-cards/vi-print/preview/energy-stasis-generator.webp",
+      "webp4kSha256": "c05b6b8ab2c80a8c51adbaa16a3478c16e356f060c850dba839d819f64ed0490",
+      "sourceNative4k": false
+    },
+    {
+      "id": "energy-static-collector",
+      "kind": "power",
+      "size": [
+        2881,
+        4032
+      ],
+      "native": [
+        736,
+        1030
+      ],
+      "name": "Bộ thu tĩnh điện",
+      "originalEmbeddedEnglishRemoved": true,
+      "ruleInk": {
+        "fontPx": 92,
+        "lines": 3
+      },
+      "nameInk": {
+        "fontPx": 253,
+        "lines": 1
+      },
+      "kindInk": "GIỮ",
+      "webp4k": "assets/card-scans/atlas-cards/vi-print/4k/energy-static-collector.webp",
+      "webpPreview": "assets/card-scans/atlas-cards/vi-print/preview/energy-static-collector.webp",
+      "webp4kSha256": "88f4c7c05c49a9cff2c3e9e8781eb927dd05b7006e4c9ff7ce9471a1bfab5e27",
+      "sourceNative4k": false
+    },
+    {
+      "id": "energy-stink-cannister",
+      "kind": "power",
+      "size": [
+        2881,
+        4032
+      ],
+      "native": [
+        736,
+        1030
+      ],
+      "name": "Bình khí hôi",
+      "originalEmbeddedEnglishRemoved": true,
+      "ruleInk": {
+        "fontPx": 77,
+        "lines": 4
+      },
+      "nameInk": {
+        "fontPx": 178,
+        "lines": 1
+      },
+      "kindInk": "GIỮ",
+      "webp4k": "assets/card-scans/atlas-cards/vi-print/4k/energy-stink-cannister.webp",
+      "webpPreview": "assets/card-scans/atlas-cards/vi-print/preview/energy-stink-cannister.webp",
+      "webp4kSha256": "ba4cbf3862660c2d93f83e4c599b3005469119aa89fea87e4803783df8642da4",
+      "sourceNative4k": false
+    },
+    {
+      "id": "energy-the-power-within",
+      "kind": "power",
+      "size": [
+        2884,
+        4032
+      ],
+      "native": [
+        736,
+        1029
+      ],
+      "name": "Sức mạnh nội tại",
+      "originalEmbeddedEnglishRemoved": true,
+      "ruleInk": {
+        "fontPx": 76,
+        "lines": 3
+      },
+      "nameInk": {
+        "fontPx": 216,
+        "lines": 1
+      },
+      "kindInk": "BỎ",
+      "webp4k": "assets/card-scans/atlas-cards/vi-print/4k/energy-the-power-within.webp",
+      "webpPreview": "assets/card-scans/atlas-cards/vi-print/preview/energy-the-power-within.webp",
+      "webp4kSha256": "2cfe43eb9837be34499edee9320f0bffcb9c5d3a149add50d8890f01343fdf83",
+      "sourceNative4k": false
+    },
+    {
+      "id": "energy-tossing-cars",
+      "kind": "power",
+      "size": [
+        2884,
+        4032
+      ],
+      "native": [
+        736,
+        1029
+      ],
+      "name": "Quăng xe",
+      "originalEmbeddedEnglishRemoved": true,
+      "ruleInk": {
+        "fontPx": 103,
+        "lines": 4
+      },
+      "nameInk": {
+        "fontPx": 193,
+        "lines": 1
+      },
+      "kindInk": "GIỮ",
+      "webp4k": "assets/card-scans/atlas-cards/vi-print/4k/energy-tossing-cars.webp",
+      "webpPreview": "assets/card-scans/atlas-cards/vi-print/preview/energy-tossing-cars.webp",
+      "webp4kSha256": "c5b0adf2a285ca3937310192d1e8b1bd8e73dd60965097574650888eed6f10cc",
+      "sourceNative4k": false
+    },
+    {
+      "id": "energy-unstable-shape",
+      "kind": "power",
+      "size": [
+        2884,
+        4032
+      ],
+      "native": [
+        736,
+        1029
+      ],
+      "name": "Hình dạng bất ổn",
+      "originalEmbeddedEnglishRemoved": true,
+      "ruleInk": {
+        "fontPx": 83,
+        "lines": 3
+      },
+      "nameInk": {
+        "fontPx": 202,
+        "lines": 1
+      },
+      "kindInk": "GIỮ",
+      "webp4k": "assets/card-scans/atlas-cards/vi-print/4k/energy-unstable-shape.webp",
+      "webpPreview": "assets/card-scans/atlas-cards/vi-print/preview/energy-unstable-shape.webp",
+      "webp4kSha256": "f757764d110c9a11b1b96286fb3f6f315b0e22d2e906d3bbb970a948fcf122d0",
+      "sourceNative4k": false
+    },
+    {
+      "id": "energy-urban-remodeler",
+      "kind": "power",
+      "size": [
+        2884,
+        4032
+      ],
+      "native": [
+        736,
+        1029
+      ],
+      "name": "Kẻ tái thiết đô thị",
+      "originalEmbeddedEnglishRemoved": true,
+      "ruleInk": {
+        "fontPx": 91,
+        "lines": 3
+      },
+      "nameInk": {
+        "fontPx": 158,
+        "lines": 1
+      },
+      "kindInk": "GIỮ",
+      "webp4k": "assets/card-scans/atlas-cards/vi-print/4k/energy-urban-remodeler.webp",
+      "webpPreview": "assets/card-scans/atlas-cards/vi-print/preview/energy-urban-remodeler.webp",
+      "webp4kSha256": "466885f53f80b816b315f7296d31539b295e3f9b13df62d1a65513010e603535",
+      "sourceNative4k": false
+    },
+    {
+      "id": "energy-wind-gust",
+      "kind": "power",
+      "size": [
+        2881,
+        4032
+      ],
+      "native": [
+        736,
+        1030
+      ],
+      "name": "Gió giật",
+      "originalEmbeddedEnglishRemoved": true,
+      "ruleInk": {
+        "fontPx": 108,
+        "lines": 2
+      },
+      "nameInk": {
+        "fontPx": 216,
+        "lines": 1
+      },
+      "kindInk": "GIỮ",
+      "webp4k": "assets/card-scans/atlas-cards/vi-print/4k/energy-wind-gust.webp",
+      "webpPreview": "assets/card-scans/atlas-cards/vi-print/preview/energy-wind-gust.webp",
+      "webp4kSha256": "f89a196dee0046561396caece68108ad5ac32ab2ed7b6dea7a80e7c606f4e625",
+      "sourceNative4k": false
+    },
+    {
+      "id": "energy-wings",
+      "kind": "power",
+      "size": [
+        2884,
+        4032
+      ],
+      "native": [
+        736,
+        1029
+      ],
+      "name": "Đôi cánh",
+      "originalEmbeddedEnglishRemoved": true,
+      "ruleInk": {
+        "fontPx": 108,
+        "lines": 2
+      },
+      "nameInk": {
+        "fontPx": 219,
+        "lines": 1
+      },
+      "kindInk": "GIỮ",
+      "webp4k": "assets/card-scans/atlas-cards/vi-print/4k/energy-wings.webp",
+      "webpPreview": "assets/card-scans/atlas-cards/vi-print/preview/energy-wings.webp",
+      "webp4kSha256": "30f285f21f911b779d61a473630284c5c7cc10aa5c803310b1bf873c5a8391d6",
+      "sourceNative4k": false
+    },
+    {
+      "id": "event-aggravating-drones",
+      "kind": "event",
+      "size": [
+        4032,
+        2884
+      ],
+      "native": [
+        1029,
+        736
+      ],
+      "name": "Drone quấy rối",
+      "originalEmbeddedEnglishRemoved": true,
+      "ongoingInk": {
+        "fontPx": 77,
+        "lines": 3
+      },
+      "discardInk": {
+        "fontPx": 77,
+        "lines": 2
+      },
+      "nameInk": {
+        "fontPx": 213,
+        "lines": 1
+      },
+      "webp4k": "assets/card-scans/atlas-cards/vi-print/4k/event-aggravating-drones.webp",
+      "webpPreview": "assets/card-scans/atlas-cards/vi-print/preview/event-aggravating-drones.webp",
+      "webp4kSha256": "2077b4e0dbf85b8124ab52710961736788986f942895986bc5138c345e6d4c30",
+      "sourceNative4k": false
+    },
+    {
+      "id": "event-blinding-spotlights",
+      "kind": "event",
+      "size": [
+        4032,
+        2884
+      ],
+      "native": [
+        1029,
+        736
+      ],
+      "name": "Đèn rọi gây lóa",
+      "originalEmbeddedEnglishRemoved": true,
+      "ongoingInk": {
+        "fontPx": 77,
+        "lines": 3
+      },
+      "discardInk": {
+        "fontPx": 71,
+        "lines": 2
+      },
+      "nameInk": {
+        "fontPx": 209,
+        "lines": 1
+      },
+      "webp4k": "assets/card-scans/atlas-cards/vi-print/4k/event-blinding-spotlights.webp",
+      "webpPreview": "assets/card-scans/atlas-cards/vi-print/preview/event-blinding-spotlights.webp",
+      "webp4kSha256": "3a8b12bc6ef1312410c1e4c8e0664adbccd5cfc95c939a4b6a523b308f2e7ee0",
+      "sourceNative4k": false
+    },
+    {
+      "id": "event-circe-s-mutation",
+      "kind": "event",
+      "size": [
+        4032,
+        2884
+      ],
+      "native": [
+        1029,
+        736
+      ],
+      "name": "Đột biến của Circe",
+      "originalEmbeddedEnglishRemoved": true,
+      "ongoingInk": {
+        "fontPx": 77,
+        "lines": 3
+      },
+      "discardInk": {
+        "fontPx": 77,
+        "lines": 3
+      },
+      "nameInk": {
+        "fontPx": 213,
+        "lines": 2
+      },
+      "webp4k": "assets/card-scans/atlas-cards/vi-print/4k/event-circe-s-mutation.webp",
+      "webpPreview": "assets/card-scans/atlas-cards/vi-print/preview/event-circe-s-mutation.webp",
+      "webp4kSha256": "85c7ef6768d66b1cd5529a34aeafb37752e8a24ce441d1377342680cd97199ac",
+      "sourceNative4k": false
+    },
+    {
+      "id": "event-city-alarms",
+      "kind": "event",
+      "size": [
+        4032,
+        2884
+      ],
+      "native": [
+        1029,
+        736
+      ],
+      "name": "Báo động thành phố",
+      "originalEmbeddedEnglishRemoved": true,
+      "ongoingInk": {
+        "fontPx": 77,
+        "lines": 2
+      },
+      "discardInk": {
+        "fontPx": 53,
+        "lines": 3
+      },
+      "nameInk": {
+        "fontPx": 193,
+        "lines": 2
+      },
+      "webp4k": "assets/card-scans/atlas-cards/vi-print/4k/event-city-alarms.webp",
+      "webpPreview": "assets/card-scans/atlas-cards/vi-print/preview/event-city-alarms.webp",
+      "webp4kSha256": "62dc47ac2e08cfde0215ecfa0db09248dd4d807b0e580e071fabc0e4827b1cd6",
+      "sourceNative4k": false
+    },
+    {
+      "id": "event-city-in-flames",
+      "kind": "event",
+      "size": [
+        4032,
+        2884
+      ],
+      "native": [
+        1029,
+        736
+      ],
+      "name": "Thành phố trong biển lửa",
+      "originalEmbeddedEnglishRemoved": true,
+      "ongoingInk": {
+        "fontPx": 77,
+        "lines": 4
+      },
+      "discardInk": {
+        "fontPx": 77,
+        "lines": 2
+      },
+      "nameInk": {
+        "fontPx": 169,
+        "lines": 2
+      },
+      "webp4k": "assets/card-scans/atlas-cards/vi-print/4k/event-city-in-flames.webp",
+      "webpPreview": "assets/card-scans/atlas-cards/vi-print/preview/event-city-in-flames.webp",
+      "webp4kSha256": "bbae44d84928c9c4850fd9fc672ddc5f9c773b668978b63cf8cb00d5d7a1ca02",
+      "sourceNative4k": false
+    },
+    {
+      "id": "event-dark-miasma",
+      "kind": "event",
+      "size": [
+        4032,
+        2884
+      ],
+      "native": [
+        1029,
+        736
+      ],
+      "name": "Sương độc đen",
+      "originalEmbeddedEnglishRemoved": true,
+      "ongoingInk": {
+        "fontPx": 77,
+        "lines": 2
+      },
+      "discardInk": {
+        "fontPx": 60,
+        "lines": 2
+      },
+      "nameInk": {
+        "fontPx": 197,
+        "lines": 1
+      },
+      "webp4k": "assets/card-scans/atlas-cards/vi-print/4k/event-dark-miasma.webp",
+      "webpPreview": "assets/card-scans/atlas-cards/vi-print/preview/event-dark-miasma.webp",
+      "webp4kSha256": "62481d127d56759857f7804ce5138894d31e30efbda94a8d1992a7a5a3bc1f02",
+      "sourceNative4k": false
+    },
+    {
+      "id": "event-electrical-phenomenon",
+      "kind": "event",
+      "size": [
+        4032,
+        2884
+      ],
+      "native": [
+        1029,
+        736
+      ],
+      "name": "Hiện tượng điện",
+      "originalEmbeddedEnglishRemoved": true,
+      "ongoingInk": {
+        "fontPx": 77,
+        "lines": 4
+      },
+      "discardInk": {
+        "fontPx": 62,
+        "lines": 3
+      },
+      "nameInk": {
+        "fontPx": 262,
+        "lines": 1
+      },
+      "webp4k": "assets/card-scans/atlas-cards/vi-print/4k/event-electrical-phenomenon.webp",
+      "webpPreview": "assets/card-scans/atlas-cards/vi-print/preview/event-electrical-phenomenon.webp",
+      "webp4kSha256": "ad112ada8f30f4adf0a1f71580ac7d7451bb495317b4c39b203e67c2ca737dfc",
+      "sourceNative4k": false
+    },
+    {
+      "id": "event-freezing-rain",
+      "kind": "event",
+      "size": [
+        4032,
+        2884
+      ],
+      "native": [
+        1029,
+        736
+      ],
+      "name": "Mưa đóng băng",
+      "originalEmbeddedEnglishRemoved": true,
+      "ongoingInk": {
+        "fontPx": 52,
+        "lines": 2
+      },
+      "discardInk": {
+        "fontPx": 77,
+        "lines": 2
+      },
+      "nameInk": {
+        "fontPx": 189,
+        "lines": 1
+      },
+      "webp4k": "assets/card-scans/atlas-cards/vi-print/4k/event-freezing-rain.webp",
+      "webpPreview": "assets/card-scans/atlas-cards/vi-print/preview/event-freezing-rain.webp",
+      "webp4kSha256": "5d271b4928c71fb2415e98a6659d202af3ea526df75202e637216aaa14f87437",
+      "sourceNative4k": false
+    },
+    {
+      "id": "event-giant-nets",
+      "kind": "event",
+      "size": [
+        4032,
+        2884
+      ],
+      "native": [
+        1029,
+        736
+      ],
+      "name": "Lưới khổng lồ",
+      "originalEmbeddedEnglishRemoved": true,
+      "ongoingInk": {
+        "fontPx": 77,
+        "lines": 3
+      },
+      "discardInk": {
+        "fontPx": 71,
+        "lines": 2
+      },
+      "nameInk": {
+        "fontPx": 254,
+        "lines": 1
+      },
+      "webp4k": "assets/card-scans/atlas-cards/vi-print/4k/event-giant-nets.webp",
+      "webpPreview": "assets/card-scans/atlas-cards/vi-print/preview/event-giant-nets.webp",
+      "webp4kSha256": "cdeb5713eecad06a7fb0d5b05e0b771df0afb6e47cda2845677482e54b5fb8d3",
+      "sourceNative4k": false
+    },
+    {
+      "id": "event-national-guard",
+      "kind": "event",
+      "size": [
+        4032,
+        2884
+      ],
+      "native": [
+        1029,
+        736
+      ],
+      "name": "Vệ binh quốc gia",
+      "originalEmbeddedEnglishRemoved": true,
+      "ongoingInk": {
+        "fontPx": 77,
+        "lines": 2
+      },
+      "discardInk": {
+        "fontPx": 60,
+        "lines": 2
+      },
+      "nameInk": {
+        "fontPx": 213,
+        "lines": 1
+      },
+      "webp4k": "assets/card-scans/atlas-cards/vi-print/4k/event-national-guard.webp",
+      "webpPreview": "assets/card-scans/atlas-cards/vi-print/preview/event-national-guard.webp",
+      "webp4kSha256": "20ca174749f096dce360295d052cfcab8ffa99faf92c75ba812d8ffa396d500f",
+      "sourceNative4k": false
+    },
+    {
+      "id": "event-satellite-dish",
+      "kind": "event",
+      "size": [
+        4032,
+        2884
+      ],
+      "native": [
+        1029,
+        736
+      ],
+      "name": "Chảo vệ tinh",
+      "originalEmbeddedEnglishRemoved": true,
+      "ongoingInk": {
+        "fontPx": 77,
+        "lines": 3
+      },
+      "discardInk": {
+        "fontPx": 74,
+        "lines": 3
+      },
+      "nameInk": {
+        "fontPx": 225,
+        "lines": 1
+      },
+      "webp4k": "assets/card-scans/atlas-cards/vi-print/4k/event-satellite-dish.webp",
+      "webpPreview": "assets/card-scans/atlas-cards/vi-print/preview/event-satellite-dish.webp",
+      "webp4kSha256": "52377becfc5d29529a4a92ccfee63efbabc856d9273491ef6e5c1fe6b6752ced",
+      "sourceNative4k": false
+    },
+    {
+      "id": "event-super-soldiers",
+      "kind": "event",
+      "size": [
+        4032,
+        2884
+      ],
+      "native": [
+        1029,
+        736
+      ],
+      "name": "Siêu chiến binh",
+      "originalEmbeddedEnglishRemoved": true,
+      "ongoingInk": {
+        "fontPx": 77,
+        "lines": 2
+      },
+      "discardInk": {
+        "fontPx": 77,
+        "lines": 4
+      },
+      "nameInk": {
+        "fontPx": 217,
+        "lines": 1
+      },
+      "webp4k": "assets/card-scans/atlas-cards/vi-print/4k/event-super-soldiers.webp",
+      "webpPreview": "assets/card-scans/atlas-cards/vi-print/preview/event-super-soldiers.webp",
+      "webp4kSha256": "3293b553ba4a736d2dd26fbc3b28778dcbd76b10e023ffaf0f8a238e6aaff5f0",
+      "sourceNative4k": false
+    },
+    {
+      "id": "event-type-66-maser-beam-tank",
+      "kind": "event",
+      "size": [
+        4032,
+        2884
+      ],
+      "native": [
+        1029,
+        736
+      ],
+      "name": "Xe tăng tia Maser Type-66",
+      "originalEmbeddedEnglishRemoved": true,
+      "ongoingInk": {
+        "fontPx": 77,
+        "lines": 4
+      },
+      "discardInk": {
+        "fontPx": 60,
+        "lines": 2
+      },
+      "nameInk": {
+        "fontPx": 280,
+        "lines": 2
+      },
+      "webp4k": "assets/card-scans/atlas-cards/vi-print/4k/event-type-66-maser-beam-tank.webp",
+      "webpPreview": "assets/card-scans/atlas-cards/vi-print/preview/event-type-66-maser-beam-tank.webp",
+      "webp4kSha256": "a45548f57f67b491b7aee0fac78b73830abb55b7e5f32c647a73e7471355bf0a",
+      "sourceNative4k": false
+    },
+    {
+      "id": "evo-ghidorah-3-headed",
+      "kind": "evolution",
+      "size": [
+        3998,
+        4032
+      ],
+      "native": [
+        820,
+        827
+      ],
+      "name": "3 đầu",
+      "originalEmbeddedEnglishRemoved": true,
+      "typeInk": {
+        "fontPx": 182,
+        "lines": 1
+      },
+      "nameInk": {
+        "fontPx": 185,
+        "lines": 1
+      },
+      "ruleInk": {
+        "fontPx": 108,
+        "lines": 2
+      },
+      "webp4k": "assets/card-scans/atlas-cards/vi-print/4k/evo-ghidorah-3-headed.webp",
+      "webpPreview": "assets/card-scans/atlas-cards/vi-print/preview/evo-ghidorah-3-headed.webp",
+      "webp4kSha256": "e66001962df5b9ceb701d29c83c21a564fb7f1145d0bf3d2e354f5085c83376b",
+      "sourceNative4k": false
+    },
+    {
+      "id": "evo-ghidorah-cunning-plan",
+      "kind": "evolution",
+      "size": [
+        3998,
+        4032
+      ],
+      "native": [
+        820,
+        827
+      ],
+      "name": "Kế hoạch tinh quái",
+      "originalEmbeddedEnglishRemoved": true,
+      "typeInk": {
+        "fontPx": 182,
+        "lines": 1
+      },
+      "nameInk": {
+        "fontPx": 185,
+        "lines": 1
+      },
+      "ruleInk": {
+        "fontPx": 108,
+        "lines": 2
+      },
+      "webp4k": "assets/card-scans/atlas-cards/vi-print/4k/evo-ghidorah-cunning-plan.webp",
+      "webpPreview": "assets/card-scans/atlas-cards/vi-print/preview/evo-ghidorah-cunning-plan.webp",
+      "webp4kSha256": "1f1a3a9e518b50bed6974e6c8652de7c8b03cd566b7dcdaa9de824dd6c6c172a",
+      "sourceNative4k": false
+    },
+    {
+      "id": "evo-ghidorah-from-another-world",
+      "kind": "evolution",
+      "size": [
+        3998,
+        4032
+      ],
+      "native": [
+        820,
+        827
+      ],
+      "name": "Đến từ thế giới khác",
+      "originalEmbeddedEnglishRemoved": true,
+      "typeInk": {
+        "fontPx": 182,
+        "lines": 1
+      },
+      "nameInk": {
+        "fontPx": 185,
+        "lines": 1
+      },
+      "ruleInk": {
+        "fontPx": 108,
+        "lines": 2
+      },
+      "webp4k": "assets/card-scans/atlas-cards/vi-print/4k/evo-ghidorah-from-another-world.webp",
+      "webpPreview": "assets/card-scans/atlas-cards/vi-print/preview/evo-ghidorah-from-another-world.webp",
+      "webp4kSha256": "c5279154ff9cce30b1aab629e6f82801f14d63b917e16fa145918ccc67f39b2e",
+      "sourceNative4k": false
+    },
+    {
+      "id": "evo-ghidorah-ghidorah-wings",
+      "kind": "evolution",
+      "size": [
+        3998,
+        4032
+      ],
+      "native": [
+        820,
+        827
+      ],
+      "name": "Đôi cánh Ghidorah",
+      "originalEmbeddedEnglishRemoved": true,
+      "typeInk": {
+        "fontPx": 182,
+        "lines": 1
+      },
+      "nameInk": {
+        "fontPx": 185,
+        "lines": 1
+      },
+      "ruleInk": {
+        "fontPx": 108,
+        "lines": 2
+      },
+      "webp4k": "assets/card-scans/atlas-cards/vi-print/4k/evo-ghidorah-ghidorah-wings.webp",
+      "webpPreview": "assets/card-scans/atlas-cards/vi-print/preview/evo-ghidorah-ghidorah-wings.webp",
+      "webp4kSha256": "f4a2913b1a825b2951acd4c129364af0104a6d151fc38f3e6f3df61bfbf96e4f",
+      "sourceNative4k": false
+    },
+    {
+      "id": "evo-ghidorah-gravity-beam",
+      "kind": "evolution",
+      "size": [
+        3998,
+        4032
+      ],
+      "native": [
+        820,
+        827
+      ],
+      "name": "Chùm tia trọng lực",
+      "originalEmbeddedEnglishRemoved": true,
+      "typeInk": {
+        "fontPx": 182,
+        "lines": 1
+      },
+      "nameInk": {
+        "fontPx": 185,
+        "lines": 1
+      },
+      "ruleInk": {
+        "fontPx": 108,
+        "lines": 2
+      },
+      "webp4k": "assets/card-scans/atlas-cards/vi-print/4k/evo-ghidorah-gravity-beam.webp",
+      "webpPreview": "assets/card-scans/atlas-cards/vi-print/preview/evo-ghidorah-gravity-beam.webp",
+      "webp4kSha256": "6b46d4fe3baf6aad761a13b9f3700115cd29e5e2954147d2f94348b9e223566b",
+      "sourceNative4k": false
+    },
+    {
+      "id": "evo-ghidorah-gravity-flux",
+      "kind": "evolution",
+      "size": [
+        3998,
+        4032
+      ],
+      "native": [
+        820,
+        827
+      ],
+      "name": "Biến động trọng lực",
+      "originalEmbeddedEnglishRemoved": true,
+      "typeInk": {
+        "fontPx": 182,
+        "lines": 1
+      },
+      "nameInk": {
+        "fontPx": 185,
+        "lines": 1
+      },
+      "ruleInk": {
+        "fontPx": 108,
+        "lines": 2
+      },
+      "webp4k": "assets/card-scans/atlas-cards/vi-print/4k/evo-ghidorah-gravity-flux.webp",
+      "webpPreview": "assets/card-scans/atlas-cards/vi-print/preview/evo-ghidorah-gravity-flux.webp",
+      "webp4kSha256": "b36b1a14e019e408ba3baea348e18c1acf2d45ff165f2b12072057a6a0aeb7cf",
+      "sourceNative4k": false
+    },
+    {
+      "id": "evo-ghidorah-monster-zero",
+      "kind": "evolution",
+      "size": [
+        3998,
+        4032
+      ],
+      "native": [
+        820,
+        827
+      ],
+      "name": "Quái vật Zero",
+      "originalEmbeddedEnglishRemoved": true,
+      "typeInk": {
+        "fontPx": 182,
+        "lines": 1
+      },
+      "nameInk": {
+        "fontPx": 185,
+        "lines": 1
+      },
+      "ruleInk": {
+        "fontPx": 108,
+        "lines": 2
+      },
+      "webp4k": "assets/card-scans/atlas-cards/vi-print/4k/evo-ghidorah-monster-zero.webp",
+      "webpPreview": "assets/card-scans/atlas-cards/vi-print/preview/evo-ghidorah-monster-zero.webp",
+      "webp4kSha256": "faac000a637c33ebbc2ab0baf8b3b1c6daf64e8d117b78ef58eec0b94e3fb844",
+      "sourceNative4k": false
+    },
+    {
+      "id": "evo-ghidorah-stomp-from-above",
+      "kind": "evolution",
+      "size": [
+        3998,
+        4032
+      ],
+      "native": [
+        820,
+        827
+      ],
+      "name": "Giẫm từ trên cao",
+      "originalEmbeddedEnglishRemoved": true,
+      "typeInk": {
+        "fontPx": 182,
+        "lines": 1
+      },
+      "nameInk": {
+        "fontPx": 185,
+        "lines": 1
+      },
+      "ruleInk": {
+        "fontPx": 108,
+        "lines": 2
+      },
+      "webp4k": "assets/card-scans/atlas-cards/vi-print/4k/evo-ghidorah-stomp-from-above.webp",
+      "webpPreview": "assets/card-scans/atlas-cards/vi-print/preview/evo-ghidorah-stomp-from-above.webp",
+      "webp4kSha256": "b3724a7c93ea73dad8f1720010b7f7183972ffdb7bfef5ddbd0d2e76796c387f",
+      "sourceNative4k": false
+    },
+    {
+      "id": "evo-godzilla-amphibious",
+      "kind": "evolution",
+      "size": [
+        3998,
+        4032
+      ],
+      "native": [
+        820,
+        827
+      ],
+      "name": "Lưỡng cư",
+      "originalEmbeddedEnglishRemoved": true,
+      "typeInk": {
+        "fontPx": 182,
+        "lines": 1
+      },
+      "nameInk": {
+        "fontPx": 185,
+        "lines": 1
+      },
+      "ruleInk": {
+        "fontPx": 108,
+        "lines": 3
+      },
+      "webp4k": "assets/card-scans/atlas-cards/vi-print/4k/evo-godzilla-amphibious.webp",
+      "webpPreview": "assets/card-scans/atlas-cards/vi-print/preview/evo-godzilla-amphibious.webp",
+      "webp4kSha256": "2ea4d5a4a8e4fc08ede74748d69a3367fecf0be6a4fd125ffedf36419c737ffd",
+      "sourceNative4k": false
+    },
+    {
+      "id": "evo-godzilla-cultural-ambassador",
+      "kind": "evolution",
+      "size": [
+        3998,
+        4032
+      ],
+      "native": [
+        820,
+        827
+      ],
+      "name": "Đại sứ văn hóa",
+      "originalEmbeddedEnglishRemoved": true,
+      "typeInk": {
+        "fontPx": 182,
+        "lines": 1
+      },
+      "nameInk": {
+        "fontPx": 185,
+        "lines": 1
+      },
+      "ruleInk": {
+        "fontPx": 108,
+        "lines": 2
+      },
+      "webp4k": "assets/card-scans/atlas-cards/vi-print/4k/evo-godzilla-cultural-ambassador.webp",
+      "webpPreview": "assets/card-scans/atlas-cards/vi-print/preview/evo-godzilla-cultural-ambassador.webp",
+      "webp4kSha256": "0a4ba138319aebbb6ef5e6cf89909861b8416d8b95f3f1294678bfb2886574a1",
+      "sourceNative4k": false
+    },
+    {
+      "id": "evo-godzilla-hand-to-hand",
+      "kind": "evolution",
+      "size": [
+        3998,
+        4032
+      ],
+      "native": [
+        820,
+        827
+      ],
+      "name": "Cận chiến",
+      "originalEmbeddedEnglishRemoved": true,
+      "typeInk": {
+        "fontPx": 182,
+        "lines": 1
+      },
+      "nameInk": {
+        "fontPx": 185,
+        "lines": 1
+      },
+      "ruleInk": {
+        "fontPx": 108,
+        "lines": 3
+      },
+      "webp4k": "assets/card-scans/atlas-cards/vi-print/4k/evo-godzilla-hand-to-hand.webp",
+      "webpPreview": "assets/card-scans/atlas-cards/vi-print/preview/evo-godzilla-hand-to-hand.webp",
+      "webp4kSha256": "0138cd05f11f756ba2cf62a92f216e5426572a2f0ccb707f43b45d0815401373",
+      "sourceNative4k": false
+    },
+    {
+      "id": "evo-godzilla-heat-ray",
+      "kind": "evolution",
+      "size": [
+        3998,
+        4032
+      ],
+      "native": [
+        820,
+        827
+      ],
+      "name": "Tia nhiệt",
+      "originalEmbeddedEnglishRemoved": true,
+      "typeInk": {
+        "fontPx": 182,
+        "lines": 1
+      },
+      "nameInk": {
+        "fontPx": 185,
+        "lines": 1
+      },
+      "ruleInk": {
+        "fontPx": 108,
+        "lines": 2
+      },
+      "webp4k": "assets/card-scans/atlas-cards/vi-print/4k/evo-godzilla-heat-ray.webp",
+      "webpPreview": "assets/card-scans/atlas-cards/vi-print/preview/evo-godzilla-heat-ray.webp",
+      "webp4kSha256": "64afce934ba7c78533954aeb5bc34c6a96d8a35d6c6fe03dcb3c1b039c04bc4f",
+      "sourceNative4k": false
+    },
+    {
+      "id": "evo-godzilla-it-learns",
+      "kind": "evolution",
+      "size": [
+        3998,
+        4032
+      ],
+      "native": [
+        820,
+        827
+      ],
+      "name": "Biết học hỏi",
+      "originalEmbeddedEnglishRemoved": true,
+      "typeInk": {
+        "fontPx": 182,
+        "lines": 1
+      },
+      "nameInk": {
+        "fontPx": 185,
+        "lines": 1
+      },
+      "ruleInk": {
+        "fontPx": 108,
+        "lines": 2
+      },
+      "webp4k": "assets/card-scans/atlas-cards/vi-print/4k/evo-godzilla-it-learns.webp",
+      "webpPreview": "assets/card-scans/atlas-cards/vi-print/preview/evo-godzilla-it-learns.webp",
+      "webp4kSha256": "7764bf05dbef91c38e64bd94afea8925b278841aecbec35df07e9449ea92149d",
+      "sourceNative4k": false
+    },
+    {
+      "id": "evo-godzilla-king-of-monsters",
+      "kind": "evolution",
+      "size": [
+        3998,
+        4032
+      ],
+      "native": [
+        820,
+        827
+      ],
+      "name": "Vua của các quái vật",
+      "originalEmbeddedEnglishRemoved": true,
+      "typeInk": {
+        "fontPx": 182,
+        "lines": 1
+      },
+      "nameInk": {
+        "fontPx": 185,
+        "lines": 1
+      },
+      "ruleInk": {
+        "fontPx": 108,
+        "lines": 2
+      },
+      "webp4k": "assets/card-scans/atlas-cards/vi-print/4k/evo-godzilla-king-of-monsters.webp",
+      "webpPreview": "assets/card-scans/atlas-cards/vi-print/preview/evo-godzilla-king-of-monsters.webp",
+      "webp4kSha256": "d776d1faebee021a92bafa9f32c86c08c1ba5307690deb650063a1575a816fcc",
+      "sourceNative4k": false
+    },
+    {
+      "id": "evo-godzilla-regeneration",
+      "kind": "evolution",
+      "size": [
+        3998,
+        4032
+      ],
+      "native": [
+        820,
+        827
+      ],
+      "name": "Tái tạo",
+      "originalEmbeddedEnglishRemoved": true,
+      "typeInk": {
+        "fontPx": 182,
+        "lines": 1
+      },
+      "nameInk": {
+        "fontPx": 185,
+        "lines": 1
+      },
+      "ruleInk": {
+        "fontPx": 108,
+        "lines": 2
+      },
+      "webp4k": "assets/card-scans/atlas-cards/vi-print/4k/evo-godzilla-regeneration.webp",
+      "webpPreview": "assets/card-scans/atlas-cards/vi-print/preview/evo-godzilla-regeneration.webp",
+      "webp4kSha256": "910f6e1c353d327acfc6086cd4078a32333ce543bbb7c9481d389ad2270b9557",
+      "sourceNative4k": false
+    },
+    {
+      "id": "evo-godzilla-rugged-armor",
+      "kind": "evolution",
+      "size": [
+        3998,
+        4032
+      ],
+      "native": [
+        820,
+        827
+      ],
+      "name": "Giáp kiên cố",
+      "originalEmbeddedEnglishRemoved": true,
+      "typeInk": {
+        "fontPx": 182,
+        "lines": 1
+      },
+      "nameInk": {
+        "fontPx": 185,
+        "lines": 1
+      },
+      "ruleInk": {
+        "fontPx": 108,
+        "lines": 3
+      },
+      "webp4k": "assets/card-scans/atlas-cards/vi-print/4k/evo-godzilla-rugged-armor.webp",
+      "webpPreview": "assets/card-scans/atlas-cards/vi-print/preview/evo-godzilla-rugged-armor.webp",
+      "webp4kSha256": "bfc26e3a6ffbcb1497270444a125745aa64daff1264f4a2ddfee9555720cb5bc",
+      "sourceNative4k": false
+    },
+    {
+      "id": "evo-hedorah-amorphous",
+      "kind": "evolution",
+      "size": [
+        3998,
+        4032
+      ],
+      "native": [
+        820,
+        827
+      ],
+      "name": "Vô định hình",
+      "originalEmbeddedEnglishRemoved": true,
+      "typeInk": {
+        "fontPx": 182,
+        "lines": 1
+      },
+      "nameInk": {
+        "fontPx": 185,
+        "lines": 1
+      },
+      "ruleInk": {
+        "fontPx": 108,
+        "lines": 2
+      },
+      "webp4k": "assets/card-scans/atlas-cards/vi-print/4k/evo-hedorah-amorphous.webp",
+      "webpPreview": "assets/card-scans/atlas-cards/vi-print/preview/evo-hedorah-amorphous.webp",
+      "webp4kSha256": "4fda4621d165d93b525fa9a2454d3f44b45026dc6375ac4a7da46a62d2449ae0",
+      "sourceNative4k": false
+    },
+    {
+      "id": "evo-hedorah-cat-eyes",
+      "kind": "evolution",
+      "size": [
+        3998,
+        4032
+      ],
+      "native": [
+        820,
+        827
+      ],
+      "name": "Mắt mèo",
+      "originalEmbeddedEnglishRemoved": true,
+      "typeInk": {
+        "fontPx": 182,
+        "lines": 1
+      },
+      "nameInk": {
+        "fontPx": 185,
+        "lines": 1
+      },
+      "ruleInk": {
+        "fontPx": 108,
+        "lines": 3
+      },
+      "webp4k": "assets/card-scans/atlas-cards/vi-print/4k/evo-hedorah-cat-eyes.webp",
+      "webpPreview": "assets/card-scans/atlas-cards/vi-print/preview/evo-hedorah-cat-eyes.webp",
+      "webp4kSha256": "d899884f1ddaca24f82a61314fb8dda672f058ca4d84c5b4986af0ddf44b71af",
+      "sourceNative4k": false
+    },
+    {
+      "id": "evo-hedorah-filth-eater",
+      "kind": "evolution",
+      "size": [
+        3998,
+        4032
+      ],
+      "native": [
+        820,
+        827
+      ],
+      "name": "Kẻ ăn chất thải",
+      "originalEmbeddedEnglishRemoved": true,
+      "typeInk": {
+        "fontPx": 182,
+        "lines": 1
+      },
+      "nameInk": {
+        "fontPx": 185,
+        "lines": 1
+      },
+      "ruleInk": {
+        "fontPx": 108,
+        "lines": 2
+      },
+      "webp4k": "assets/card-scans/atlas-cards/vi-print/4k/evo-hedorah-filth-eater.webp",
+      "webpPreview": "assets/card-scans/atlas-cards/vi-print/preview/evo-hedorah-filth-eater.webp",
+      "webp4kSha256": "dea72bd251d68b471997e5791069f8a99d549952fddab1243825c34c7db7427a",
+      "sourceNative4k": false
+    },
+    {
+      "id": "evo-hedorah-flooded-streets",
+      "kind": "evolution",
+      "size": [
+        3998,
+        4032
+      ],
+      "native": [
+        820,
+        827
+      ],
+      "name": "Đường phố ngập lụt",
+      "originalEmbeddedEnglishRemoved": true,
+      "typeInk": {
+        "fontPx": 182,
+        "lines": 1
+      },
+      "nameInk": {
+        "fontPx": 185,
+        "lines": 1
+      },
+      "ruleInk": {
+        "fontPx": 108,
+        "lines": 2
+      },
+      "webp4k": "assets/card-scans/atlas-cards/vi-print/4k/evo-hedorah-flooded-streets.webp",
+      "webpPreview": "assets/card-scans/atlas-cards/vi-print/preview/evo-hedorah-flooded-streets.webp",
+      "webp4kSha256": "cae9b062cfd94d6f2d699a2792367ffa6ebe58797d8050d81cc286611f20f335",
+      "sourceNative4k": false
+    },
+    {
+      "id": "evo-hedorah-from-orion",
+      "kind": "evolution",
+      "size": [
+        3998,
+        4032
+      ],
+      "native": [
+        820,
+        827
+      ],
+      "name": "Đến từ Orion",
+      "originalEmbeddedEnglishRemoved": true,
+      "typeInk": {
+        "fontPx": 182,
+        "lines": 1
+      },
+      "nameInk": {
+        "fontPx": 185,
+        "lines": 1
+      },
+      "ruleInk": {
+        "fontPx": 108,
+        "lines": 2
+      },
+      "webp4k": "assets/card-scans/atlas-cards/vi-print/4k/evo-hedorah-from-orion.webp",
+      "webpPreview": "assets/card-scans/atlas-cards/vi-print/preview/evo-hedorah-from-orion.webp",
+      "webp4kSha256": "d50a0981c227f641ea2646e7a4f29689af4a0f0997e1307db5c31b950ccaa11e",
+      "sourceNative4k": false
+    },
+    {
+      "id": "evo-hedorah-pollution-spray",
+      "kind": "evolution",
+      "size": [
+        3998,
+        4032
+      ],
+      "native": [
+        820,
+        827
+      ],
+      "name": "Phun ô nhiễm",
+      "originalEmbeddedEnglishRemoved": true,
+      "typeInk": {
+        "fontPx": 182,
+        "lines": 1
+      },
+      "nameInk": {
+        "fontPx": 185,
+        "lines": 1
+      },
+      "ruleInk": {
+        "fontPx": 108,
+        "lines": 2
+      },
+      "webp4k": "assets/card-scans/atlas-cards/vi-print/4k/evo-hedorah-pollution-spray.webp",
+      "webpPreview": "assets/card-scans/atlas-cards/vi-print/preview/evo-hedorah-pollution-spray.webp",
+      "webp4kSha256": "fe780b1b3daebce214a5922e02ca2ee337cede9486dd3873dd25117f3219dd8c",
+      "sourceNative4k": false
+    },
+    {
+      "id": "evo-hedorah-sludge",
+      "kind": "evolution",
+      "size": [
+        3998,
+        4032
+      ],
+      "native": [
+        820,
+        827
+      ],
+      "name": "Bùn độc",
+      "originalEmbeddedEnglishRemoved": true,
+      "typeInk": {
+        "fontPx": 182,
+        "lines": 1
+      },
+      "nameInk": {
+        "fontPx": 185,
+        "lines": 1
+      },
+      "ruleInk": {
+        "fontPx": 108,
+        "lines": 2
+      },
+      "webp4k": "assets/card-scans/atlas-cards/vi-print/4k/evo-hedorah-sludge.webp",
+      "webpPreview": "assets/card-scans/atlas-cards/vi-print/preview/evo-hedorah-sludge.webp",
+      "webp4kSha256": "6250f77484ddcc02c40b490e66be728a61ead87e6751a254bb5d17ed01c4cc59",
+      "sourceNative4k": false
+    },
+    {
+      "id": "evo-hedorah-wires-in-the-city",
+      "kind": "evolution",
+      "size": [
+        3998,
+        4032
+      ],
+      "native": [
+        820,
+        827
+      ],
+      "name": "Dây điện trong thành phố",
+      "originalEmbeddedEnglishRemoved": true,
+      "typeInk": {
+        "fontPx": 182,
+        "lines": 1
+      },
+      "nameInk": {
+        "fontPx": 185,
+        "lines": 2
+      },
+      "ruleInk": {
+        "fontPx": 108,
+        "lines": 1
+      },
+      "webp4k": "assets/card-scans/atlas-cards/vi-print/4k/evo-hedorah-wires-in-the-city.webp",
+      "webpPreview": "assets/card-scans/atlas-cards/vi-print/preview/evo-hedorah-wires-in-the-city.webp",
+      "webp4kSha256": "393455bc753e01eaedbf460c54c57b4f29a2b5d28919527e1e015f46a7b4a13c",
+      "sourceNative4k": false
+    },
+    {
+      "id": "evo-mechagodzilla-absolute-zero-cannon",
+      "kind": "evolution",
+      "size": [
+        3998,
+        4032
+      ],
+      "native": [
+        820,
+        827
+      ],
+      "name": "Pháo không độ tuyệt đối",
+      "originalEmbeddedEnglishRemoved": true,
+      "typeInk": {
+        "fontPx": 182,
+        "lines": 1
+      },
+      "nameInk": {
+        "fontPx": 185,
+        "lines": 2
+      },
+      "ruleInk": {
+        "fontPx": 108,
+        "lines": 3
+      },
+      "webp4k": "assets/card-scans/atlas-cards/vi-print/4k/evo-mechagodzilla-absolute-zero-cannon.webp",
+      "webpPreview": "assets/card-scans/atlas-cards/vi-print/preview/evo-mechagodzilla-absolute-zero-cannon.webp",
+      "webp4kSha256": "dea96af6a1f9418ee88308caff748b64ca9ef583333213d9fe408e91fd90a2a7",
+      "sourceNative4k": false
+    },
+    {
+      "id": "evo-mechagodzilla-airlift",
+      "kind": "evolution",
+      "size": [
+        3998,
+        4032
+      ],
+      "native": [
+        820,
+        827
+      ],
+      "name": "Không vận",
+      "originalEmbeddedEnglishRemoved": true,
+      "typeInk": {
+        "fontPx": 182,
+        "lines": 1
+      },
+      "nameInk": {
+        "fontPx": 185,
+        "lines": 1
+      },
+      "ruleInk": {
+        "fontPx": 108,
+        "lines": 2
+      },
+      "webp4k": "assets/card-scans/atlas-cards/vi-print/4k/evo-mechagodzilla-airlift.webp",
+      "webpPreview": "assets/card-scans/atlas-cards/vi-print/preview/evo-mechagodzilla-airlift.webp",
+      "webp4kSha256": "baa2dea7e0dbd23772276ecd40965e93b70cd871a6995a82ba007e9a3bac3763",
+      "sourceNative4k": false
+    },
+    {
+      "id": "evo-mechagodzilla-built-for-defense",
+      "kind": "evolution",
+      "size": [
+        3998,
+        4032
+      ],
+      "native": [
+        820,
+        827
+      ],
+      "name": "Sinh ra để phòng thủ",
+      "originalEmbeddedEnglishRemoved": true,
+      "typeInk": {
+        "fontPx": 182,
+        "lines": 1
+      },
+      "nameInk": {
+        "fontPx": 185,
+        "lines": 1
+      },
+      "ruleInk": {
+        "fontPx": 108,
+        "lines": 2
+      },
+      "webp4k": "assets/card-scans/atlas-cards/vi-print/4k/evo-mechagodzilla-built-for-defense.webp",
+      "webpPreview": "assets/card-scans/atlas-cards/vi-print/preview/evo-mechagodzilla-built-for-defense.webp",
+      "webp4kSha256": "8ebd852c877ab64979a336f714345d083b23850100f85b6063776bc3ad131e72",
+      "sourceNative4k": false
+    },
+    {
+      "id": "evo-mechagodzilla-doesn-t-need-to-hide",
+      "kind": "evolution",
+      "size": [
+        3998,
+        4032
+      ],
+      "native": [
+        820,
+        827
+      ],
+      "name": "Không cần ẩn nấp",
+      "originalEmbeddedEnglishRemoved": true,
+      "typeInk": {
+        "fontPx": 182,
+        "lines": 1
+      },
+      "nameInk": {
+        "fontPx": 185,
+        "lines": 1
+      },
+      "ruleInk": {
+        "fontPx": 108,
+        "lines": 2
+      },
+      "webp4k": "assets/card-scans/atlas-cards/vi-print/4k/evo-mechagodzilla-doesn-t-need-to-hide.webp",
+      "webpPreview": "assets/card-scans/atlas-cards/vi-print/preview/evo-mechagodzilla-doesn-t-need-to-hide.webp",
+      "webp4kSha256": "b3b1a8cb78a85f66da2a2725beb1f33b5aae8d8a10e68aa3bd439e64d6cedda7",
+      "sourceNative4k": false
+    },
+    {
+      "id": "evo-mechagodzilla-heavily-armed",
+      "kind": "evolution",
+      "size": [
+        3998,
+        4032
+      ],
+      "native": [
+        820,
+        827
+      ],
+      "name": "Trang bị vũ khí hạng nặng",
+      "originalEmbeddedEnglishRemoved": true,
+      "typeInk": {
+        "fontPx": 182,
+        "lines": 1
+      },
+      "nameInk": {
+        "fontPx": 185,
+        "lines": 2
+      },
+      "ruleInk": {
+        "fontPx": 108,
+        "lines": 3
+      },
+      "webp4k": "assets/card-scans/atlas-cards/vi-print/4k/evo-mechagodzilla-heavily-armed.webp",
+      "webpPreview": "assets/card-scans/atlas-cards/vi-print/preview/evo-mechagodzilla-heavily-armed.webp",
+      "webp4kSha256": "aaaf8d07dd811995e1a5cff0a45b519de99dd516fe76cb88b9bfd99b9be76886",
+      "sourceNative4k": false
+    },
+    {
+      "id": "evo-mechagodzilla-internal-reactor",
+      "kind": "evolution",
+      "size": [
+        3998,
+        4032
+      ],
+      "native": [
+        820,
+        827
+      ],
+      "name": "Lò phản ứng bên trong",
+      "originalEmbeddedEnglishRemoved": true,
+      "typeInk": {
+        "fontPx": 182,
+        "lines": 1
+      },
+      "nameInk": {
+        "fontPx": 185,
+        "lines": 2
+      },
+      "ruleInk": {
+        "fontPx": 108,
+        "lines": 2
+      },
+      "webp4k": "assets/card-scans/atlas-cards/vi-print/4k/evo-mechagodzilla-internal-reactor.webp",
+      "webpPreview": "assets/card-scans/atlas-cards/vi-print/preview/evo-mechagodzilla-internal-reactor.webp",
+      "webp4kSha256": "3258b84ae2aa83b34949d0756fe199a447cc9b98dd048334cdac5dd174c93fef",
+      "sourceNative4k": false
+    },
+    {
+      "id": "evo-mechagodzilla-rail-guns",
+      "kind": "evolution",
+      "size": [
+        3998,
+        4032
+      ],
+      "native": [
+        820,
+        827
+      ],
+      "name": "Pháo điện từ",
+      "originalEmbeddedEnglishRemoved": true,
+      "typeInk": {
+        "fontPx": 182,
+        "lines": 1
+      },
+      "nameInk": {
+        "fontPx": 185,
+        "lines": 1
+      },
+      "ruleInk": {
+        "fontPx": 108,
+        "lines": 2
+      },
+      "webp4k": "assets/card-scans/atlas-cards/vi-print/4k/evo-mechagodzilla-rail-guns.webp",
+      "webpPreview": "assets/card-scans/atlas-cards/vi-print/preview/evo-mechagodzilla-rail-guns.webp",
+      "webp4kSha256": "ab9a1ed58a9ad80123c3b7f3f3a751c06b2da94cfd9e4e6d748d402b7d9a20ef",
+      "sourceNative4k": false
+    },
+    {
+      "id": "evo-mechagodzilla-twin-masers",
+      "kind": "evolution",
+      "size": [
+        3998,
+        4032
+      ],
+      "native": [
+        820,
+        827
+      ],
+      "name": "Cặp pháo Maser",
+      "originalEmbeddedEnglishRemoved": true,
+      "typeInk": {
+        "fontPx": 182,
+        "lines": 1
+      },
+      "nameInk": {
+        "fontPx": 185,
+        "lines": 1
+      },
+      "ruleInk": {
+        "fontPx": 108,
+        "lines": 3
+      },
+      "webp4k": "assets/card-scans/atlas-cards/vi-print/4k/evo-mechagodzilla-twin-masers.webp",
+      "webpPreview": "assets/card-scans/atlas-cards/vi-print/preview/evo-mechagodzilla-twin-masers.webp",
+      "webp4kSha256": "88c6d1bd3f24287af8f4e91641fcfe08fa829caf38b115aa3739d6d81fb0bf9f",
+      "sourceNative4k": false
+    },
+    {
+      "id": "evo-mothra-caterpillar-form",
+      "kind": "evolution",
+      "size": [
+        3998,
+        4032
+      ],
+      "native": [
+        820,
+        827
+      ],
+      "name": "Dạng sâu bướm",
+      "originalEmbeddedEnglishRemoved": true,
+      "typeInk": {
+        "fontPx": 182,
+        "lines": 1
+      },
+      "nameInk": {
+        "fontPx": 185,
+        "lines": 1
+      },
+      "ruleInk": {
+        "fontPx": 108,
+        "lines": 2
+      },
+      "webp4k": "assets/card-scans/atlas-cards/vi-print/4k/evo-mothra-caterpillar-form.webp",
+      "webpPreview": "assets/card-scans/atlas-cards/vi-print/preview/evo-mothra-caterpillar-form.webp",
+      "webp4kSha256": "2591ae367e2b4c6db8a7ffabb3ecb2e1c5f69ff4206221c20d688ffaf4fff118",
+      "sourceNative4k": false
+    },
+    {
+      "id": "evo-mothra-defender",
+      "kind": "evolution",
+      "size": [
+        3998,
+        4032
+      ],
+      "native": [
+        820,
+        827
+      ],
+      "name": "Người bảo vệ",
+      "originalEmbeddedEnglishRemoved": true,
+      "typeInk": {
+        "fontPx": 182,
+        "lines": 1
+      },
+      "nameInk": {
+        "fontPx": 185,
+        "lines": 1
+      },
+      "ruleInk": {
+        "fontPx": 108,
+        "lines": 3
+      },
+      "webp4k": "assets/card-scans/atlas-cards/vi-print/4k/evo-mothra-defender.webp",
+      "webpPreview": "assets/card-scans/atlas-cards/vi-print/preview/evo-mothra-defender.webp",
+      "webp4kSha256": "010de220d914123065c284bdbe8a747f2e67a85d2826d931f4dc3605a38b5993",
+      "sourceNative4k": false
+    },
+    {
+      "id": "evo-mothra-energy-beams",
+      "kind": "evolution",
+      "size": [
+        3998,
+        4032
+      ],
+      "native": [
+        820,
+        827
+      ],
+      "name": "Chùm tia năng lượng",
+      "originalEmbeddedEnglishRemoved": true,
+      "typeInk": {
+        "fontPx": 182,
+        "lines": 1
+      },
+      "nameInk": {
+        "fontPx": 185,
+        "lines": 1
+      },
+      "ruleInk": {
+        "fontPx": 108,
+        "lines": 2
+      },
+      "webp4k": "assets/card-scans/atlas-cards/vi-print/4k/evo-mothra-energy-beams.webp",
+      "webpPreview": "assets/card-scans/atlas-cards/vi-print/preview/evo-mothra-energy-beams.webp",
+      "webp4kSha256": "67bddb2f7319b6c55126106d190ff5c0534da287f4608f01e07769319d642da4",
+      "sourceNative4k": false
+    },
+    {
+      "id": "evo-mothra-moth-wings",
+      "kind": "evolution",
+      "size": [
+        3998,
+        4032
+      ],
+      "native": [
+        820,
+        827
+      ],
+      "name": "Cánh bướm Mothra",
+      "originalEmbeddedEnglishRemoved": true,
+      "typeInk": {
+        "fontPx": 182,
+        "lines": 1
+      },
+      "nameInk": {
+        "fontPx": 185,
+        "lines": 1
+      },
+      "ruleInk": {
+        "fontPx": 108,
+        "lines": 3
+      },
+      "webp4k": "assets/card-scans/atlas-cards/vi-print/4k/evo-mothra-moth-wings.webp",
+      "webpPreview": "assets/card-scans/atlas-cards/vi-print/preview/evo-mothra-moth-wings.webp",
+      "webp4kSha256": "0603fb99009cece6c86d7ed00ed8b8d49bea32231825a679b344cf0ab2627948",
+      "sourceNative4k": false
+    },
+    {
+      "id": "evo-mothra-night-flight",
+      "kind": "evolution",
+      "size": [
+        3998,
+        4032
+      ],
+      "native": [
+        820,
+        827
+      ],
+      "name": "Bay trong đêm",
+      "originalEmbeddedEnglishRemoved": true,
+      "typeInk": {
+        "fontPx": 182,
+        "lines": 1
+      },
+      "nameInk": {
+        "fontPx": 185,
+        "lines": 1
+      },
+      "ruleInk": {
+        "fontPx": 108,
+        "lines": 1
+      },
+      "webp4k": "assets/card-scans/atlas-cards/vi-print/4k/evo-mothra-night-flight.webp",
+      "webpPreview": "assets/card-scans/atlas-cards/vi-print/preview/evo-mothra-night-flight.webp",
+      "webp4kSha256": "1afa00f76eb2ee247c2d4abf94dae9edfd4b772d8962dd2a85df018e35785cf2",
+      "sourceNative4k": false
+    },
+    {
+      "id": "evo-mothra-rebirth",
+      "kind": "evolution",
+      "size": [
+        3998,
+        4032
+      ],
+      "native": [
+        820,
+        827
+      ],
+      "name": "Tái sinh",
+      "originalEmbeddedEnglishRemoved": true,
+      "typeInk": {
+        "fontPx": 182,
+        "lines": 1
+      },
+      "nameInk": {
+        "fontPx": 185,
+        "lines": 1
+      },
+      "ruleInk": {
+        "fontPx": 108,
+        "lines": 2
+      },
+      "webp4k": "assets/card-scans/atlas-cards/vi-print/4k/evo-mothra-rebirth.webp",
+      "webpPreview": "assets/card-scans/atlas-cards/vi-print/preview/evo-mothra-rebirth.webp",
+      "webp4kSha256": "0a8ec6fb4abdafecb25fa626d258c58fbae2374ceb4746d61e73851b45b85ce5",
+      "sourceNative4k": false
+    },
+    {
+      "id": "evo-mothra-rescue-priestess",
+      "kind": "evolution",
+      "size": [
+        3998,
+        4032
+      ],
+      "native": [
+        820,
+        827
+      ],
+      "name": "Nữ tư tế cứu hộ",
+      "originalEmbeddedEnglishRemoved": true,
+      "typeInk": {
+        "fontPx": 182,
+        "lines": 1
+      },
+      "nameInk": {
+        "fontPx": 185,
+        "lines": 1
+      },
+      "ruleInk": {
+        "fontPx": 108,
+        "lines": 2
+      },
+      "webp4k": "assets/card-scans/atlas-cards/vi-print/4k/evo-mothra-rescue-priestess.webp",
+      "webpPreview": "assets/card-scans/atlas-cards/vi-print/preview/evo-mothra-rescue-priestess.webp",
+      "webp4kSha256": "52d62da6cfcbbcba1660b4afc247fcdc2a108f969a0149962344adc74a8964ff",
+      "sourceNative4k": false
+    },
+    {
+      "id": "evo-mothra-shobijin",
+      "kind": "evolution",
+      "size": [
+        3998,
+        4032
+      ],
+      "native": [
+        820,
+        827
+      ],
+      "name": "Song nữ Shobijin",
+      "originalEmbeddedEnglishRemoved": true,
+      "typeInk": {
+        "fontPx": 182,
+        "lines": 1
+      },
+      "nameInk": {
+        "fontPx": 185,
+        "lines": 1
+      },
+      "ruleInk": {
+        "fontPx": 108,
+        "lines": 2
+      },
+      "webp4k": "assets/card-scans/atlas-cards/vi-print/4k/evo-mothra-shobijin.webp",
+      "webpPreview": "assets/card-scans/atlas-cards/vi-print/preview/evo-mothra-shobijin.webp",
+      "webp4kSha256": "115dd84af6d15dda83de5f786bf89ffc5e8edcb289e11fc230c3627c14a66ee8",
+      "sourceNative4k": false
+    },
+    {
+      "id": "evo-rodan-high-altitude",
+      "kind": "evolution",
+      "size": [
+        3998,
+        4032
+      ],
+      "native": [
+        820,
+        827
+      ],
+      "name": "Độ cao vượt trội",
+      "originalEmbeddedEnglishRemoved": true,
+      "typeInk": {
+        "fontPx": 182,
+        "lines": 1
+      },
+      "nameInk": {
+        "fontPx": 185,
+        "lines": 1
+      },
+      "ruleInk": {
+        "fontPx": 108,
+        "lines": 2
+      },
+      "webp4k": "assets/card-scans/atlas-cards/vi-print/4k/evo-rodan-high-altitude.webp",
+      "webpPreview": "assets/card-scans/atlas-cards/vi-print/preview/evo-rodan-high-altitude.webp",
+      "webp4kSha256": "652a7d2c60a26ca6e4aabfb481f55b1d8b9417fb2428d182da5c302fada391a1",
+      "sourceNative4k": false
+    },
+    {
+      "id": "evo-rodan-opportunist",
+      "kind": "evolution",
+      "size": [
+        3998,
+        4032
+      ],
+      "native": [
+        820,
+        827
+      ],
+      "name": "Kẻ chớp thời cơ",
+      "originalEmbeddedEnglishRemoved": true,
+      "typeInk": {
+        "fontPx": 182,
+        "lines": 1
+      },
+      "nameInk": {
+        "fontPx": 185,
+        "lines": 1
+      },
+      "ruleInk": {
+        "fontPx": 108,
+        "lines": 2
+      },
+      "webp4k": "assets/card-scans/atlas-cards/vi-print/4k/evo-rodan-opportunist.webp",
+      "webpPreview": "assets/card-scans/atlas-cards/vi-print/preview/evo-rodan-opportunist.webp",
+      "webp4kSha256": "ed20af2bc72aaf1df5f4bdb77e730c5dd352d7cb21ab99aaf603cb923623c10d",
+      "sourceNative4k": false
+    },
+    {
+      "id": "evo-rodan-pteranodon-wings",
+      "kind": "evolution",
+      "size": [
+        3998,
+        4032
+      ],
+      "native": [
+        820,
+        827
+      ],
+      "name": "Cánh Pteranodon",
+      "originalEmbeddedEnglishRemoved": true,
+      "typeInk": {
+        "fontPx": 182,
+        "lines": 1
+      },
+      "nameInk": {
+        "fontPx": 185,
+        "lines": 1
+      },
+      "ruleInk": {
+        "fontPx": 108,
+        "lines": 2
+      },
+      "webp4k": "assets/card-scans/atlas-cards/vi-print/4k/evo-rodan-pteranodon-wings.webp",
+      "webpPreview": "assets/card-scans/atlas-cards/vi-print/preview/evo-rodan-pteranodon-wings.webp",
+      "webp4kSha256": "6bd6e776d3af648bfb975a84fd381062e5dc7863e31ed95972289537f88e0df6",
+      "sourceNative4k": false
+    },
+    {
+      "id": "evo-rodan-rodan-shriek",
+      "kind": "evolution",
+      "size": [
+        3998,
+        4032
+      ],
+      "native": [
+        820,
+        827
+      ],
+      "name": "Tiếng thét Rodan",
+      "originalEmbeddedEnglishRemoved": true,
+      "typeInk": {
+        "fontPx": 182,
+        "lines": 1
+      },
+      "nameInk": {
+        "fontPx": 185,
+        "lines": 1
+      },
+      "ruleInk": {
+        "fontPx": 108,
+        "lines": 3
+      },
+      "webp4k": "assets/card-scans/atlas-cards/vi-print/4k/evo-rodan-rodan-shriek.webp",
+      "webpPreview": "assets/card-scans/atlas-cards/vi-print/preview/evo-rodan-rodan-shriek.webp",
+      "webp4kSha256": "5675e35ef35f7f4262e6c7ddce980cddccf4eea8035675eb464ec4154089b038",
+      "sourceNative4k": false
+    },
+    {
+      "id": "evo-rodan-swoop",
+      "kind": "evolution",
+      "size": [
+        3998,
+        4032
+      ],
+      "native": [
+        820,
+        827
+      ],
+      "name": "Bổ nhào",
+      "originalEmbeddedEnglishRemoved": true,
+      "typeInk": {
+        "fontPx": 182,
+        "lines": 1
+      },
+      "nameInk": {
+        "fontPx": 185,
+        "lines": 1
+      },
+      "ruleInk": {
+        "fontPx": 108,
+        "lines": 3
+      },
+      "webp4k": "assets/card-scans/atlas-cards/vi-print/4k/evo-rodan-swoop.webp",
+      "webpPreview": "assets/card-scans/atlas-cards/vi-print/preview/evo-rodan-swoop.webp",
+      "webp4kSha256": "70ac2f3c7854570c096d9409cb9e79b3d53b0002a798403d21c01294d86ccfee",
+      "sourceNative4k": false
+    },
+    {
+      "id": "evo-rodan-unstoppable",
+      "kind": "evolution",
+      "size": [
+        3998,
+        4032
+      ],
+      "native": [
+        820,
+        827
+      ],
+      "name": "Không thể ngăn cản",
+      "originalEmbeddedEnglishRemoved": true,
+      "typeInk": {
+        "fontPx": 182,
+        "lines": 1
+      },
+      "nameInk": {
+        "fontPx": 185,
+        "lines": 1
+      },
+      "ruleInk": {
+        "fontPx": 108,
+        "lines": 2
+      },
+      "webp4k": "assets/card-scans/atlas-cards/vi-print/4k/evo-rodan-unstoppable.webp",
+      "webpPreview": "assets/card-scans/atlas-cards/vi-print/preview/evo-rodan-unstoppable.webp",
+      "webp4kSha256": "4ebf213b775301382b2c2e0a1110d676009610293e9c6a7a0668cfdfe87ee61d",
+      "sourceNative4k": false
+    },
+    {
+      "id": "evo-rodan-warm-blooded",
+      "kind": "evolution",
+      "size": [
+        3998,
+        4032
+      ],
+      "native": [
+        820,
+        827
+      ],
+      "name": "Máu nóng",
+      "originalEmbeddedEnglishRemoved": true,
+      "typeInk": {
+        "fontPx": 182,
+        "lines": 1
+      },
+      "nameInk": {
+        "fontPx": 185,
+        "lines": 1
+      },
+      "ruleInk": {
+        "fontPx": 108,
+        "lines": 2
+      },
+      "webp4k": "assets/card-scans/atlas-cards/vi-print/4k/evo-rodan-warm-blooded.webp",
+      "webpPreview": "assets/card-scans/atlas-cards/vi-print/preview/evo-rodan-warm-blooded.webp",
+      "webp4kSha256": "fc5aafa40b9fd6a49d88d0e82cc4cb81f08149fd832a30225e3192a9de713e1e",
+      "sourceNative4k": false
+    },
+    {
+      "id": "evo-rodan-wing-thunderclap",
+      "kind": "evolution",
+      "size": [
+        3998,
+        4032
+      ],
+      "native": [
+        820,
+        827
+      ],
+      "name": "Tiếng sấm vỗ cánh",
+      "originalEmbeddedEnglishRemoved": true,
+      "typeInk": {
+        "fontPx": 182,
+        "lines": 1
+      },
+      "nameInk": {
+        "fontPx": 185,
+        "lines": 1
+      },
+      "ruleInk": {
+        "fontPx": 108,
+        "lines": 2
+      },
+      "webp4k": "assets/card-scans/atlas-cards/vi-print/4k/evo-rodan-wing-thunderclap.webp",
+      "webpPreview": "assets/card-scans/atlas-cards/vi-print/preview/evo-rodan-wing-thunderclap.webp",
+      "webp4kSha256": "2a01810b419c25b11ce7c542d9de03c0904e36d2bfae2e35268063d4ec74675f",
+      "sourceNative4k": false
+    }
+  ]
+}

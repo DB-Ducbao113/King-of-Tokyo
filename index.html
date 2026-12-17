@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#171713">
+  <meta name="description" content="Bàn chơi Godzilla 3D dành cho 2–6 người chơi cùng thiết bị.">
+  <title>King of Tokyo: Godzilla — Bàn chơi</title>
+  <link rel="stylesheet" href="./landing.css">
+</head>
+<body>
+  <a class="skip-link" href="#setup">Đến phần tạo ván</a>
+  <header class="topbar">
+    <a class="brand" href="./index.html"><span class="brand-mark" aria-hidden="true">怪</span><span><strong>KING OF TOKYO</strong><small>GODZILLA · BẢN FAN-MADE</small></span></a>
+    <nav aria-label="Tiện ích">
+      <a href="./research/s7/cinematic/kaiju-workshop.html?guide=1&amp;lang=vi">Sổ luật</a>
+      <button type="button" data-dialog="help">Phím tắt <kbd>?</kbd></button>
+      <button type="button" data-dialog="settings">Cài đặt</button>
+    </nav>
+  </header>
+  <main class="shell">
+    <section class="hero" aria-labelledby="hero-title">
+      <figure class="table-preview">
+        <img id="table-preview" src="./visual-packs/geometric-qa/cover.svg" width="1440" height="900" alt="Minh họa bàn chơi hình học trong khi chọn cấu hình." fetchpriority="high">
+        <figcaption><span class="preview-dot" aria-hidden="true"></span> Ảnh chụp bàn chơi thực tế <span>GÓC TOÀN BÀN</span></figcaption>
+      </figure>
+      <div class="hero-copy">
+        <p class="eyebrow">BÀN CHƠI 3D / HOTSEAT</p>
+        <h1 id="hero-title">Đại chiến<br> Tokyo.</h1>
+        <p class="intro">Tung xúc xắc, tranh giành Tokyo và tiến hóa quái vật. Cùng chơi trên một thiết bị.</p>
+        <div class="hero-meta"><span>2–6 người</span><span>Tiếng Việt</span><span>Luật S6</span></div>
+      </div>
+    </section>
+    <section class="setup" id="setup" aria-labelledby="setup-title">
+      <section class="resume-match" id="resume-match" hidden aria-label="Ván đã lưu trên trình duyệt">
+        <div class="resume-heading"><strong>VÁN ĐANG CHƠI</strong><span id="resume-timestamp"></span></div>
+        <p id="resume-description">Ván đã lưu</p>
+        <a id="resume-link" href="./research/s7/cinematic/index.html?resume=1&amp;lang=vi">TIẾP TỤC VÁN <span aria-hidden="true">→</span></a>
+        <button type="button" id="discard-resume" class="text-button">Xóa bản lưu để tạo ván mới</button>
+      </section>
+      <p id="resume-warning" class="resume-warning" role="status" hidden></p>
+      <div class="section-heading"><p class="eyebrow">TẠO VÁN</p><h2 id="setup-title">Chuẩn bị bàn</h2></div>
+      <form id="game-form" action="./research/s7/cinematic/index.html" method="get">
+        <fieldset>
+          <legend>Số người chơi</legend>
+          <div class="seats">
+            <label><input type="radio" name="players" value="2"><span>2</span></label>
+            <label><input type="radio" name="players" value="3" checked><span>3</span></label>
+            <label><input type="radio" name="players" value="4"><span>4</span></label>
+            <label><input type="radio" name="players" value="5"><span>5</span></label>
+            <label><input type="radio" name="players" value="6"><span>6</span></label>
+          </div>
+          <p class="field-note">Lần lượt điều khiển quái vật trên cùng máy.</p>
+        </fieldset>
+        <fieldset>
+          <legend>Chế độ luật</legend>
+          <div class="modes">
+            <label><input type="radio" name="rules" value="house" checked><span class="mode-copy"><strong>Chơi nhanh</strong><small>Tiến hóa khởi đầu tự động</small></span><b>12 HP</b></label>
+            <label><input type="radio" name="rules" value="official"><span class="mode-copy"><strong>Luật chính thức</strong><small>Tự chọn tiến hóa khởi đầu</small></span><b>10 HP</b></label>
+          </div>
+        </fieldset>
+        <input type="hidden" name="lang" value="vi">
+        <input type="hidden" name="new" value="1">
+        <input id="figure-param" type="hidden" name="figures" value="flat" disabled>
+        <input id="visual-pack-param" type="hidden" name="visualPack" value="geometric-qa" disabled>
+        <div class="start-area">
+          <p class="selection-summary" id="selection-summary">3 người · Chơi nhanh · 12 HP</p>
+          <a class="start" id="start-link" href="./research/s7/cinematic/index.html?players=3&amp;rules=house&amp;lang=vi&amp;new=1" hidden>Vào bàn chơi <span aria-hidden="true">→</span></a>
+          <button class="start" id="native-start" type="submit">Vào bàn chơi <span aria-hidden="true">→</span></button>
+        </div>
+      </form>
+      <section class="online-lobby" id="online-lobby" aria-labelledby="online-lobby-title">
+        <div class="online-lobby-head"><span class="eyebrow">CHƠI KHÁC THIẾT BỊ</span><h3 id="online-lobby-title">Phòng online</h3></div>
+        <section id="desktop-connection" class="desktop-connection" hidden aria-label="Máy chủ phòng của ứng dụng desktop">
+          <div class="desktop-connection-head"><strong>Máy chủ multiplayer</strong><span id="desktop-version">Desktop QA</span></div>
+          <label for="desktop-connection-mode" class="online-label">Vị trí phòng</label>
+          <select id="desktop-connection-mode">
+            <option value="local">Máy chủ cục bộ trong ứng dụng (chỉ máy này)</option>
+            <option value="remote">Máy chủ HTTPS từ xa (nhiều thiết bị)</option>
+          </select>
+          <label for="desktop-remote-origin" class="online-label">HTTPS origin, không kèm đường dẫn hoặc token</label>
+          <input id="desktop-remote-origin" type="url" inputmode="url" maxlength="280"
+            spellcheck="false" autocapitalize="off" autocomplete="off"
+            placeholder="https://rooms.example.com">
+          <button id="desktop-connection-apply" type="button">ÁP DỤNG KẾT NỐI</button>
+          <p id="desktop-connection-status" role="status" aria-live="polite"></p>
+          <p class="field-note">Bàn 3D, hotseat và tài nguyên vẫn chạy trên máy này. Chỉ API phòng dùng HTTPS từ xa. Không gửi token khi chuyển máy chủ. Không có tự động cập nhật hoặc cấp quyền IP thương mại.</p>
+        </section>
+        <p class="field-note">Mỗi người một trình duyệt. Máy chủ S6 giữ luật, lượt, bộ bài và bản lưu; chờ đủ ghế mới bắt đầu. Không yêu cầu tài khoản Steam.</p>
+        <label class="online-label" for="online-player-name">Tên hiển thị trong phòng</label>
+        <input id="online-player-name" autocomplete="nickname" maxlength="30" placeholder="Người chơi" value="">
+        <button id="create-online-room" type="button" class="online-primary">TẠO PHÒNG · DÙNG SỐ GHẾ VÀ HP ĐÃ CHỌN</button>
+        <div class="online-join">
+          <label for="online-room-code" class="online-label">Mã mời 8 ký tự</label>
+          <div class="online-join-controls"><input id="online-room-code" autocomplete="off" autocapitalize="characters" spellcheck="false" inputmode="text" maxlength="8" placeholder="ABC23DEF"><button id="join-online-room" type="button">THAM GIA</button></div>
+        </div>
+        <a id="online-rejoin" href="#" hidden>TIẾP TỤC PHÒNG ĐÃ THAM GIA</a>
+        <button id="online-retry-claim" type="button" hidden>TIẾP TỤC YÊU CẦU TẠO/THAM GIA PHÒNG BỊ GIÁN ĐOẠN</button>
+        <details class="seat-recovery-form" id="online-seat-recovery">
+          <summary>Khôi phục ghế khi mất quyền đăng nhập</summary>
+          <p class="field-note">Chỉ khôi phục bằng mã dự phòng đã nhận trước đó. Mã mời phòng hoặc tên người chơi không cấp quyền ghế.</p>
+          <label class="online-label" for="online-recovery-room">Mã phòng</label>
+          <input id="online-recovery-room" maxlength="8" autocomplete="off" spellcheck="false" placeholder="ABC23DEF">
+          <label class="online-label" for="online-recovery-seat">Số ghế đã nhận (1–6)</label>
+          <input id="online-recovery-seat" type="number" min="1" max="6" step="1" autocomplete="off" placeholder="1">
+          <label class="online-label" for="online-recovery-secret">Mã khôi phục bí mật (64 ký tự hex)</label>
+          <input id="online-recovery-secret" type="password" minlength="64" maxlength="64" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="Mã dự phòng đã lưu riêng">
+          <button id="recover-online-seat" type="button">KHÔI PHỤC QUYỀN GHẾ</button>
+          <p id="online-recovery-status" role="status" aria-live="polite"></p>
+        </details>
+        <p id="online-lobby-status" role="status" aria-live="polite">Đang kiểm tra dịch vụ phòng…</p>
+        <button id="online-connection-retry" type="button" hidden>THỬ KẾT NỐI PHÒNG LẠI</button>
+        <p class="field-note">Token ghế được giữ trên thiết bị này, không nằm trong mã mời. Không chia sẻ thiết bị hoặc token đăng nhập. Phòng thử nghiệm chưa phải dịch vụ công khai trên Internet.</p>
+      </section>
+      <section class="readiness" aria-labelledby="readiness-title">
+        <div class="readiness-title"><h3 id="readiness-title">Tài nguyên</h3><span id="asset-status" role="status" aria-live="polite">Chưa kiểm tra</span></div>
+        <div class="progress-track"><progress id="asset-progress" max="4" value="0" aria-label="Số tài nguyên mẫu đã kiểm tra"></progress></div>
+        <p id="asset-note">Bàn 3D sẽ tải đầy đủ khi vào trận.</p>
+        <button id="retry-assets" class="text-button" type="button" hidden>Kiểm tra lại</button>
+      </section>
+    </section>
+  </main>
+  <footer class="footer"><span>Bản nghiên cứu IP chưa có quyền phân phối · Hotseat và phòng riêng thử nghiệm.</span><button class="text-button" type="button" data-dialog="info">Thông tin bản chơi</button></footer>
+  <dialog id="help" aria-labelledby="help-title">
+    <div class="dialog-head"><h2 id="help-title">Điều khiển trong trận</h2><form method="dialog"><button aria-label="Đóng phím tắt">×</button></form></div>
+    <dl class="shortcuts">
+      <dt><kbd>W A S D</kbd> / <kbd>↑ ↓ ← →</kbd></dt><dd>Di chuyển camera</dd>
+      <dt><kbd>Shift</kbd> + phím hướng</dt><dd>Xoay camera</dd>
+      <dt><kbd>+</kbd> <kbd>−</kbd></dt><dd>Phóng to / thu nhỏ</dd>
+      <dt><kbd>V</kbd> / <kbd>T</kbd></dt><dd>Đổi góc / toàn bàn</dd>
+      <dt><kbd>R</kbd> / <kbd>Q</kbd></dt><dd>Tung / chốt xúc xắc</dd>
+      <dt><kbd>1–8</kbd></dt><dd>Giữ hoặc thả xúc xắc khi tung</dd>
+      <dt><kbd>M</kbd> / <kbd>F</kbd></dt><dd>Chợ thẻ / lật thẻ đang xem</dd>
+      <dt><kbd>E</kbd></dt><dd>Kết lượt khi hợp lệ</dd>
+    </dl>
+    <p class="field-note">Chọn trực tiếp vật thể trên bàn để xem gần. Phím hành động chỉ hoạt động ở giai đoạn phù hợp.</p>
+  </dialog>
+  <dialog id="settings" aria-labelledby="settings-title">
+    <div class="dialog-head"><h2 id="settings-title">Cài đặt bàn chơi</h2><form method="dialog"><button aria-label="Đóng cài đặt">×</button></form></div>
+    <label class="setting-row"><span><strong>Hình in nhẹ</strong><small>Dùng quân in phẳng thay cho mô hình cắt viền.</small></span><input id="flat-toggle" type="checkbox"></label>
+    <label class="setting-row"><span><strong>Asset pack hình học thử nghiệm</strong><small>Thay bàn, xúc xắc, quân và bảng quân bằng hình học mới. Thẻ, sách và IP gốc vẫn chưa được cấp quyền phân phối.</small></span><input id="geometry-pack-toggle" type="checkbox"></label>
+    <p class="field-note">Áp dụng khi tạo ván. Luật và tài nguyên trong trận không thay đổi.</p>
+    <form method="dialog"><button class="dialog-confirm">Xong</button></form>
+  </dialog>
+  <dialog id="info" aria-labelledby="info-title">
+    <div class="dialog-head"><h2 id="info-title">Thông tin bản chơi</h2><form method="dialog"><button aria-label="Đóng thông tin">×</button></form></div>
+    <p>Đây là prototype fan-made sử dụng bàn 3D cinematic S7 và bộ luật S6 của dự án. Không phải sản phẩm chính thức.</p>
+    <p>Hotseat chơi cùng thiết bị. Phòng online riêng sử dụng máy chủ S6 để xác thực từng ghế và lưu ván; đây không phải hệ thống tài khoản Steam, matchmaking công khai hoặc phát hành thương mại.</p>
+  </dialog>
+  <script type="module" src="./landing.mjs"></script>
+</body>
+</html>

@@ -1,0 +1,394 @@
+{
+  "evo-godzilla-regeneration": {
+    "name": "Tái tạo",
+    "description": "Mỗi khi Godzilla nhận HP, tăng thêm 1 HP vào lượng HP nhận được."
+  },
+  "evo-godzilla-heat-ray": {
+    "name": "Tia nhiệt",
+    "description": "Mỗi Monster chịu sát thương từ các mặt Smash mà Godzilla đổ được sẽ mất thêm 1 HP."
+  },
+  "evo-godzilla-amphibious": {
+    "name": "Lưỡng cư",
+    "description": "Godzilla không thể mất HP khi Evolution này còn hiệu lực. Trong mỗi lượt của Godzilla, chọn bỏ lượt đó để hồi 3 HP hoặc bỏ thẻ Evolution này."
+  },
+  "evo-godzilla-rugged-armor": {
+    "name": "Giáp kiên cố",
+    "description": "Có thể úp thẻ Evolution này để ngăn mất 1 HP từ một lần mất HP sắp xảy ra; lật ngửa lại vào đầu lượt Godzilla."
+  },
+  "evo-godzilla-cultural-ambassador": {
+    "name": "Đại sứ văn hóa",
+    "description": "Nhận thêm 1 VP khi bắt đầu lượt Godzilla tại Tokyo."
+  },
+  "evo-godzilla-king-of-monsters": {
+    "name": "Vua của các quái vật",
+    "description": "Nếu Godzilla đã đánh bại một Monster trong lượt này, Godzilla có thể dùng thẻ Evolution này để nhận 5 VP."
+  },
+  "evo-godzilla-hand-to-hand": {
+    "name": "Cận chiến",
+    "description": "Khi Smash của Monster khác khiến Godzilla mất HP, Godzilla có thể dùng thẻ Evolution này để phản đòn, khiến Monster tấn công mất 3 HP."
+  },
+  "evo-godzilla-it-learns": {
+    "name": "Biết học hỏi",
+    "description": "Nếu Godzilla đã mua ít nhất 2 thẻ Power trong lượt này, có thể dùng thẻ Evolution này để nhận 2 Dice Token."
+  },
+  "event-city-alarms": {
+    "name": "Báo động thành phố",
+    "description": "Khi Event này còn ngửa, mỗi Monster đổ ít hơn 1 xúc xắc. Khi Event được mua rồi bỏ, người mua nhận 3 Dice Token."
+  },
+  "energy-omega-power-plant": {
+    "name": "Nhà máy năng lượng Omega",
+    "description": "Mỗi lần chủ thẻ đổ lại 1 xúc xắc đang hiện mặt Energy, nhận 1 Energy."
+  },
+  "energy-omega-whip": {
+    "name": "Roi Omega",
+    "description": "Thêm 1 kết quả Smash vào Roll của chủ thẻ cho mỗi mặt Smash đã được chủ thẻ đổ lại trong lượt này."
+  },
+  "energy-beak-and-talons": {
+    "name": "Mỏ và vuốt sắc",
+    "description": "Cuối mỗi lượt của chủ thẻ, nhận 1 Dice Token."
+  },
+  "energy-gravity-beams": {
+    "name": "Tia trọng lực",
+    "description": "Các mặt Smash của chủ thẻ nhắm vào mọi Monster khác, bất kể chủ thẻ có ở Tokyo hay không."
+  },
+  "energy-energy-pulse": {
+    "name": "Xung năng lượng",
+    "description": "Cuối lượt của chủ thẻ, nếu chủ thẻ còn từ 24 Energy trở lên thì chiến thắng. Trong Roll, có thể chuyển các mặt 1 thành mặt Energy."
+  },
+  "energy-monstrous-nuance": {
+    "name": "Biến hóa quái vật",
+    "description": "Nhận 1 VP cho mỗi mặt 1 trong Roll của chủ thẻ."
+  },
+  "energy-cross-attack-beam": {
+    "name": "Tia tấn công giao nhau",
+    "description": "Khi xử lý Roll, thêm 1 kết quả Smash cho mỗi cặp kết quả Smash hiện có, kể cả Smash ảo được hiệu ứng khác cộng trước đó. Hiệu ứng này không tự tính lặp lại."
+  },
+  "energy-predatory-nature": {
+    "name": "Bản năng săn mồi",
+    "description": "Thêm 1 kết quả Smash vào Roll của chủ thẻ cho mỗi mặt 1 trong Roll đó."
+  },
+  "energy-urban-remodeler": {
+    "name": "Kẻ tái thiết đô thị",
+    "description": "Nhận 1 Dice Token mỗi khi chủ thẻ tiến vào Tokyo."
+  },
+  "energy-wings": {
+    "name": "Đôi cánh",
+    "description": "Khi chủ thẻ đang ở Tokyo và bị tấn công bằng Smash, nếu chọn rời Tokyo thì chủ thẻ không mất HP từ đòn Smash đó."
+  },
+  "energy-tossing-cars": {
+    "name": "Quăng xe",
+    "description": "Mỗi khi chủ thẻ mua một thẻ Power, mọi Monster ở vị trí đối lập (Tokyo so với ngoài Tokyo) đều mất 1 HP. Việc mua chính thẻ Quăng xe cũng kích hoạt hiệu ứng."
+  },
+  "energy-magnetic-field": {
+    "name": "Từ trường",
+    "description": "Nếu Roll của chủ thẻ có ít nhất 4 mặt giống nhau, lấy 1 VP từ mỗi Monster khác có VP bằng mức cao nhất trong tất cả Monster; không lấy từ chính chủ thẻ."
+  },
+  "energy-out-of-reach": {
+    "name": "Ngoài tầm với",
+    "description": "Khi tấn công chủ thẻ bằng Smash, đối thủ phải bỏ 1 xúc xắc chưa giải quyết; nếu không, chỉ chủ thẻ được ngăn mất HP từ Smash đó, các mục tiêu khác vẫn chịu sát thương."
+  },
+  "energy-film-crew": {
+    "name": "Đoàn làm phim",
+    "description": "Nhận 1 VP vào đầu mỗi lượt của chủ thẻ."
+  },
+  "energy-giant-brain": {
+    "name": "Bộ não khổng lồ",
+    "description": "Chủ thẻ có thêm 1 lần đổ lại xúc xắc trong mỗi lượt."
+  },
+  "energy-protective-barrier": {
+    "name": "Lá chắn bảo vệ",
+    "description": "Chủ thẻ có thể dùng các mặt Heart như mặt Smash hoặc dùng các mặt Smash như mặt Heart."
+  },
+  "energy-pep-song": {
+    "name": "Khúc ca cổ vũ",
+    "description": "Chủ thẻ luôn có thể đổ lại bất kỳ xúc xắc nào đang hiện mặt Smash."
+  },
+  "energy-space-beams": {
+    "name": "Tia năng lượng vũ trụ",
+    "description": "Thêm 2 mặt Smash vào Roll của chủ thẻ khi Roll đó không có mặt số 1, số 2 hoặc số 3."
+  },
+  "energy-stasis-generator": {
+    "name": "Máy tạo trường đình trệ",
+    "description": "Các Monster khác không thể sử dụng mặt Heart trên xúc xắc khi chủ thẻ đang ở Tokyo."
+  },
+  "energy-smoke-cannister": {
+    "name": "Bình khói mù",
+    "description": "Bỏ thẻ Power loại Keep này khi bất kỳ Monster nào đang giải quyết Roll hiện tại của họ. Các kết quả Smash của Monster đó sẽ không được giải quyết."
+  },
+  "energy-alpha-scavenger": {
+    "name": "Kẻ nhặt phế liệu Alpha",
+    "description": "Khi giữ thẻ này, có thể mua các thẻ Power không thuộc loại Event từ chồng bài bỏ với mức giảm 2 Energy; thẻ loại Discard được mua sẽ trở về đáy bộ bài thay vì vào chồng bài bỏ."
+  },
+  "energy-chronocure": {
+    "name": "Chữa lành thời gian",
+    "description": "Nếu Roll cuối cùng có ít nhất 4 mặt Heart, bạn có thể thực hiện thêm 1 lượt ngay sau lượt hiện tại."
+  },
+  "energy-static-collector": {
+    "name": "Bộ thu tĩnh điện",
+    "description": "Nhận 3 Energy khi mua thẻ này và nhận 1 Energy mỗi khi bạn mua thẻ Power lúc thẻ này còn hiệu lực."
+  },
+  "energy-mechanical-armageddon": {
+    "name": "Ngày tận thế máy móc",
+    "description": "Khi một Monster khác khóa Roll mà không có kết quả Smash, Monster đó mất 2 HP."
+  },
+  "energy-quantum-teleporter": {
+    "name": "Máy dịch chuyển lượng tử",
+    "description": "Cuối lượt, bạn có thể tích trữ lượng Energy tùy ý trên thẻ này. Tiêu 1 Energy đã tích trữ để ngăn mất 1 HP; bỏ toàn bộ Energy còn tích trữ vào đầu lượt tiếp theo của bạn."
+  },
+  "energy-wind-gust": {
+    "name": "Gió giật",
+    "description": "Nhận 1 Dice Token nếu Roll đã khóa của bạn có ít nhất 4 kết quả cùng loại, kể cả Smash ảo được cộng trước khi xử lý nhóm xúc xắc."
+  },
+  "energy-stink-cannister": {
+    "name": "Bình khí hôi",
+    "description": "Bỏ thẻ Power loại Keep này khi bất kỳ Monster nào đang giải quyết Roll hiện tại của họ. Các kết quả Heart của Monster đó sẽ không được giải quyết."
+  },
+  "energy-primal-roar": {
+    "name": "Tiếng gầm nguyên thủy",
+    "description": "Mỗi Monster khác mất 1 Energy cho mỗi cơ hội đổ lại xúc xắc mà bạn không sử dụng trong lượt của mình."
+  },
+  "energy-heat-ray": {
+    "name": "Tia nhiệt cường hóa",
+    "description": "Trước khi giải quyết các nhóm xúc xắc, nếu Roll của bạn có ít nhất 3 mặt 2, thêm 2 kết quả Smash vào Roll đó."
+  },
+  "energy-unstable-shape": {
+    "name": "Hình dạng bất ổn",
+    "description": "Nhận 1 HP nếu bạn đã gây sát thương Smash cho ít nhất 1 Monster khác trong lượt của mình."
+  },
+  "energy-metamorphosis": {
+    "name": "Biến hình",
+    "description": "Khi rời Tokyo sau khi bị Smash, bạn có thể đổi thẻ Power loại Keep này lấy một thẻ Power do bạn chọn từ các thẻ của Monster đã tấn công."
+  },
+  "energy-and-action": {
+    "name": "Và... diễn!",
+    "description": "Trước khi giải quyết Roll, bạn có thể bỏ thẻ Keep này; kết thúc lượt hiện tại mà không giải quyết Roll đó và lập tức thực hiện một lượt khác."
+  },
+  "energy-ambulance": {
+    "name": "Xe cứu thương",
+    "description": "Nhận 1 HP mỗi khi bạn mua thẻ Power, kể cả khi mua chính thẻ Xe cứu thương."
+  },
+  "energy-neo-barrier": {
+    "name": "Lá chắn Neo",
+    "description": "Ngay khi mua thẻ Power loại Discard này, nhận 1 VP, 2 HP và 2 Energy."
+  },
+  "energy-hedrium-attack": {
+    "name": "Đòn tấn công Hedrium",
+    "description": "Nếu các xúc xắc vật lý trong Roll đã khóa của lượt này có đủ cả 6 loại mặt khác nhau (1, 2, 3, Heart, Smash và Energy), nhận 4 VP, 4 HP và 4 Energy; mỗi Monster khác mất 4 HP."
+  },
+  "energy-the-power-within": {
+    "name": "Sức mạnh nội tại",
+    "description": "Ngay lập tức nhận 3 Energy cho mỗi xúc xắc vật lý có mặt 1 trong Roll đã khóa của lượt này, kể cả khi kết quả đó đã được chuyển thành Energy lúc giải quyết."
+  },
+  "energy-easily-scared": {
+    "name": "Dễ hoảng sợ",
+    "description": "Chọn một trong hai cách: mọi Monster khác mất 1 HP rồi lập tức chuyển thẻ này cho người chơi bên trái để tiếp tục giải quyết; hoặc kết thúc chuỗi bằng cách bỏ thẻ."
+  },
+  "event-satellite-dish": {
+    "name": "Chảo vệ tinh",
+    "description": "Cuối lượt của mỗi Monster khi Event này còn ngửa, Monster đó chọn mất 2 HP hoặc đặt 1 Energy lên Event; nếu không có Energy thì bắt buộc mất 2 HP. Khi Event được mua rồi bỏ, người mua nhận 2 VP và lấy toàn bộ Energy đã tích trên Event."
+  },
+  "event-freezing-rain": {
+    "name": "Mưa đóng băng",
+    "description": "Khi Event này đang có hiệu lực, không Monster nào được mua thẻ Power ngoài chính Event này. Khi mua rồi bỏ Event, xem 3 thẻ Power trên cùng bộ bài, chọn 1 thẻ để sử dụng miễn phí theo loại thẻ (Keep thì giữ, Discard hoặc Event thì xử lý hiệu ứng) và bỏ 2 thẻ còn lại."
+  },
+  "event-electrical-phenomenon": {
+    "name": "Hiện tượng điện",
+    "description": "Ngay khi thẻ được lật lên, mọi Monster mất một nửa lượng Energy hiện có, làm tròn số Energy bị mất lên. Khi Event này được mua rồi bỏ, người mua nhận 10 Energy."
+  },
+  "event-type-66-maser-beam-tank": {
+    "name": "Xe tăng tia Maser Type-66",
+    "description": "Khi Event này còn trong cuộc chơi, mỗi Monster mất 1 HP cho mỗi 1 VP mà mình nhận được. Khi Event được mua rồi bỏ, người mua nhận 3 VP."
+  },
+  "event-national-guard": {
+    "name": "Vệ binh quốc gia",
+    "description": "Khi được lật lên, mọi Monster mất 2 VP. Khi Event được mua rồi bỏ, người mua nhận 4 VP."
+  },
+  "event-circe-s-mutation": {
+    "name": "Đột biến của Circe",
+    "description": "Khi được lật lên, bỏ tất cả thẻ ngửa khác đang có thể mua và không thay bằng thẻ Power mới. Khi Event này được mua rồi bỏ, chọn và sử dụng 1 thẻ từ chồng bài bỏ, sau đó lật thêm 3 thẻ Power mới."
+  },
+  "event-super-soldiers": {
+    "name": "Siêu chiến binh",
+    "description": "Khi được lật lên, mọi Monster mất 2 VP và 2 Energy. Khi Event được mua rồi bỏ, người mua nhận 2 VP, cộng thêm 4 VP nếu họ có số VP ít nhất hoặc đồng hạng ít nhất TRƯỚC khi nhận 2 VP."
+  },
+  "event-giant-nets": {
+    "name": "Lưới khổng lồ",
+    "description": "Khi Event này còn trong cuộc chơi, các Monster không nhận VP khi tiến vào Tokyo. Khi được mua rồi bỏ, người mua nhận 3 VP."
+  },
+  "event-dark-miasma": {
+    "name": "Sương độc đen",
+    "description": "Khi Event này còn trong cuộc chơi, không Monster nào được nhận HP. Khi Event được mua rồi bỏ, người mua nhận 4 HP."
+  },
+  "event-aggravating-drones": {
+    "name": "Drone quấy rối",
+    "description": "Khi Event này còn trong cuộc chơi, mọi Monster luôn được đổ lại xúc xắc hiện biểu tượng Energy. Khi được mua rồi bỏ, người mua nhận 1 VP cho mỗi thẻ Keep mà mình đang có."
+  },
+  "event-blinding-spotlights": {
+    "name": "Đèn rọi gây lóa",
+    "description": "Khi Event này còn trong cuộc chơi, mỗi Monster có ít hơn 1 lần đổ lại xúc xắc trong mỗi lượt. Khi được mua rồi bỏ, người mua nhận 2 VP."
+  },
+  "event-city-in-flames": {
+    "name": "Thành phố trong biển lửa",
+    "description": "Khi Event này còn trong cuộc chơi, nếu Roll đã khóa của Monster có ít nhất 4 kết quả cùng loại (kể cả Smash ảo đã cộng trước), mọi Monster đều mất 1 HP. Khi Event được mua rồi bỏ, mỗi Monster khác mất 1 HP."
+  },
+  "evo-ghidorah-3-headed": {
+    "name": "3 đầu",
+    "description": "Nhận 1 Dice Token khi Roll của Ghidorah có đúng 3 kết quả cùng loại, kể cả Smash ảo được thêm trước khi giải quyết."
+  },
+  "evo-ghidorah-monster-zero": {
+    "name": "Quái vật Zero",
+    "description": "Khi Roll của Ghidorah có đúng 3 kết quả cùng loại (kể cả Smash ảo đã cộng trước), chọn nhận 1 VP hoặc 1 HP."
+  },
+  "evo-ghidorah-ghidorah-wings": {
+    "name": "Đôi cánh Ghidorah",
+    "description": "Khi Roll của Monster khác có đúng 3 mặt xúc xắc vật lý giống nhau, Ghidorah không mất HP từ sát thương Smash của Roll đó; không chặn sát thương từ thẻ riêng."
+  },
+  "evo-ghidorah-gravity-beam": {
+    "name": "Chùm tia trọng lực",
+    "description": "Khi Roll của Ghidorah có đúng 3 kết quả cùng loại (kể cả Smash ảo được cộng trước), thêm 1 kết quả Smash vào Roll."
+  },
+  "evo-ghidorah-stomp-from-above": {
+    "name": "Giẫm từ trên cao",
+    "description": "Khi một Monster bị Smash của Ghidorah rồi chọn rời Tokyo, Ghidorah có thể dùng thẻ Evolution này để khiến Monster đó mất thêm 3 HP."
+  },
+  "evo-ghidorah-gravity-flux": {
+    "name": "Biến động trọng lực",
+    "description": "Khi Monster tại Tokyo bị tấn công bằng Smash và sắp rời Tokyo, Ghidorah có thể ngăn việc rời đi nếu Monster đó có nhiều HP hơn kẻ tấn công, tính trước khi mất HP của đòn này."
+  },
+  "evo-ghidorah-from-another-world": {
+    "name": "Đến từ thế giới khác",
+    "description": "Trong lượt của Ghidorah, trước khi khóa Roll, có thể dùng Evolution này để hồi 2 HP và nhận tối đa 2 lần đổ lại xúc xắc bổ sung cho lượt đó."
+  },
+  "evo-ghidorah-cunning-plan": {
+    "name": "Kế hoạch tinh quái",
+    "description": "Trước khi giải quyết các nhóm xúc xắc, Ghidorah có thể dùng thẻ Evolution này để nhận 1 VP cho mỗi kết quả Energy hiện có trong Roll."
+  },
+  "evo-mothra-shobijin": {
+    "name": "Song nữ Shobijin",
+    "description": "Mỗi lượt 1 lần, Mothra có thể đổ lại toàn bộ các xúc xắc đang hiện mặt Smash cùng lúc, không chỉ một phần trong số đó."
+  },
+  "evo-mothra-energy-beams": {
+    "name": "Chùm tia năng lượng",
+    "description": "Trước khi Mothra giải quyết xúc xắc, Mothra có thể đổi 1 kết quả xúc xắc thành Smash."
+  },
+  "evo-mothra-moth-wings": {
+    "name": "Cánh bướm Mothra",
+    "description": "Monster có kết quả Smash đổ được khiến Mothra mất HP phải trả 1 Energy; nếu không, Mothra không mất HP từ đòn đó."
+  },
+  "evo-mothra-caterpillar-form": {
+    "name": "Dạng sâu bướm",
+    "description": "Mothra có thể tính các kết quả xúc xắc Smash như kết quả Heart."
+  },
+  "evo-mothra-rebirth": {
+    "name": "Tái sinh",
+    "description": "Khi Mothra sắp bị loại, có thể tiêu 5 VP để đặt HP của Mothra thành đúng 8 và tiếp tục chơi (không cộng thêm 8 HP)."
+  },
+  "evo-mothra-rescue-priestess": {
+    "name": "Nữ tư tế cứu hộ",
+    "description": "Khi Mothra bắt đầu lượt tại Tokyo, Mothra có thể nhận 4 VP."
+  },
+  "evo-mothra-defender": {
+    "name": "Người bảo vệ",
+    "description": "Khi Mothra đang ở Tokyo, mất ít nhất 3 HP từ một đòn Smash và chọn ở lại (không rời Tokyo), Mothra có thể dùng thẻ Evolution này để nhận 3 VP."
+  },
+  "evo-mothra-night-flight": {
+    "name": "Bay trong đêm",
+    "description": "Nhận 3 Energy."
+  },
+  "evo-rodan-wing-thunderclap": {
+    "name": "Tiếng sấm vỗ cánh",
+    "description": "Khi Roll của bạn có từ 3 biểu tượng Energy trở lên, thêm 1 biểu tượng Claw vào Roll đó."
+  },
+  "evo-rodan-rodan-shriek": {
+    "name": "Tiếng thét Rodan",
+    "description": "Monster bị các mặt Claw của bạn gây sát thương phải mất HP gấp đôi bình thường, trừ khi Monster đó trả 1 Energy."
+  },
+  "evo-rodan-pteranodon-wings": {
+    "name": "Cánh Pteranodon",
+    "description": "Khi Rodan bị Smash lúc đang ở Tokyo và chọn rời Tokyo, lượng HP mất từ đòn Smash đó bị giảm một nửa, làm tròn xuống."
+  },
+  "evo-rodan-high-altitude": {
+    "name": "Độ cao vượt trội",
+    "description": "Cuối lượt Rodan, nếu còn ít nhất 1 kết quả xúc xắc của Roll đã khóa chưa được giải quyết, nhận 1 Dice Token (tối đa 1 lần mỗi lượt)."
+  },
+  "evo-rodan-swoop": {
+    "name": "Bổ nhào",
+    "description": "Cuối lượt của Monster khác, nếu không Monster nào mất HP trong lượt đó, Rodan có thể dùng thẻ Evolution này để khiến Monster đang chơi mất 3 HP."
+  },
+  "evo-rodan-opportunist": {
+    "name": "Kẻ chớp thời cơ",
+    "description": "Khi một Monster khác chạm mốc đầu lâu (0 HP), Rodan có thể dùng thẻ Evolution này để nhận 4 VP, kể cả khi Monster đó được cứu sau đó."
+  },
+  "evo-rodan-warm-blooded": {
+    "name": "Máu nóng",
+    "description": "Nhận 1 Energy khi Roll của bạn không có biểu tượng Energy."
+  },
+  "evo-rodan-unstoppable": {
+    "name": "Không thể ngăn cản",
+    "description": "Đặt HP của bạn thành đúng 5. Chỉ được sử dụng thẻ này trong lượt của chính bạn."
+  },
+  "evo-hedorah-cat-eyes": {
+    "name": "Mắt mèo",
+    "description": "Khi Hedorah đang ở Tokyo, mỗi Roll của Monster khác chỉ 1 lần, Hedorah có thể chọn đúng 1 xúc xắc của Monster đó để buộc đổ lại trước khi họ khóa Roll."
+  },
+  "evo-hedorah-amorphous": {
+    "name": "Vô định hình",
+    "description": "Tổng lượng HP bạn mất trong một lượt bị giới hạn tối đa 4 HP."
+  },
+  "evo-hedorah-pollution-spray": {
+    "name": "Phun ô nhiễm",
+    "description": "Khi Roll của bạn có ít nhất 4 biểu tượng giống nhau, mỗi Monster khác mất 1 HP."
+  },
+  "evo-hedorah-filth-eater": {
+    "name": "Kẻ ăn chất thải",
+    "description": "Khi Monster khác khóa Roll còn ít nhất 1 xúc xắc vật lý chưa giải quyết, Hedorah nhận 1 Energy trước nhóm kết quả đầu tiên, tối đa 1 lần cho Roll đó."
+  },
+  "evo-hedorah-sludge": {
+    "name": "Bùn độc",
+    "description": "Khi Hedorah tiến vào Tokyo, Hedorah có thể dùng thẻ Evolution này để khiến mọi Monster khác mất 2 HP."
+  },
+  "evo-hedorah-from-orion": {
+    "name": "Đến từ Orion",
+    "description": "Nhận tổng cộng 3 đơn vị HP và Energy, tự chia số lượng giữa 2 loại tài nguyên theo ý bạn."
+  },
+  "evo-hedorah-flooded-streets": {
+    "name": "Đường phố ngập lụt",
+    "description": "Mỗi Monster khác đổ ít hơn 1 xúc xắc. Bỏ thẻ Evolution này ngay khi bạn mất HP."
+  },
+  "evo-hedorah-wires-in-the-city": {
+    "name": "Dây điện trong thành phố",
+    "description": "Nếu Hedorah đang đầy HP, có thể dùng thẻ Evolution này một lần để nhận 2 Dice Token."
+  },
+  "evo-mechagodzilla-absolute-zero-cannon": {
+    "name": "Pháo không độ tuyệt đối",
+    "description": "Khi Claw (Smash) của Mechagodzilla khiến Monster khác thực sự mất HP, phải chọn một Monster đã bị trúng để gắn thẻ này. Lượt kế tiếp, Monster đó đổ ít hơn 1 xúc xắc rồi trả lại thẻ."
+  },
+  "evo-mechagodzilla-twin-masers": {
+    "name": "Cặp pháo Maser",
+    "description": "Khi Roll có ít nhất 3 kết quả Claw hiệu lực (kể cả Claw/Smash cộng thêm), chọn 2 Monster ngồi cạnh nhau, có thể gồm Mechagodzilla; mỗi Monster mất 1 HP."
+  },
+  "evo-mechagodzilla-rail-guns": {
+    "name": "Pháo điện từ",
+    "description": "Trước khi giải quyết Roll có Claw (Smash), Mechagodzilla có thể tiêu 2 Energy để thêm 2 kết quả Claw vào Roll đó, tối đa một lần mỗi Roll."
+  },
+  "evo-mechagodzilla-internal-reactor": {
+    "name": "Lò phản ứng bên trong",
+    "description": "Nhận 1 Energy cho mỗi cặp biểu tượng Energy trong Roll của bạn."
+  },
+  "evo-mechagodzilla-heavily-armed": {
+    "name": "Trang bị vũ khí hạng nặng",
+    "description": "Mọi Monster hiện đang đầy HP mất 3 HP; nếu Godzilla có mặt trong ván, chính các Monster đó mất thêm 1 HP."
+  },
+  "evo-mechagodzilla-airlift": {
+    "name": "Không vận",
+    "description": "Khi một Monster khác sắp tiến vào Tokyo, Mechagodzilla có thể dùng thẻ Evolution này để tiến vào đúng vị trí Tokyo đó thay cho Monster ấy."
+  },
+  "evo-mechagodzilla-built-for-defense": {
+    "name": "Sinh ra để phòng thủ",
+    "description": "Nhận 1 VP khi một Monster rời Tokyo trong lượt của bạn."
+  },
+  "evo-mechagodzilla-doesn-t-need-to-hide": {
+    "name": "Không cần ẩn nấp",
+    "description": "Tiêu 2 Energy để ngăn toàn bộ lượng HP mà bạn sẽ mất trong phần còn lại của lượt hiện tại."
+  }
+}

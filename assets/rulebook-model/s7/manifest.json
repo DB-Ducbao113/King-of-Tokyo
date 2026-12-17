@@ -1,0 +1,74 @@
+{
+  "source": "research/references/KOT-Godzilla_Rulebook_EN_Light.pdf",
+  "issuer": "IELLO",
+  "page_count": 8,
+  "pages": [
+    {
+      "page": 1,
+      "path": "assets/rulebook-model/s7/page-01.webp",
+      "width": 4096,
+      "height": 4096,
+      "sha256": "849545fc01114eebe4d0fedfc6359a557b9c0a93ba650ae50b419b59323cdaf9"
+    },
+    {
+      "page": 2,
+      "path": "assets/rulebook-model/s7/page-02.webp",
+      "width": 4096,
+      "height": 4096,
+      "sha256": "76e456f8f40508aed3ac6b0f55a1ee09568f6c37b96a2e0dabb58a093e24d9ac"
+    },
+    {
+      "page": 3,
+      "path": "assets/rulebook-model/s7/page-03.webp",
+      "width": 4096,
+      "height": 4096,
+      "sha256": "2be4330bc7d5be2003e70ed7788b127f827c28f4f5ac49eb25f1cdd233c2a071"
+    },
+    {
+      "page": 4,
+      "path": "assets/rulebook-model/s7/page-04.webp",
+      "width": 4096,
+      "height": 4096,
+      "sha256": "70a4adad19da8dfc070910fca9b46a902f1eda252a68855856e414e54a75ca89"
+    },
+    {
+      "page": 5,
+      "path": "assets/rulebook-model/s7/page-05.webp",
+      "width": 4096,
+      "height": 4096,
+      "sha256": "dd564e46b41702f2a054e32b1f15ffc2b7183a10db40a6af2ac91a1ea15ff3a6"
+    },
+    {
+      "page": 6,
+      "path": "assets/rulebook-model/s7/page-06.webp",
+      "width": 4096,
+      "height": 4096,
+      "sha256": "996876080d6fa141a945a280335d8d139ae2bdd1c0267fe62493f812be1fe213"
+    },
+    {
+      "page": 7,
+      "path": "assets/rulebook-model/s7/page-07.webp",
+      "width": 4096,
+      "height": 4096,
+      "sha256": "593766c23da86c1e055a7d3b89251e442aecd980121e6aa6cfc58feae7bfbea7"
+    },
+    {
+      "page": 8,
+      "path": "assets/rulebook-model/s7/page-08.webp",
+      "width": 4096,
+      "height": 4096,
+      "sha256": "96916c5f85f4c13de3bd2cd9bb0579f9e431cc4c9d73974267031fd7e972681a"
+    }
+  ],
+  "rights": "Private local reference only; no publishing license established",
+  "source_sha256": "dfe7e2aa25eb499072b4f8020345067f6ff51841f5756da4cab7f7a2527a57fe",
+  "rendering": {
+    "rasterizer": "PyMuPDF direct from original PDF",
+    "size": [
+      4096,
+      4096
+    ],
+    "format": "WebP RGB, quality 95, method 6",
+    "resampled_from_preview": false
+  }
+}

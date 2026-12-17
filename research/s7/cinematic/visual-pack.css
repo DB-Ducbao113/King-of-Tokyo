@@ -1,0 +1,8 @@
+/* S13: the old fixed QA watermark overlapped the Evolution CHOOSE buttons
+ * at 390x844. Disclosure now lives on landing, Settings and installer
+ * manifests instead of blocking gameplay. No pseudo-element overlay. */
+body[data-visual-pack="geometric-qa"]::after{content:none;display:none}
+body[data-visual-pack="geometric-qa"] .brand .mark{
+  color:transparent!important;
+  background:url("../../../visual-packs/geometric-qa/seal.svg") center/contain no-repeat;
+}

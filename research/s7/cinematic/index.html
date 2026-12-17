@@ -1,0 +1,378 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#201711">
+  <meta name="description" content="King of Tokyo: Godzilla — bàn chiến đấu 3D, HUD điện ảnh, luật S6.">
+  <title>King of Tokyo: Godzilla — Cinematic Table</title>
+  <script src="./boot-guard.js"></script>
+  <link rel="stylesheet" href="./scene.css">
+  <link rel="stylesheet" href="./layout-v2.css">
+  <link rel="stylesheet" href="./desktop-tabletop.css">
+  <link rel="stylesheet" href="./game-menus.css">
+  <link rel="stylesheet" href="./asset-preflight.css">
+  <link rel="stylesheet" href="./tabletop-refinement.css">
+  <link rel="stylesheet" href="./pc-hud-v3.css">
+  <link rel="stylesheet" href="./online-room.css">
+  <link rel="stylesheet" href="./visual-pack.css">
+  <script type="module" src="./scene.mjs"></script>
+</head>
+<body data-style="noir" data-phase="setup">
+  <div id="canvasRoot" class="canvas-root" role="application"
+    aria-label="Bàn chiến đấu 3D. Kéo xoay, cuộn hoặc chụm phóng to; chạm thẻ, Monster hoặc sách để camera tới gần chính diện; T trở lại toàn bàn."></div>
+  <div id="tabletopHoverHint" class="tabletop-hover-hint" aria-hidden="true" hidden></div>
+  <div class="vignette" aria-hidden="true"></div>
+
+  <header class="top" aria-label="Trạng thái trận đấu">
+    <div class="brand" aria-label="King of Tokyo Godzilla · Showa">
+      <span class="mark" aria-hidden="true">怪</span>
+      <div class="brand-copy"><strong>KING OF TOKYO</strong><small>GODZILLA</small></div>
+    </div>
+    <div class="center-status">
+      <span class="location">東京 <span aria-hidden="true">/</span> TOKYO</span>
+      <span id="turnText" class="turn" role="status" aria-live="polite" aria-atomic="true">LƯỢT 01</span>
+    </div>
+    <div class="header-actions">
+      <div class="language-switch" role="group" aria-label="Ngôn ngữ / Language">
+        <button type="button" data-lang="vi" aria-pressed="true" aria-label="Tiếng Việt">VI</button>
+        <button type="button" data-lang="en" aria-pressed="false" aria-label="English">EN</button>
+      </div>
+      <button id="ownedCardsButton" class="head-button" type="button" aria-label="Mở thẻ sở hữu và danh mục 98 thẻ" title="Thẻ và danh mục (C)"><span class="control-glyph" aria-hidden="true">▤</span><span class="control-copy">THẺ</span></button>
+      <button id="settingsButton" class="head-button settings-trigger" type="button" aria-label="Mở cài đặt trận đấu" title="Cài đặt / Ván mới (?)"><span aria-hidden="true">☰</span></button>
+    </div>
+  </header>
+
+  <main class="hud" id="gameHud" aria-label="Giao diện trận đấu">
+    <section id="onlineRoomBar" class="online-room-bar" hidden aria-label="Trạng thái phòng nhiều người">
+      <strong id="onlineRoomCode">ROOM</strong>
+      <span id="onlineSeatLabel">GHẾ —</span>
+      <span id="onlineRoomStatus" role="status" aria-live="polite">Đang kết nối máy chủ</span>
+      <button id="onlineReconnectButton" type="button" title="Lấy trạng thái mới nhất từ máy chủ">TẢI LẠI</button>
+      <button id="onlineInviteButton" type="button" title="Sao chép link tham gia không chứa token">MỜI</button>
+      <details class="online-room-tools" id="onlineRoomTools">
+        <summary title="Quản lý kết nối và quyền ghế">QUẢN LÝ</summary>
+        <div class="online-room-tools-panel">
+          <button id="onlineRotateTokenButton" type="button" title="Thu hồi token ghế cũ và cấp khóa ghế mới">ĐỔI KHÓA</button>
+          <button id="onlineRecoveryBackupButton" type="button" title="Xem hoặc tạo mã khôi phục ghế bí mật để lưu ngoài trình duyệt">MÃ DỰ PHÒNG</button>
+          <button id="onlineRecoverSeatButton" type="button" title="Khôi phục quyền ghế bằng mã dự phòng đã lưu" hidden>KHÔI PHỤC GHẾ</button>
+          <button id="onlineReturnToLobbyButton" type="button" title="Trở về menu, giữ nguyên phòng và quyền ghế để tiếp tục sau">VỀ MENU · GIỮ PHÒNG</button>
+          <button id="onlineCancelRoomButton" type="button" title="Chủ phòng hủy phòng chờ chưa bắt đầu" hidden>HỦY PHÒNG</button>
+        </div>
+      </details>
+    </section>
+    <dialog id="onlineRecoveryDialog" class="online-recovery-dialog" aria-labelledby="onlineRecoveryTitle">
+      <h2 id="onlineRecoveryTitle">Mã khôi phục quyền ghế</h2>
+      <p>Mã này cấp lại quyền điều khiển ghế khi mất token. Lưu bên ngoài trình duyệt, không gửi trong link mời, tin nhắn công khai hoặc ảnh chụp.</p>
+      <p>Mã phòng: <strong id="onlineRecoveryCode"></strong> · Ghế: <strong id="onlineRecoverySeat"></strong></p>
+      <output id="onlineRecoverySecret" aria-label="Mã bí mật 64 ký tự"></output>
+      <div class="online-recovery-actions">
+        <button id="onlineRecoveryCopy" type="button">SAO CHÉP MÃ</button>
+        <button id="onlineRecoveryDone" type="button">ĐÃ LƯU / ĐÓNG</button>
+      </div>
+      <p id="onlineRecoveryNotice" role="status" aria-live="polite">Sau khi đóng, mã sẽ không còn hiển thị. Có thể tạo mã mới khi ghế còn đăng nhập.</p>
+    </dialog>
+    <nav class="desktop-scene-nav" aria-label="Chọn góc bàn chơi trực tiếp trên PC">
+      <span class="desktop-scene-title">BÀN CHƠI <small>CAMERA</small></span>
+      <button type="button" data-camera-view="table" aria-pressed="true" title="Toàn bộ bàn chơi · T">TOÀN BÀN <kbd>T</kbd></button>
+      <button type="button" data-camera-view="dice" aria-pressed="false" title="Xem khu vực xúc xắc">XÚC XẮC</button>
+      <button type="button" data-camera-view="cards" aria-pressed="false" title="Xem ba thẻ chợ">CHỢ THẺ</button>
+      <button type="button" data-camera-view="player" aria-pressed="false" title="Xem bảng Monster đang lượt">MONSTER</button>
+    </nav>
+    <section class="roster-rail" aria-label="Tình trạng các Monster">
+      <div class="rail-label">MONSTER <span id="playerCountLabel">03</span></div>
+      <div id="playerHud" class="player-hud" aria-label="Máu, điểm chiến thắng và năng lượng của từng Monster"></div>
+    </section>
+
+    <div class="quick-tools" aria-label="Bàn chơi và thị trường">
+      <button id="openRulebookButton" type="button" aria-label="Zoom camera vào trang đầu sách hướng dẫn ngay trên bàn 3D" title="H: zoom trực diện vào sách trên bàn"><svg class="control-glyph" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M12 6.5C9.5 4.7 5.5 4 2.5 5v13c3-.9 7-.3 9.5 1.5 2.5-1.8 6.5-2.4 9.5-1.5V5c-3-.9-7-.3-9.5 1.5Z"/><path d="M12 6.5v13"/></svg><span class="tool-label">Sổ luật</span><kbd aria-hidden="true">H</kbd></button>
+      <button id="viewToggle" type="button" aria-expanded="false" aria-controls="viewControls" aria-label="Chuyển sang góc camera kế tiếp (V)" title="V: đổi góc camera ngay; Shift + nhấp: chọn từ danh sách"><svg class="control-glyph" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8V5a2 2 0 0 1 2-2h3M16 3h3a2 2 0 0 1 2 2v3M21 16v3a2 2 0 0 1-2 2h-3M8 21H5a2 2 0 0 1-2-2v-3"/><circle cx="12" cy="12" r="3.5"/><circle cx="12" cy="12" r="1" fill="currentColor" stroke="none"/></svg><span class="tool-label">Đổi góc</span><kbd aria-hidden="true">V</kbd></button>
+      <button id="marketToggle" type="button" aria-expanded="false" aria-controls="marketQuick" aria-label="Mở thị trường thẻ (M)" title="Chợ thẻ (M)"><svg class="control-glyph" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><rect x="3" y="5" width="7" height="14" rx="1.3"/><rect x="13" y="5" width="8" height="14" rx="1.3"/><path d="M6 9h1M16 9h2M16 12h2"/></svg><span class="tool-label">Chợ</span><kbd aria-hidden="true">M</kbd></button>
+    </div>
+    <div id="focusControls" class="focus-controls" role="group"
+      aria-label="Điều khiển xem cận vật thể 3D" hidden>
+      <button id="focusReturnButton" type="button" aria-label="Quay về góc toàn bàn (T)"
+        title="Về toàn bàn (T / 0 / Escape)">← BÀN</button>
+      <span id="focusSubjectLabel" class="focus-subject-label" aria-live="polite" hidden></span>
+      <button id="focusFlipButton" type="button" aria-label="Lật thẻ vật lý (F)"
+        title="Lật mặt thẻ 3D (F)" hidden>LẬT · F</button>
+      <button id="focusBuyButton" type="button" aria-label="Mua thẻ đã chọn"
+        title="Mua thẻ đang chọn (B)" hidden>MUA THẺ</button>
+      <button id="focusBookPrevButton" type="button" aria-label="Đọc trang sách trước"
+        title="Trang trước" hidden>← TRƯỚC</button>
+      <span id="focusBookPageLabel" class="focus-book-page" aria-live="polite" hidden>TRANG 1 / 8</span>
+      <button id="focusBookNextButton" type="button" aria-label="Đọc trang sách tiếp theo"
+        title="Trang tiếp theo" hidden>SAU →</button>
+      <button id="focusBookZoomOutButton" type="button" aria-label="Thu nhỏ trang sách"
+        title="Thu nhỏ khi đang đọc" hidden>−</button>
+      <button id="focusBookZoomInButton" type="button" aria-label="Phóng lớn chữ trên trang sách"
+        title="Phóng lớn khi đang đọc" hidden>+</button>
+    </div>
+    <nav id="viewControls" class="view-controls" hidden role="group" aria-label="Chọn góc camera">
+      <button type="button" data-camera-view="table" aria-pressed="true" title="Góc toàn bàn">BÀN</button>
+      <button type="button" data-camera-view="dice" aria-pressed="false" title="Nhìn gần xúc xắc">XÚC XẮC</button>
+      <button type="button" data-camera-view="cards" aria-pressed="false" title="Nhìn gần ba thẻ chợ">THẺ</button>
+      <button type="button" data-camera-view="player" aria-pressed="false" title="Nhìn người chơi đang lượt">MONSTER</button>
+    </nav>
+    <details id="cameraTools" class="camera-tools">
+      <summary aria-label="Mở hoặc đóng điều khiển camera chi tiết" title="Di chuyển và zoom bàn 3D">✥</summary>
+      <nav id="cameraPad" class="camera-pad" role="group" aria-label="Di chuyển bàn 3D: bốn hướng, xoay, zoom và về toàn bàn">
+      <button type="button" data-camera-action="orbit-left" aria-label="Xoay camera sang trái" title="Xoay trái · Shift + ←">⟲</button>
+      <button type="button" data-camera-action="pan-up" aria-label="Di chuyển camera lên" title="Di chuyển lên · ↑">↑</button>
+      <button type="button" data-camera-action="orbit-right" aria-label="Xoay camera sang phải" title="Xoay phải · Shift + →">⟳</button>
+      <button type="button" data-camera-action="pan-left" aria-label="Di chuyển camera sang trái" title="Di chuyển trái · ←">←</button>
+      <button type="button" data-camera-action="reset" aria-label="Đưa camera về toàn bàn" title="Về toàn bàn · T / 0">◎</button>
+      <button type="button" data-camera-action="pan-right" aria-label="Di chuyển camera sang phải" title="Di chuyển phải · →">→</button>
+      <button type="button" data-camera-action="zoom-out" aria-label="Thu nhỏ góc nhìn" title="Thu nhỏ · −">−</button>
+      <button type="button" data-camera-action="pan-down" aria-label="Di chuyển camera xuống" title="Di chuyển xuống · ↓">↓</button>
+      <button type="button" data-camera-action="zoom-in" aria-label="Phóng to góc nhìn" title="Phóng to · +">+</button>
+      </nav>
+    </details>
+
+    <section id="marketQuick" class="market-quick" hidden aria-label="Ba thẻ chợ vật lý">
+      <span class="micro-caption">CHỢ</span>
+      <div id="slotIndex" class="slot-index" role="group" aria-label="Chọn thẻ chợ">
+        <button type="button" data-slot="0" aria-label="Xem thẻ chợ số 1" aria-pressed="false">1</button>
+        <button type="button" data-slot="1" aria-label="Xem thẻ chợ số 2" aria-pressed="false">2</button>
+        <button type="button" data-slot="2" aria-label="Xem thẻ chợ số 3" aria-pressed="false">3</button>
+      </div>
+    </section>
+
+    <aside id="marketPeek" class="card-peek" aria-label="Thông tin thẻ được chọn" hidden>
+      <div class="peek-top">
+        <span>THẺ CHỢ <b id="selectedNumber">— / 03</b></span>
+        <button id="closeMarketPeek" class="peek-close" type="button" aria-label="Thu gọn thông tin thẻ">×</button>
+      </div>
+      <div class="peek-body">
+        <figure class="inspector-figure"><img id="selectedArt" alt="Thẻ đang chọn" loading="lazy" width="736" height="1029"></figure>
+        <div class="peek-copy">
+          <div class="selected-heading">
+            <div><h1 id="selectedName">—</h1><span id="selectedKind">POWER</span></div>
+            <span class="cost" id="selectedCost">—</span>
+          </div>
+          <p id="selectedRule" class="card-rule"></p>
+        </div>
+      </div>
+      <div class="card-actions">
+        <button id="buySelected" type="button" class="buy-action" aria-label="Mua thẻ đã chọn" disabled>MUA THẺ</button>
+        <button id="flipSelected" type="button" class="inspect-action" aria-label="Lật mặt thẻ vật lý 3D (F)" title="Lật thẻ vật lý ở bàn (F)">LẬT 3D · F</button>
+        <button id="inspectSelected" type="button" class="inspect-action" aria-label="Zoom camera vào thẻ vật lý 3D" title="Xem trực diện thẻ trên bàn 3D">XEM 3D</button>
+      </div>
+      <span id="selectedCardActions" class="sr-only"></span>
+    </aside>
+
+    <section class="active-plate" aria-label="Monster đang lượt">
+      <span class="active-plate-label">ACTIVE MONSTER <i aria-hidden="true"></i></span>
+      <strong id="activePlayerLabel">—</strong>
+      <div class="active-health-track" role="progressbar" aria-label="Máu Monster đang lượt" aria-valuemin="0" aria-valuemax="12" aria-valuenow="12" id="activeHealthTrack">
+        <span id="activeHealthFill"></span>
+      </div>
+      <div class="active-plate-stats" id="activeResources">♥ 12　★ 0　ϟ 0</div>
+    </section>
+
+    <section class="command-dock" aria-label="Hành động theo lượt">
+      <span class="desktop-dock-heading" aria-hidden="true">ĐIỀU KHIỂN LƯỢT CHƠI</span>
+      <div class="dock-caption">
+        <div class="dock-phase"><span id="phaseText">SETUP</span><span id="diceStage">ROLL 0 / 3</span></div>
+        <span id="actionHint" aria-hidden="true">CHỌN HÀNH ĐỘNG</span>
+        <span id="hudStatus" role="status" aria-live="polite" aria-atomic="true">SẴN SÀNG</span>
+      </div>
+      <div id="diceControls" class="dice-controls" role="group" aria-label="Giữ hoặc thả xúc xắc" hidden></div>
+      <div class="command-line">
+        <div class="s7-secondary" aria-label="Kỹ năng phụ">
+          <button id="diceTokenButton" type="button" disabled aria-label="Dùng một Dice Token trước Roll đầu tiên" title="Dùng 1 Dice Token">⬡ <strong id="diceTokenCount">0</strong></button>
+          <button id="specialRerollButton" type="button" disabled aria-label="Mở reroll đặc biệt (J)" title="Reroll đặc biệt (J)">↻ <span>REROLL</span></button>
+          <button id="discardBuyButton" type="button" disabled hidden aria-label="Mua thẻ từ chồng bỏ với Alpha Scavenger">ALPHA</button>
+          <button id="equipButton" type="button" aria-label="Xem và kích hoạt Evolution" title="Evolution"><span aria-hidden="true">✳</span> <span>EVOLUTION</span></button>
+        </div>
+        <div class="game-actions" role="group" aria-label="Hành động chính">
+          <button id="rollButton" type="button" class="primary" aria-label="Tung xúc xắc" title="Tung xúc xắc (Space / R)" disabled>TUNG <span aria-hidden="true">↗</span></button>
+          <button id="resolveButton" type="button" class="outline" aria-label="Giải quyết kết quả xúc xắc" title="Giải quyết xúc xắc (Q / Enter)" disabled>CHỐT <span aria-hidden="true">›</span></button>
+          <button id="refreshMarketButton" type="button" class="outline" aria-label="Đổi chợ 2 Energy" title="Đổi chợ · 2 Energy" disabled>ĐỔI CHỢ <span aria-hidden="true">↻</span></button>
+          <label class="s7-end-energy" for="endEnergyChoice" hidden><input id="endEnergyChoice" type="checkbox" checked aria-label="Nhận một Energy khi kết lượt nếu chưa mua thẻ"><span>+1 ϟ</span></label>
+          <button id="endTurnButton" type="button" class="primary finish" aria-label="Kết lượt" title="Kết lượt (E)" disabled>KẾT LƯỢT <span aria-hidden="true">→</span></button>
+        </div>
+      </div>
+    </section>
+    <div id="discardBuyPanel" hidden><div id="discardMarket"></div></div>
+  </main>
+
+  <div class="loading" id="loading">
+    <span class="loading-mark" aria-hidden="true">怪</span>
+    <span id="loadingMessage">ĐANG DỰNG BÀN...</span>
+    <div id="loadingRecovery" class="loading-recovery" hidden>
+      <p>Không thể hoàn tất tải bàn 3D. Kiểm tra kết nối hoặc trình duyệt.</p>
+      <a href="index.html?figures=flat">NẠP BẢN HÌNH IN NHẸ</a>
+      <a href="../../s5/lab.html?catalog=expanded">MỞ BÀN CHƠI 2D</a>
+      <a href="../../../index.html">VỀ TRANG CHỦ</a>
+    </div>
+  </div>
+  <div id="notice" class="notice" hidden role="alert"></div>
+  <section id="runtimeAssetRecovery" class="runtime-asset-recovery" hidden role="alert">
+    <strong>KHÔNG TẢI ĐƯỢC BẢN ĐỒ 3D</strong>
+    <p>Hình bản đồ chưa được nạp sau khi kiểm tra kết nối. Ván đã được lưu nếu bộ nhớ trình duyệt khả dụng.</p>
+    <div><button id="retryBoardAsset" type="button">TẢI LẠI BÀN</button><a href="../../../index.html">VỀ TRANG CHỦ</a></div>
+  </section>
+  <section id="victoryOverlay" class="victory-overlay" hidden role="status"
+    aria-live="polite" aria-atomic="true" aria-label="Kết quả trận đấu">
+    <span class="victory-eyebrow">TRẬN ĐẤU KẾT THÚC</span>
+    <strong id="victoryName">CHIẾN THẮNG</strong>
+    <span id="victoryReason">KẾT QUẢ TRẬN ĐẤU</span>
+    <button id="victoryNewGame" type="button">VÁN MỚI</button>
+    <a id="victoryHomeLink" class="home-return-link" href="../../../index.html">VỀ TRANG CHỦ</a>
+  </section>
+
+  <dialog id="decisionDialog" class="decision-dialog choice-tray" aria-labelledby="decisionTitle" aria-modal="false">
+    <div class="dialog-header"><span id="decisionKind">HÀNH ĐỘNG CỦA THẺ</span><span id="decisionActor">—</span></div>
+    <h2 id="decisionTitle" tabindex="-1">CHỌN THẺ / PHẢN ỨNG</h2>
+    <p id="decisionDescription" class="decision-guide">Đọc toàn bộ hiệu ứng và lựa chọn trước khi xác nhận.</p>
+    <div id="decisionOptions" class="decision-options"></div>
+  </dialog>
+
+  <dialog id="rerollDialog" class="s7-list-dialog compact-dialog" aria-labelledby="rerollTitle">
+    <div class="large-head"><strong id="rerollTitle">TUNG LẠI ĐẶC BIỆT</strong><button id="closeReroll" type="button" aria-label="Đóng tung lại">×</button></div>
+    <div class="s7-dialog-body">
+      <label for="specialRerollCard">Kỹ năng</label>
+      <select id="specialRerollCard" aria-label="Kỹ năng reroll"></select>
+      <p class="s7-hint">Chọn xúc xắc. Shobijin buộc chọn toàn bộ Smash.</p>
+      <div id="specialRerollDice" class="s7-reroll-dice" role="group" aria-label="Tập xúc xắc tung lại"></div>
+      <button id="specialRerollSubmit" type="button" class="s7-primary">TUNG LẠI ĐÃ CHỌN</button>
+    </div>
+  </dialog>
+
+  <dialog id="evolutionDialog" class="s7-list-dialog drawer" aria-labelledby="evolutionTitle">
+    <div class="large-head"><strong id="evolutionTitle">THẺ EVOLUTION ĐANG GIỮ</strong><button id="closeEvolution" type="button" aria-label="Đóng Evolution">×</button></div>
+    <div id="evolutionActions" class="s7-card-list"></div>
+  </dialog>
+
+  <dialog id="discardBuyDialog" class="s7-list-dialog drawer" aria-labelledby="discardBuyTitle">
+    <div class="large-head"><strong id="discardBuyTitle">ALPHA · CHỒNG BỎ</strong><button id="closeDiscard" type="button" aria-label="Đóng Alpha Scavenger">×</button></div>
+    <div class="s7-dialog-body"><p class="s7-hint">Giảm 2 Energy khi mua thẻ Power từ chồng bỏ. Không mua Event.</p><div id="discardBuyList" class="s7-discard-list"></div></div>
+  </dialog>
+
+  <dialog id="cardDialog" class="card-dialog" aria-labelledby="bigCardName">
+    <div class="large-head"><strong id="bigCardName">THẺ BÀI</strong><button id="closeCard" type="button" aria-label="Đóng thẻ phóng to">×</button></div>
+    <div class="large-body">
+      <div id="cardZoomStage" class="card-zoom-stage" tabindex="0"
+        role="region" aria-label="Bản in đầy đủ; kéo để xem chi tiết, cuộn hoặc chụm để phóng to">
+        <img id="bigCardImage" alt="Bản in thẻ phóng to" draggable="false">
+      </div>
+      <div class="card-inspect-toolbar" role="toolbar" aria-label="Điều khiển phóng to thẻ">
+        <button id="cardZoomOut" type="button" aria-label="Thu nhỏ hình in">−</button>
+        <button id="cardZoomIn" type="button" aria-label="Phóng to hình in">+</button>
+        <button id="cardZoomFit" type="button" aria-label="Xem trọn bản in">⛶</button>
+        <span id="cardZoomLevel" aria-live="polite">100%</span>
+      </div>
+      <p id="bigCardDescription" class="s7-card-full-rule"></p>
+    </div>
+    <div class="large-footer">2026 PRINT SCAN · 4032PX DERIVED ON DEMAND</div>
+  </dialog>
+
+  <dialog id="ownedDialog" class="owned-dialog drawer" aria-labelledby="ownedTitle">
+    <div class="large-head"><strong id="ownedTitle">BỘ THẺ</strong><button id="closeOwned" type="button" aria-label="Đóng bộ thẻ">×</button></div>
+    <div class="s7-collection-controls">
+      <div class="s7-menu-tabs" role="tablist" aria-label="Loại bộ thẻ">
+        <button id="ownedViewButton" type="button" role="tab" aria-controls="ownedCardsList" aria-selected="true" aria-pressed="true">ĐÃ SỞ HỮU</button>
+        <button id="evolutionViewButton" type="button" role="tab" aria-controls="ownedCardsList" aria-selected="false" aria-pressed="false">EVOLUTION</button>
+        <button id="catalogViewButton" type="button" role="tab" aria-controls="ownedCardsList" aria-selected="false" aria-pressed="false">98 THẺ</button>
+      </div>
+      <div class="s7-search-row"><input id="cardSearch" type="search" aria-label="Tìm tên thẻ" placeholder="Tìm tên thẻ..." autocomplete="off"><button id="clearCardSearch" type="button" aria-label="Xóa tìm kiếm thẻ" title="Xóa tìm kiếm" hidden>×</button></div>
+      <span id="collectionSummary" class="s7-collection-summary" role="status" aria-live="polite">Bộ thẻ trong ván</span>
+    </div>
+    <div id="ownedCardsList" class="owned-list" role="tabpanel" aria-labelledby="ownedViewButton" tabindex="0"></div>
+  </dialog>
+
+  <dialog id="settingsDialog" class="drawer settings-drawer" aria-labelledby="settingsTitle">
+    <div class="large-head"><strong id="settingsTitle">CÀI ĐẶT / VÁN MỚI</strong><button id="closeSettings" type="button" aria-label="Đóng cài đặt">×</button></div>
+    <nav id="settingsTabs" class="s7-menu-tabs s7-settings-tabs" role="tablist" aria-label="Mục cài đặt">
+      <button id="settingsGameTab" type="button" role="tab" aria-controls="settingsMatchPanel" aria-selected="true" data-settings-page="match">VÁN CHƠI</button>
+      <button id="settingsRulesTab" type="button" role="tab" aria-controls="settingsRulesPanel" aria-selected="false" data-settings-page="rules">CÁCH CHƠI</button>
+      <button id="settingsKeysTab" type="button" role="tab" aria-controls="settingsKeysPanel" aria-selected="false" data-settings-page="keys">PHÍM TẮT</button>
+    </nav>
+    <div class="settings-body">
+      <section id="settingsMatchPanel" class="settings-tab-panel" role="tabpanel" aria-labelledby="settingsGameTab">
+      <p class="drawer-caption">BÀN CHƠI</p>
+      <div class="setting-line"><label for="playerCountSelect">Số Monster</label>
+        <select id="playerCountSelect" aria-label="Số người chơi cho ván mới">
+          <option value="2">2 người</option><option value="3" selected>3 người</option>
+          <option value="4">4 người</option><option value="5">5 người</option>
+          <option value="6">6 người</option>
+        </select></div>
+      <div class="setting-line"><label for="gameRulesSelect">Chế độ luật</label>
+        <select id="gameRulesSelect" aria-label="Chọn luật chơi cho ván mới">
+          <option value="house">Chơi nhanh · 12 HP</option>
+          <option value="official">Theo sách · 10 HP</option>
+        </select>
+      </div>
+      <div class="setting-line" id="twoPlayerTokyoRule" hidden>
+        <label for="twoPlayerTokyoSelect">Tokyo khi chơi 2 người</label>
+        <select id="twoPlayerTokyoSelect" aria-label="Chọn biến thể Tokyo cho hai người trong ván mới">
+          <option value="normal">Luật thường</option>
+          <option value="energy">Biến thể +1 Energy</option>
+        </select>
+      </div>
+      <div class="setting-line"><span>Âm thanh hiệu ứng</span>
+        <button id="soundToggle" type="button" class="s7-primary"
+          aria-pressed="false" aria-label="Bật hoặc tắt âm thanh trận đấu">ÂM THANH: TẮT</button>
+      </div>
+      <p class="fixed-mode" id="modeDescription">Luật nhà · 12 HP · Showa · chơi chung màn hình</p>
+      <p class="s7-hint">Chọn số Monster và chế độ luật cho ván mới. Âm thanh áp dụng ngay cho ván hiện tại.</p>
+      <button id="newGameButton" type="button" class="s7-primary new-game" aria-label="Bắt đầu ván mới">BẮT ĐẦU VÁN MỚI →</button>
+      <details class="session-save-settings" id="sessionSaveSettings">
+        <summary>QUẢN LÝ VÁN ĐANG CHƠI</summary>
+        <p id="saveStatus" role="status" aria-live="polite">Đang kiểm tra bộ nhớ cục bộ</p>
+        <div class="session-save-actions">
+          <button type="button" id="saveGameButton">LƯU NGAY</button>
+          <button type="button" id="exportGameButton">XUẤT JSON</button>
+          <button type="button" id="importGameButton">NHẬP JSON</button>
+          <button type="button" id="deleteGameButton">XÓA BẢN LƯU</button>
+        </div>
+        <input type="file" id="importGameInput" accept="application/json,.json" hidden aria-label="Chọn tệp bản lưu ván JSON">
+        <p class="s7-hint">Ván lưu tự động sau mỗi hành động hợp lệ trên trình duyệt này. Xuất JSON để giữ bản sao hoặc chuyển máy. Chỉ có một ván lưu hiện hành.</p>
+      </details>
+      <a id="returnHomeLink" class="home-return-link" href="../../../index.html">VỀ TRANG CHỦ</a>
+      <p class="s7-hint">Rời bàn không kết thúc ván. Khi lưu cục bộ khả dụng, trang chủ có nút tiếp tục ván.</p>
+      </section>
+      <section id="settingsRulesPanel" class="settings-tab-panel" role="tabpanel" aria-labelledby="settingsRulesTab" hidden>
+      <p class="drawer-caption">CÁCH CHƠI</p>
+      <p class="s7-hint">Người bắt đầu được xác định bằng tung 6 xúc xắc, ai có nhiều Smash nhất đi trước; hòa thì tung lại. Biến thể Energy trong Tokyo cho 2 người là tùy chọn của sách luật.</p>
+      <p class="s7-hint">Nhấn trực tiếp vào thẻ, Monster hoặc sách trên bàn để camera zoom cận. Nhấn H để đọc đủ 8 trang tiếng Việt hoặc tiếng Anh trong cùng cảnh 3D. <a href="?figures=flat" title="Sử dụng bản in không có độ dày">Bản in phẳng</a>.</p>
+      <p class="s7-hint" id="modeHint">Tự chia Evolution khởi đầu và tự xử lý các nhóm xúc xắc theo thứ tự 1 → 2 → 3 → Energy → Heart → Smash. Chỉ những hiệu ứng thẻ thực sự có nhiều cách xử lý mới xuất hiện ở thanh hành động.</p>
+      <ol class="s7-rule-steps">
+        <li><strong>TUNG</strong><span>Tung tối đa 3 lần. Nhấp xúc xắc hoặc phím số 1–8 để giữ mặt mong muốn.</span></li>
+        <li><strong>CHỐT</strong><span>Nhấn Chốt để xử lý xúc xắc. Số máu, điểm và Energy được cập nhật sau khi hiệu ứng hoàn tất.</span></li>
+        <li><strong>CHỌN</strong><span>Khi có phản ứng hoặc hai hiệu ứng chiến thuật, người có tên trên lựa chọn phải quyết định.</span></li>
+        <li><strong>MUA / KẾT</strong><span>Chọn thẻ vật lý để đọc và mua nếu đủ Energy; nhấn Kết lượt để chuyển Monster.</span></li>
+      </ol>
+      <p class="s7-hint">Thắng khi đạt 20 VP hoặc là Monster sống cuối cùng. ♥ hồi máu khi ở ngoài Tokyo. VP là điểm chiến thắng, không phải XP.</p>
+      <button id="readRulesOnTable" type="button" class="s7-primary" aria-label="Đọc sách hướng dẫn trên bàn 3D">ĐỌC SÁCH 3D · H</button>
+      </section>
+      <section id="settingsKeysPanel" class="settings-tab-panel" role="tabpanel" aria-labelledby="settingsKeysTab" hidden>
+      <p class="drawer-caption">PHÍM TẮT</p>
+      <dl class="shortcut-list">
+        <dt><kbd>Space</kbd> / <kbd>R</kbd></dt><dd>Tung / tung lại</dd>
+        <dt><kbd>1</kbd>–<kbd>8</kbd></dt><dd>Giữ / thả xúc xắc</dd>
+        <dt><kbd>Q</kbd> / <kbd>Enter</kbd></dt><dd>Chốt Roll</dd>
+        <dt><kbd>E</kbd></dt><dd>Kết lượt</dd>
+        <dt><kbd>M</kbd></dt><dd>Đưa camera tới chợ (1–3 chọn thẻ khi mua)</dd>
+        <dt><kbd>B</kbd> / <kbd>I</kbd></dt><dd>Mua / xem thẻ đã chọn</dd>
+        <dt><kbd>C</kbd> / <kbd>G</kbd></dt><dd>Bộ thẻ / Evolution</dd>
+        <dt><kbd>F</kbd></dt><dd>Lật mặt trước/sau thẻ vật lý đã chọn</dd>
+        <dt><kbd>H</kbd></dt><dd>Zoom vào trang đầu sách hướng dẫn ngay trên bàn 3D</dd>
+        <dt><kbd>V</kbd> / <kbd>T</kbd> / <kbd>0</kbd></dt><dd>Đổi góc kế tiếp / trở về toàn bàn</dd>
+        <dt><kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd></dt><dd>Di chuyển camera trong mọi pha (hoặc ↑↓←→)</dd>
+        <dt><kbd>Shift</kbd> + <kbd>WASD</kbd></dt><dd>Xoay và nghiêng camera (hoặc Shift + mũi tên)</dd>
+        <dt><kbd>Z</kbd> / <kbd>X</kbd></dt><dd>Thu nhỏ / phóng to (hoặc − / +)</dd>
+        <dt><kbd>L</kbd></dt><dd>Mở nhật ký lượt chơi</dd>
+        <dt><kbd>K</kbd> / <kbd>J</kbd></dt><dd>Dice Token / reroll đặc biệt</dd>
+        <dt><kbd>Esc</kbd> / <kbd>?</kbd></dt><dd>Đóng khung / trợ giúp</dd>
+      </dl>
+      <p class="s7-hint">Mũi tên hoặc WASD di chuyển camera ở mọi pha. Shift+WASD xoay, Z/X thu phóng. R tung, Q/Enter chốt, E kết lượt. Mở nút ✥ để hiện điều khiển cảm ứng; giữ nút để di chuyển liên tục. Kéo để xoay, chuột giữa/phải để pan, cuộn để zoom. Esc đóng bảng phụ; phản ứng chiến thuật vẫn phải do người chơi lựa chọn.</p>
+      </section>
+    </div>
+  </dialog>
+
+  <div class="fallback" id="fallback" hidden>WebGL không khả dụng. <a href="../../s5/lab.html?catalog=expanded">Mở phiên bản 2D.</a> <a href="../../../assets/rulebook-model/s7/vi/KOT-Godzilla_Rulebook_VI.pdf" target="_blank" rel="noopener noreferrer">Đọc sách hướng dẫn tiếng Việt (PDF).</a></div>
+  <noscript>Yêu cầu JavaScript để điều khiển game.</noscript>
+</body>
+</html>

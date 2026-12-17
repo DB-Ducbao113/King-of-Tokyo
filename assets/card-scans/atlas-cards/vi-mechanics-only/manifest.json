@@ -1,0 +1,6123 @@
+{
+  "version": "s7-vi-mechanics-v9-source-stock-translation-only",
+  "generator": "scripts/render_s7_vi_mechanics_only.py",
+  "count": 98,
+  "fidelity": "English source scan/title/art retained outside original rules. Evolution English ink restored from unprinted matching monster source-paper strips; longer VI copies fitted inside each original source rule field. No engine rule changes. Source art remains flattened/upscaled, not native 4K.",
+  "sourceNative4k": false,
+  "items": [
+    {
+      "id": "energy-alpha-scavenger",
+      "kind": "power",
+      "originalEnglishNameKept": true,
+      "originalKindLabelKept": true,
+      "originalIllustrationKept": true,
+      "originalBackgroundRepainted": false,
+      "onlyVietnameseMechanics": true,
+      "iconSources": "original-card-transparent-RGBA-cutouts",
+      "printedRuleTexts": [
+        "Khi giữ thẻ này, có thể mua các thẻ Power không thuộc loại Event từ chồng bài bỏ với mức giảm 2 Energy; thẻ loại Discard được mua sẽ trở về đáy bộ bài thay vì vào chồng bài bỏ."
+      ],
+      "native": [
+        736,
+        1030
+      ],
+      "size": [
+        2881,
+        4032
+      ],
+      "ruleSections": [
+        {
+          "lines": 4,
+          "fontPx": 109,
+          "icons": [
+            {
+              "type": "energy",
+              "rect": [
+                1025,
+                3547,
+                1117,
+                3669
+              ]
+            }
+          ],
+          "section": "full",
+          "box": [
+            317,
+            3194,
+            2564,
+            3883
+          ]
+        }
+      ],
+      "originalIconsRetainedInVietnameseRules": 1,
+      "backgroundPixelsChangedOutsideRules": 0,
+      "modifiedNativePixels": 46557,
+      "webp4k": "assets/card-scans/atlas-cards/vi-mechanics-only/4k/energy-alpha-scavenger.webp",
+      "webpPreview": "assets/card-scans/atlas-cards/vi-mechanics-only/preview/energy-alpha-scavenger.webp",
+      "webp4kSha256": "635833e114d38defd26e63801593465c07ef6cb86a2ce0a8cf911ac59987033e",
+      "sourceNative4k": false
+    },
+    {
+      "id": "energy-ambulance",
+      "kind": "power",
+      "originalEnglishNameKept": true,
+      "originalKindLabelKept": true,
+      "originalIllustrationKept": true,
+      "originalBackgroundRepainted": false,
+      "onlyVietnameseMechanics": true,
+      "iconSources": "original-card-transparent-RGBA-cutouts",
+      "printedRuleTexts": [
+        "Nhận 1 HP mỗi khi bạn mua thẻ Power, kể cả khi mua chính thẻ Xe cứu thương."
+      ],
+      "native": [
+        736,
+        1029
+      ],
+      "size": [
+        2884,
+        4032
+      ],
+      "ruleSections": [
+        {
+          "lines": 2,
+          "fontPx": 102,
+          "icons": [
+            {
+              "type": "heart",
+              "rect": [
+                925,
+                3581,
+                1030,
+                3695
+              ]
+            }
+          ],
+          "section": "full",
+          "box": [
+            521,
+            3538,
+            2375,
+            3891
+          ]
+        }
+      ],
+      "originalIconsRetainedInVietnameseRules": 1,
+      "backgroundPixelsChangedOutsideRules": 0,
+      "modifiedNativePixels": 17960,
+      "webp4k": "assets/card-scans/atlas-cards/vi-mechanics-only/4k/energy-ambulance.webp",
+      "webpPreview": "assets/card-scans/atlas-cards/vi-mechanics-only/preview/energy-ambulance.webp",
+      "webp4kSha256": "4d04390371e4d4aa6329104e68ef4b154b9329c6e93fe97c85710ab7c282f330",
+      "sourceNative4k": false
+    },
+    {
+      "id": "energy-and-action",
+      "kind": "power",
+      "originalEnglishNameKept": true,
+      "originalKindLabelKept": true,
+      "originalIllustrationKept": true,
+      "originalBackgroundRepainted": false,
+      "onlyVietnameseMechanics": true,
+      "iconSources": "original-card-transparent-RGBA-cutouts",
+      "printedRuleTexts": [
+        "Trước khi giải quyết Roll, bạn có thể bỏ thẻ Keep này; kết thúc lượt hiện tại mà không giải quyết Roll đó và lập tức thực hiện một lượt khác."
+      ],
+      "native": [
+        736,
+        1029
+      ],
+      "size": [
+        2884,
+        4032
+      ],
+      "ruleSections": [
+        {
+          "lines": 3,
+          "fontPx": 107,
+          "icons": [],
+          "section": "full",
+          "box": [
+            266,
+            3370,
+            2633,
+            3891
+          ]
+        }
+      ],
+      "originalIconsRetainedInVietnameseRules": 0,
+      "backgroundPixelsChangedOutsideRules": 0,
+      "modifiedNativePixels": 36966,
+      "webp4k": "assets/card-scans/atlas-cards/vi-mechanics-only/4k/energy-and-action.webp",
+      "webpPreview": "assets/card-scans/atlas-cards/vi-mechanics-only/preview/energy-and-action.webp",
+      "webp4kSha256": "b9ef167c4c01cca9a79b636a453ccf8994b75e02973a32623adc50b379b0cba4",
+      "sourceNative4k": false
+    },
+    {
+      "id": "energy-beak-and-talons",
+      "kind": "power",
+      "originalEnglishNameKept": true,
+      "originalKindLabelKept": true,
+      "originalIllustrationKept": true,
+      "originalBackgroundRepainted": false,
+      "onlyVietnameseMechanics": true,
+      "iconSources": "original-card-transparent-RGBA-cutouts",
+      "printedRuleTexts": [
+        "Cuối mỗi lượt của chủ thẻ, nhận 1 Dice Token."
+      ],
+      "native": [
+        736,
+        1029
+      ],
+      "size": [
+        2884,
+        4032
+      ],
+      "ruleSections": [
+        {
+          "lines": 2,
+          "fontPx": 114,
+          "icons": [
+            {
+              "type": "token",
+              "rect": [
+                1664,
+                3717,
+                1798,
+                3845
+              ]
+            }
+          ],
+          "section": "full",
+          "box": [
+            866,
+            3534,
+            2026,
+            3883
+          ]
+        }
+      ],
+      "originalIconsRetainedInVietnameseRules": 1,
+      "backgroundPixelsChangedOutsideRules": 0,
+      "modifiedNativePixels": 9513,
+      "webp4k": "assets/card-scans/atlas-cards/vi-mechanics-only/4k/energy-beak-and-talons.webp",
+      "webpPreview": "assets/card-scans/atlas-cards/vi-mechanics-only/preview/energy-beak-and-talons.webp",
+      "webp4kSha256": "335dac7a1efd187ea7f202966fcabc653d25ec8c4b32901752ccd3cf8cff5cd8",
+      "sourceNative4k": false
+    },
+    {
+      "id": "energy-chronocure",
+      "kind": "power",
+      "originalEnglishNameKept": true,
+      "originalKindLabelKept": true,
+      "originalIllustrationKept": true,
+      "originalBackgroundRepainted": false,
+      "onlyVietnameseMechanics": true,
+      "iconSources": "original-card-transparent-RGBA-cutouts",
+      "printedRuleTexts": [
+        "Nếu Roll cuối cùng có ít nhất 4 mặt Heart, bạn có thể thực hiện thêm 1 lượt ngay sau lượt hiện tại."
+      ],
+      "native": [
+        736,
+        1030
+      ],
+      "size": [
+        2881,
+        4032
+      ],
+      "ruleSections": [
+        {
+          "lines": 3,
+          "fontPx": 114,
+          "icons": [
+            {
+              "type": "heart",
+              "rect": [
+                728,
+                3472,
+                846,
+                3600
+              ]
+            }
+          ],
+          "section": "full",
+          "box": [
+            478,
+            3202,
+            2259,
+            3883
+          ]
+        }
+      ],
+      "originalIconsRetainedInVietnameseRules": 1,
+      "backgroundPixelsChangedOutsideRules": 0,
+      "modifiedNativePixels": 36566,
+      "webp4k": "assets/card-scans/atlas-cards/vi-mechanics-only/4k/energy-chronocure.webp",
+      "webpPreview": "assets/card-scans/atlas-cards/vi-mechanics-only/preview/energy-chronocure.webp",
+      "webp4kSha256": "b9ccdd5173b1898b9a1ce9e0c4fb73a50c68a2fd129b7d0ac0434f7035052054",
+      "sourceNative4k": false
+    },
+    {
+      "id": "energy-cross-attack-beam",
+      "kind": "power",
+      "originalEnglishNameKept": true,
+      "originalKindLabelKept": true,
+      "originalIllustrationKept": true,
+      "originalBackgroundRepainted": false,
+      "onlyVietnameseMechanics": true,
+      "iconSources": "original-card-transparent-RGBA-cutouts",
+      "printedRuleTexts": [
+        "Mỗi cặp Smash hiện có (kể cả Smash ảo) cho thêm 1 Smash."
+      ],
+      "native": [
+        736,
+        1029
+      ],
+      "size": [
+        2884,
+        4032
+      ],
+      "ruleSections": [
+        {
+          "lines": 1,
+          "fontPx": 104,
+          "icons": [
+            {
+              "type": "claw",
+              "rect": [
+                726,
+                3711,
+                846,
+                3827
+              ]
+            },
+            {
+              "type": "claw",
+              "rect": [
+                1553,
+                3711,
+                1673,
+                3827
+              ]
+            },
+            {
+              "type": "claw",
+              "rect": [
+                2427,
+                3711,
+                2547,
+                3827
+              ]
+            }
+          ],
+          "section": "full",
+          "box": [
+            313,
+            3679,
+            2594,
+            3871
+          ]
+        }
+      ],
+      "originalIconsRetainedInVietnameseRules": 3,
+      "backgroundPixelsChangedOutsideRules": 0,
+      "modifiedNativePixels": 13178,
+      "webp4k": "assets/card-scans/atlas-cards/vi-mechanics-only/4k/energy-cross-attack-beam.webp",
+      "webpPreview": "assets/card-scans/atlas-cards/vi-mechanics-only/preview/energy-cross-attack-beam.webp",
+      "webp4kSha256": "0fc94f6eac8880e25f33f660aeb2c005a6e060c3f7fd62e8116a42473e78d2f0",
+      "sourceNative4k": false
+    },
+    {
+      "id": "energy-easily-scared",
+      "kind": "power",
+      "originalEnglishNameKept": true,
+      "originalKindLabelKept": true,
+      "originalIllustrationKept": true,
+      "originalBackgroundRepainted": false,
+      "onlyVietnameseMechanics": true,
+      "iconSources": "original-card-transparent-RGBA-cutouts",
+      "printedRuleTexts": [
+        "Chọn một trong hai cách: mọi Monster khác mất 1 HP rồi lập tức chuyển thẻ này cho người chơi bên trái để tiếp tục giải quyết; hoặc kết thúc chuỗi bằng cách bỏ thẻ."
+      ],
+      "native": [
+        736,
+        1029
+      ],
+      "size": [
+        2884,
+        4032
+      ],
+      "ruleSections": [
+        {
+          "lines": 4,
+          "fontPx": 98,
+          "icons": [
+            {
+              "type": "heart",
+              "rect": [
+                859,
+                3411,
+                960,
+                3521
+              ]
+            }
+          ],
+          "section": "full",
+          "box": [
+            466,
+            3197,
+            2429,
+            3883
+          ]
+        }
+      ],
+      "originalIconsRetainedInVietnameseRules": 1,
+      "backgroundPixelsChangedOutsideRules": 0,
+      "modifiedNativePixels": 41000,
+      "webp4k": "assets/card-scans/atlas-cards/vi-mechanics-only/4k/energy-easily-scared.webp",
+      "webpPreview": "assets/card-scans/atlas-cards/vi-mechanics-only/preview/energy-easily-scared.webp",
+      "webp4kSha256": "969777315c56ad2239ea72c7a82e3293940779a053ec96a46a64684f1ea3f39d",
+      "sourceNative4k": false
+    },
+    {
+      "id": "energy-energy-pulse",
+      "kind": "power",
+      "originalEnglishNameKept": true,
+      "originalKindLabelKept": true,
+      "originalIllustrationKept": true,
+      "originalBackgroundRepainted": false,
+      "onlyVietnameseMechanics": true,
+      "iconSources": "original-card-transparent-RGBA-cutouts",
+      "printedRuleTexts": [
+        "Cuối lượt của bạn: còn ít nhất 24 Energy thì thắng. Trong Roll, có thể tính mặt 1 là Energy."
+      ],
+      "native": [
+        736,
+        1029
+      ],
+      "size": [
+        2884,
+        4032
+      ],
+      "ruleSections": [
+        {
+          "lines": 2,
+          "fontPx": 95,
+          "icons": [
+            {
+              "type": "energy",
+              "rect": [
+                2065,
+                3559,
+                2145,
+                3665
+              ]
+            },
+            {
+              "type": "die1",
+              "rect": [
+                2003,
+                3727,
+                2127,
+                3792
+              ]
+            },
+            {
+              "type": "energy",
+              "rect": [
+                2254,
+                3691,
+                2334,
+                3797
+              ]
+            }
+          ],
+          "section": "full",
+          "box": [
+            549,
+            3507,
+            2375,
+            3860
+          ]
+        }
+      ],
+      "originalIconsRetainedInVietnameseRules": 3,
+      "backgroundPixelsChangedOutsideRules": 0,
+      "modifiedNativePixels": 17981,
+      "webp4k": "assets/card-scans/atlas-cards/vi-mechanics-only/4k/energy-energy-pulse.webp",
+      "webpPreview": "assets/card-scans/atlas-cards/vi-mechanics-only/preview/energy-energy-pulse.webp",
+      "webp4kSha256": "ea6f5e9f2204ef58d8b99cd693cbcf9d9bc65b2c9cc445ef343353670306acee",
+      "sourceNative4k": false
+    },
+    {
+      "id": "energy-film-crew",
+      "kind": "power",
+      "originalEnglishNameKept": true,
+      "originalKindLabelKept": true,
+      "originalIllustrationKept": true,
+      "originalBackgroundRepainted": false,
+      "onlyVietnameseMechanics": true,
+      "iconSources": "original-card-transparent-RGBA-cutouts",
+      "printedRuleTexts": [
+        "Nhận 1 VP vào đầu mỗi lượt của chủ thẻ."
+      ],
+      "native": [
+        736,
+        1029
+      ],
+      "size": [
+        2884,
+        4032
+      ],
+      "ruleSections": [
+        {
+          "lines": 2,
+          "fontPx": 114,
+          "icons": [
+            {
+              "type": "vp",
+              "rect": [
+                1371,
+                3568,
+                1499,
+                3696
+              ]
+            }
+          ],
+          "section": "full",
+          "box": [
+            901,
+            3542,
+            2006,
+            3895
+          ]
+        }
+      ],
+      "originalIconsRetainedInVietnameseRules": 1,
+      "backgroundPixelsChangedOutsideRules": 0,
+      "modifiedNativePixels": 9136,
+      "webp4k": "assets/card-scans/atlas-cards/vi-mechanics-only/4k/energy-film-crew.webp",
+      "webpPreview": "assets/card-scans/atlas-cards/vi-mechanics-only/preview/energy-film-crew.webp",
+      "webp4kSha256": "f410bd0f06230e5eb35ce5b59f7197f10678c23aeac12494f8d330310b10dec8",
+      "sourceNative4k": false
+    },
+    {
+      "id": "energy-giant-brain",
+      "kind": "power",
+      "originalEnglishNameKept": true,
+      "originalKindLabelKept": true,
+      "originalIllustrationKept": true,
+      "originalBackgroundRepainted": false,
+      "onlyVietnameseMechanics": true,
+      "iconSources": "original-card-transparent-RGBA-cutouts",
+      "printedRuleTexts": [
+        "Mỗi lượt, bạn được đổ lại xúc xắc thêm 1 lần."
+      ],
+      "native": [
+        736,
+        1029
+      ],
+      "size": [
+        2884,
+        4032
+      ],
+      "ruleSections": [
+        {
+          "lines": 1,
+          "fontPx": 90,
+          "icons": [],
+          "section": "full",
+          "box": [
+            533,
+            3687,
+            2375,
+            3875
+          ]
+        }
+      ],
+      "originalIconsRetainedInVietnameseRules": 0,
+      "backgroundPixelsChangedOutsideRules": 0,
+      "modifiedNativePixels": 8807,
+      "webp4k": "assets/card-scans/atlas-cards/vi-mechanics-only/4k/energy-giant-brain.webp",
+      "webpPreview": "assets/card-scans/atlas-cards/vi-mechanics-only/preview/energy-giant-brain.webp",
+      "webp4kSha256": "c690fec3563b1dbdc52342ea9ad9a1ce89fc2f99ff7ef4b2ec4ad7887f0d8c09",
+      "sourceNative4k": false
+    },
+    {
+      "id": "energy-gravity-beams",
+      "kind": "power",
+      "originalEnglishNameKept": true,
+      "originalKindLabelKept": true,
+      "originalIllustrationKept": true,
+      "originalBackgroundRepainted": false,
+      "onlyVietnameseMechanics": true,
+      "iconSources": "original-card-transparent-RGBA-cutouts",
+      "printedRuleTexts": [
+        "Smash của bạn tấn công mọi Monster khác, dù bạn ở Tokyo hay không."
+      ],
+      "native": [
+        736,
+        1029
+      ],
+      "size": [
+        2884,
+        4032
+      ],
+      "ruleSections": [
+        {
+          "lines": 2,
+          "fontPx": 114,
+          "icons": [
+            {
+              "type": "claw",
+              "rect": [
+                601,
+                3515,
+                732,
+                3643
+              ]
+            }
+          ],
+          "section": "full",
+          "box": [
+            482,
+            3491,
+            2414,
+            3840
+          ]
+        }
+      ],
+      "originalIconsRetainedInVietnameseRules": 1,
+      "backgroundPixelsChangedOutsideRules": 0,
+      "modifiedNativePixels": 19176,
+      "webp4k": "assets/card-scans/atlas-cards/vi-mechanics-only/4k/energy-gravity-beams.webp",
+      "webpPreview": "assets/card-scans/atlas-cards/vi-mechanics-only/preview/energy-gravity-beams.webp",
+      "webp4kSha256": "b1396cea9eee7859dec5e809b3c130de7d285c0459447263afae8f490b245c47",
+      "sourceNative4k": false
+    },
+    {
+      "id": "energy-heat-ray",
+      "kind": "power",
+      "originalEnglishNameKept": true,
+      "originalKindLabelKept": true,
+      "originalIllustrationKept": true,
+      "originalBackgroundRepainted": false,
+      "onlyVietnameseMechanics": true,
+      "iconSources": "original-card-transparent-RGBA-cutouts",
+      "printedRuleTexts": [
+        "Trước khi giải quyết xúc xắc, nếu Roll có ít nhất 3 mặt 2 thì thêm 2 Smash."
+      ],
+      "native": [
+        736,
+        1030
+      ],
+      "size": [
+        2881,
+        4032
+      ],
+      "ruleSections": [
+        {
+          "lines": 2,
+          "fontPx": 114,
+          "icons": [
+            {
+              "type": "die2",
+              "rect": [
+                1018,
+                3753,
+                1166,
+                3847
+              ]
+            },
+            {
+              "type": "claw",
+              "rect": [
+                1737,
+                3723,
+                1868,
+                3851
+              ]
+            }
+          ],
+          "section": "full",
+          "box": [
+            47,
+            3543,
+            2650,
+            3887
+          ]
+        }
+      ],
+      "originalIconsRetainedInVietnameseRules": 2,
+      "backgroundPixelsChangedOutsideRules": 0,
+      "modifiedNativePixels": 31513,
+      "webp4k": "assets/card-scans/atlas-cards/vi-mechanics-only/4k/energy-heat-ray.webp",
+      "webpPreview": "assets/card-scans/atlas-cards/vi-mechanics-only/preview/energy-heat-ray.webp",
+      "webp4kSha256": "c883f71d5d10bfdce2efc7ec37c59f93e767bcaae13c23104035eb01a4b8e4c3",
+      "sourceNative4k": false
+    },
+    {
+      "id": "energy-hedrium-attack",
+      "kind": "power",
+      "originalEnglishNameKept": true,
+      "originalKindLabelKept": true,
+      "originalIllustrationKept": true,
+      "originalBackgroundRepainted": false,
+      "onlyVietnameseMechanics": true,
+      "iconSources": "original-card-transparent-RGBA-cutouts",
+      "printedRuleTexts": [
+        "Nếu Roll vật lý có đủ mặt 1, 2, 3, Heart, Smash, Energy: nhận 4 VP, 4 HP, 4 Energy; Monster khác mất 4 HP."
+      ],
+      "native": [
+        736,
+        1029
+      ],
+      "size": [
+        2884,
+        4032
+      ],
+      "ruleSections": [
+        {
+          "lines": 3,
+          "fontPx": 114,
+          "icons": [
+            {
+              "type": "die1",
+              "rect": [
+                1935,
+                3370,
+                2083,
+                3448
+              ]
+            },
+            {
+              "type": "heart",
+              "rect": [
+                780,
+                3485,
+                898,
+                3613
+              ]
+            },
+            {
+              "type": "claw",
+              "rect": [
+                962,
+                3485,
+                1093,
+                3613
+              ]
+            },
+            {
+              "type": "energy",
+              "rect": [
+                1157,
+                3485,
+                1253,
+                3613
+              ]
+            },
+            {
+              "type": "vp",
+              "rect": [
+                1695,
+                3485,
+                1823,
+                3613
+              ]
+            },
+            {
+              "type": "heart",
+              "rect": [
+                1982,
+                3485,
+                2100,
+                3613
+              ]
+            },
+            {
+              "type": "energy",
+              "rect": [
+                769,
+                3644,
+                865,
+                3772
+              ]
+            },
+            {
+              "type": "heart",
+              "rect": [
+                1962,
+                3644,
+                2080,
+                3772
+              ]
+            }
+          ],
+          "section": "full",
+          "box": [
+            627,
+            3217,
+            2253,
+            3895
+          ]
+        }
+      ],
+      "originalIconsRetainedInVietnameseRules": 8,
+      "backgroundPixelsChangedOutsideRules": 0,
+      "modifiedNativePixels": 38279,
+      "webp4k": "assets/card-scans/atlas-cards/vi-mechanics-only/4k/energy-hedrium-attack.webp",
+      "webpPreview": "assets/card-scans/atlas-cards/vi-mechanics-only/preview/energy-hedrium-attack.webp",
+      "webp4kSha256": "490c57cac3c52f726b3a59baa9ff36d4d95ddb27d81709b314b068a3e023321b",
+      "sourceNative4k": false
+    },
+    {
+      "id": "energy-magnetic-field",
+      "kind": "power",
+      "originalEnglishNameKept": true,
+      "originalKindLabelKept": true,
+      "originalIllustrationKept": true,
+      "originalBackgroundRepainted": false,
+      "onlyVietnameseMechanics": true,
+      "iconSources": "original-card-transparent-RGBA-cutouts",
+      "printedRuleTexts": [
+        "Nếu Roll có ít nhất 4 mặt giống nhau, lấy 1 VP từ mỗi Monster khác có VP bằng mức cao nhất trong ván."
+      ],
+      "native": [
+        736,
+        1029
+      ],
+      "size": [
+        2884,
+        4032
+      ],
+      "ruleSections": [
+        {
+          "lines": 3,
+          "fontPx": 114,
+          "icons": [
+            {
+              "type": "vp",
+              "rect": [
+                1140,
+                3540,
+                1268,
+                3668
+              ]
+            },
+            {
+              "type": "vp",
+              "rect": [
+                683,
+                3698,
+                811,
+                3826
+              ]
+            }
+          ],
+          "section": "full",
+          "box": [
+            517,
+            3354,
+            2375,
+            3867
+          ]
+        }
+      ],
+      "originalIconsRetainedInVietnameseRules": 2,
+      "backgroundPixelsChangedOutsideRules": 0,
+      "modifiedNativePixels": 26548,
+      "webp4k": "assets/card-scans/atlas-cards/vi-mechanics-only/4k/energy-magnetic-field.webp",
+      "webpPreview": "assets/card-scans/atlas-cards/vi-mechanics-only/preview/energy-magnetic-field.webp",
+      "webp4kSha256": "8994fab78266818fa59914369f513cf58f41812cd82b76bd633a3a6f85620eae",
+      "sourceNative4k": false
+    },
+    {
+      "id": "energy-mechanical-armageddon",
+      "kind": "power",
+      "originalEnglishNameKept": true,
+      "originalKindLabelKept": true,
+      "originalIllustrationKept": true,
+      "originalBackgroundRepainted": false,
+      "onlyVietnameseMechanics": true,
+      "iconSources": "original-card-transparent-RGBA-cutouts",
+      "printedRuleTexts": [
+        "Monster khác khóa Roll không có Smash: Monster đó mất 2 HP."
+      ],
+      "native": [
+        736,
+        1030
+      ],
+      "size": [
+        2881,
+        4032
+      ],
+      "ruleSections": [
+        {
+          "lines": 2,
+          "fontPx": 114,
+          "icons": [
+            {
+              "type": "claw",
+              "rect": [
+                818,
+                3717,
+                949,
+                3845
+              ]
+            },
+            {
+              "type": "heart",
+              "rect": [
+                1933,
+                3717,
+                2051,
+                3845
+              ]
+            }
+          ],
+          "section": "full",
+          "box": [
+            572,
+            3535,
+            2329,
+            3883
+          ]
+        }
+      ],
+      "originalIconsRetainedInVietnameseRules": 2,
+      "backgroundPixelsChangedOutsideRules": 0,
+      "modifiedNativePixels": 17458,
+      "webp4k": "assets/card-scans/atlas-cards/vi-mechanics-only/4k/energy-mechanical-armageddon.webp",
+      "webpPreview": "assets/card-scans/atlas-cards/vi-mechanics-only/preview/energy-mechanical-armageddon.webp",
+      "webp4kSha256": "a5aa4c667ae12445f47877a49866f8a94a0f53e48b95b48483968d6818dd0819",
+      "sourceNative4k": false
+    },
+    {
+      "id": "energy-metamorphosis",
+      "kind": "power",
+      "originalEnglishNameKept": true,
+      "originalKindLabelKept": true,
+      "originalIllustrationKept": true,
+      "originalBackgroundRepainted": false,
+      "onlyVietnameseMechanics": true,
+      "iconSources": "original-card-transparent-RGBA-cutouts",
+      "printedRuleTexts": [
+        "Khi rời Tokyo sau khi bị Smash, bạn có thể đổi thẻ Power loại Keep này lấy một thẻ Power do bạn chọn từ các thẻ của Monster đã tấn công."
+      ],
+      "native": [
+        736,
+        1029
+      ],
+      "size": [
+        2884,
+        4032
+      ],
+      "ruleSections": [
+        {
+          "lines": 3,
+          "fontPx": 110,
+          "icons": [
+            {
+              "type": "claw",
+              "rect": [
+                1497,
+                3400,
+                1623,
+                3523
+              ]
+            }
+          ],
+          "section": "full",
+          "box": [
+            278,
+            3362,
+            2602,
+            3879
+          ]
+        }
+      ],
+      "originalIconsRetainedInVietnameseRules": 1,
+      "backgroundPixelsChangedOutsideRules": 0,
+      "modifiedNativePixels": 33599,
+      "webp4k": "assets/card-scans/atlas-cards/vi-mechanics-only/4k/energy-metamorphosis.webp",
+      "webpPreview": "assets/card-scans/atlas-cards/vi-mechanics-only/preview/energy-metamorphosis.webp",
+      "webp4kSha256": "ad10da6367a4dc643f23c888b85a9f47585262e2d2e0586184b1eaee9d492913",
+      "sourceNative4k": false
+    },
+    {
+      "id": "energy-monstrous-nuance",
+      "kind": "power",
+      "originalEnglishNameKept": true,
+      "originalKindLabelKept": true,
+      "originalIllustrationKept": true,
+      "originalBackgroundRepainted": false,
+      "onlyVietnameseMechanics": true,
+      "iconSources": "original-card-transparent-RGBA-cutouts",
+      "printedRuleTexts": [
+        "Nhận 1 VP cho mỗi mặt 1 trong Roll của chủ thẻ."
+      ],
+      "native": [
+        736,
+        1029
+      ],
+      "size": [
+        2884,
+        4032
+      ],
+      "ruleSections": [
+        {
+          "lines": 2,
+          "fontPx": 114,
+          "icons": [
+            {
+              "type": "vp",
+              "rect": [
+                1027,
+                3533,
+                1155,
+                3661
+              ]
+            },
+            {
+              "type": "die1",
+              "rect": [
+                1839,
+                3577,
+                1987,
+                3655
+              ]
+            }
+          ],
+          "section": "full",
+          "box": [
+            509,
+            3503,
+            2398,
+            3864
+          ]
+        }
+      ],
+      "originalIconsRetainedInVietnameseRules": 2,
+      "backgroundPixelsChangedOutsideRules": 0,
+      "modifiedNativePixels": 22133,
+      "webp4k": "assets/card-scans/atlas-cards/vi-mechanics-only/4k/energy-monstrous-nuance.webp",
+      "webpPreview": "assets/card-scans/atlas-cards/vi-mechanics-only/preview/energy-monstrous-nuance.webp",
+      "webp4kSha256": "344d646bc60135115c0e416a580c12a7ebbf3ee643b782d03b18192f6a7c71b7",
+      "sourceNative4k": false
+    },
+    {
+      "id": "energy-neo-barrier",
+      "kind": "power",
+      "originalEnglishNameKept": true,
+      "originalKindLabelKept": true,
+      "originalIllustrationKept": true,
+      "originalBackgroundRepainted": false,
+      "onlyVietnameseMechanics": true,
+      "iconSources": "original-card-transparent-RGBA-cutouts",
+      "printedRuleTexts": [
+        "Mua: +1 VP, +2 HP, +2 Energy."
+      ],
+      "native": [
+        736,
+        1029
+      ],
+      "size": [
+        2884,
+        4032
+      ],
+      "ruleSections": [
+        {
+          "lines": 1,
+          "fontPx": 81,
+          "icons": [
+            {
+              "type": "vp",
+              "rect": [
+                1317,
+                3737,
+                1408,
+                3828
+              ]
+            },
+            {
+              "type": "heart",
+              "rect": [
+                1568,
+                3737,
+                1652,
+                3828
+              ]
+            },
+            {
+              "type": "energy",
+              "rect": [
+                1812,
+                3737,
+                1880,
+                3828
+              ]
+            }
+          ],
+          "section": "full",
+          "box": [
+            995,
+            3691,
+            1908,
+            3883
+          ]
+        }
+      ],
+      "originalIconsRetainedInVietnameseRules": 3,
+      "backgroundPixelsChangedOutsideRules": 0,
+      "modifiedNativePixels": 4392,
+      "webp4k": "assets/card-scans/atlas-cards/vi-mechanics-only/4k/energy-neo-barrier.webp",
+      "webpPreview": "assets/card-scans/atlas-cards/vi-mechanics-only/preview/energy-neo-barrier.webp",
+      "webp4kSha256": "56c82f1a6e0f3b55f385dbd475a453cda89d788d2808c150784a19c1d72d9df3",
+      "sourceNative4k": false
+    },
+    {
+      "id": "energy-omega-power-plant",
+      "kind": "power",
+      "originalEnglishNameKept": true,
+      "originalKindLabelKept": true,
+      "originalIllustrationKept": true,
+      "originalBackgroundRepainted": false,
+      "onlyVietnameseMechanics": true,
+      "iconSources": "original-card-transparent-RGBA-cutouts",
+      "printedRuleTexts": [
+        "Mỗi xúc xắc Energy được đổ lại cho bạn 1 Energy."
+      ],
+      "native": [
+        736,
+        1029
+      ],
+      "size": [
+        2884,
+        4032
+      ],
+      "ruleSections": [
+        {
+          "lines": 1,
+          "fontPx": 105,
+          "icons": [
+            {
+              "type": "energy",
+              "rect": [
+                1095,
+                3697,
+                1183,
+                3815
+              ]
+            },
+            {
+              "type": "energy",
+              "rect": [
+                2260,
+                3697,
+                2348,
+                3815
+              ]
+            }
+          ],
+          "section": "full",
+          "box": [
+            490,
+            3668,
+            2398,
+            3856
+          ]
+        }
+      ],
+      "originalIconsRetainedInVietnameseRules": 2,
+      "backgroundPixelsChangedOutsideRules": 0,
+      "modifiedNativePixels": 10542,
+      "webp4k": "assets/card-scans/atlas-cards/vi-mechanics-only/4k/energy-omega-power-plant.webp",
+      "webpPreview": "assets/card-scans/atlas-cards/vi-mechanics-only/preview/energy-omega-power-plant.webp",
+      "webp4kSha256": "9f0933bfdc3c4bc066ed82bbe380952cb8ccb7d7052efa96348fe9ee68ba7185",
+      "sourceNative4k": false
+    },
+    {
+      "id": "energy-omega-whip",
+      "kind": "power",
+      "originalEnglishNameKept": true,
+      "originalKindLabelKept": true,
+      "originalIllustrationKept": true,
+      "originalBackgroundRepainted": false,
+      "onlyVietnameseMechanics": true,
+      "iconSources": "original-card-transparent-RGBA-cutouts",
+      "printedRuleTexts": [
+        "Mỗi Smash bạn đã đổ lại trong lượt cho thêm 1 Smash vào Roll."
+      ],
+      "native": [
+        736,
+        1029
+      ],
+      "size": [
+        2884,
+        4032
+      ],
+      "ruleSections": [
+        {
+          "lines": 2,
+          "fontPx": 114,
+          "icons": [
+            {
+              "type": "claw",
+              "rect": [
+                790,
+                3558,
+                921,
+                3686
+              ]
+            },
+            {
+              "type": "claw",
+              "rect": [
+                1349,
+                3717,
+                1480,
+                3845
+              ]
+            }
+          ],
+          "section": "full",
+          "box": [
+            505,
+            3534,
+            2418,
+            3883
+          ]
+        }
+      ],
+      "originalIconsRetainedInVietnameseRules": 2,
+      "backgroundPixelsChangedOutsideRules": 0,
+      "modifiedNativePixels": 17489,
+      "webp4k": "assets/card-scans/atlas-cards/vi-mechanics-only/4k/energy-omega-whip.webp",
+      "webpPreview": "assets/card-scans/atlas-cards/vi-mechanics-only/preview/energy-omega-whip.webp",
+      "webp4kSha256": "78c23ac8388d2a860afbf3892b516368965eb6a35023535e2e28a28bb3bbbbaf",
+      "sourceNative4k": false
+    },
+    {
+      "id": "energy-out-of-reach",
+      "kind": "power",
+      "originalEnglishNameKept": true,
+      "originalKindLabelKept": true,
+      "originalIllustrationKept": true,
+      "originalBackgroundRepainted": false,
+      "onlyVietnameseMechanics": true,
+      "iconSources": "original-card-transparent-RGBA-cutouts",
+      "printedRuleTexts": [
+        "Khi tấn công bạn bằng Smash, đối thủ phải bỏ 1 xúc xắc chưa giải; nếu không, chỉ bạn không mất HP từ Smash đó."
+      ],
+      "native": [
+        736,
+        1029
+      ],
+      "size": [
+        2884,
+        4032
+      ],
+      "ruleSections": [
+        {
+          "lines": 3,
+          "fontPx": 99,
+          "icons": [
+            {
+              "type": "claw",
+              "rect": [
+                1722,
+                3423,
+                1836,
+                3534
+              ]
+            },
+            {
+              "type": "heart",
+              "rect": [
+                1763,
+                3699,
+                1865,
+                3810
+              ]
+            },
+            {
+              "type": "claw",
+              "rect": [
+                2014,
+                3699,
+                2128,
+                3810
+              ]
+            }
+          ],
+          "section": "full",
+          "box": [
+            588,
+            3362,
+            2304,
+            3883
+          ]
+        }
+      ],
+      "originalIconsRetainedInVietnameseRules": 3,
+      "backgroundPixelsChangedOutsideRules": 0,
+      "modifiedNativePixels": 27109,
+      "webp4k": "assets/card-scans/atlas-cards/vi-mechanics-only/4k/energy-out-of-reach.webp",
+      "webpPreview": "assets/card-scans/atlas-cards/vi-mechanics-only/preview/energy-out-of-reach.webp",
+      "webp4kSha256": "6c95adb7f4de1599badf9a23e071a780a3f04f2075e93d173a73069e77f9390f",
+      "sourceNative4k": false
+    },
+    {
+      "id": "energy-pep-song",
+      "kind": "power",
+      "originalEnglishNameKept": true,
+      "originalKindLabelKept": true,
+      "originalIllustrationKept": true,
+      "originalBackgroundRepainted": false,
+      "onlyVietnameseMechanics": true,
+      "iconSources": "original-card-transparent-RGBA-cutouts",
+      "printedRuleTexts": [
+        "Chủ thẻ luôn có thể đổ lại bất kỳ xúc xắc nào đang hiện mặt Smash."
+      ],
+      "native": [
+        736,
+        1029
+      ],
+      "size": [
+        2884,
+        4032
+      ],
+      "ruleSections": [
+        {
+          "lines": 3,
+          "fontPx": 108,
+          "icons": [
+            {
+              "type": "claw",
+              "rect": [
+                1587,
+                3817,
+                1711,
+                3938
+              ]
+            }
+          ],
+          "section": "full",
+          "box": [
+            752,
+            3499,
+            2132,
+            3969
+          ]
+        }
+      ],
+      "originalIconsRetainedInVietnameseRules": 1,
+      "backgroundPixelsChangedOutsideRules": 0,
+      "modifiedNativePixels": 19832,
+      "webp4k": "assets/card-scans/atlas-cards/vi-mechanics-only/4k/energy-pep-song.webp",
+      "webpPreview": "assets/card-scans/atlas-cards/vi-mechanics-only/preview/energy-pep-song.webp",
+      "webp4kSha256": "0bc86f3429df5bc06dd67012e4d5f23acac5c515eabbe430f85423638020b7a0",
+      "sourceNative4k": false
+    },
+    {
+      "id": "energy-predatory-nature",
+      "kind": "power",
+      "originalEnglishNameKept": true,
+      "originalKindLabelKept": true,
+      "originalIllustrationKept": true,
+      "originalBackgroundRepainted": false,
+      "onlyVietnameseMechanics": true,
+      "iconSources": "original-card-transparent-RGBA-cutouts",
+      "printedRuleTexts": [
+        "Mỗi mặt 1 trong Roll cho thêm 1 Smash."
+      ],
+      "native": [
+        736,
+        1029
+      ],
+      "size": [
+        2884,
+        4032
+      ],
+      "ruleSections": [
+        {
+          "lines": 1,
+          "fontPx": 114,
+          "icons": [
+            {
+              "type": "die1",
+              "rect": [
+                937,
+                3742,
+                1085,
+                3820
+              ]
+            },
+            {
+              "type": "claw",
+              "rect": [
+                2229,
+                3699,
+                2360,
+                3827
+              ]
+            }
+          ],
+          "section": "full",
+          "box": [
+            349,
+            3675,
+            2543,
+            3864
+          ]
+        }
+      ],
+      "originalIconsRetainedInVietnameseRules": 2,
+      "backgroundPixelsChangedOutsideRules": 0,
+      "modifiedNativePixels": 12648,
+      "webp4k": "assets/card-scans/atlas-cards/vi-mechanics-only/4k/energy-predatory-nature.webp",
+      "webpPreview": "assets/card-scans/atlas-cards/vi-mechanics-only/preview/energy-predatory-nature.webp",
+      "webp4kSha256": "57e789142a2cdbf911b7020e4a8b958dcb3283a5929bee5d44cb517313d75bd9",
+      "sourceNative4k": false
+    },
+    {
+      "id": "energy-primal-roar",
+      "kind": "power",
+      "originalEnglishNameKept": true,
+      "originalKindLabelKept": true,
+      "originalIllustrationKept": true,
+      "originalBackgroundRepainted": false,
+      "onlyVietnameseMechanics": true,
+      "iconSources": "original-card-transparent-RGBA-cutouts",
+      "printedRuleTexts": [
+        "Với mỗi lần đổ lại bạn không dùng trong lượt, mỗi Monster khác mất 1 Energy."
+      ],
+      "native": [
+        736,
+        1030
+      ],
+      "size": [
+        2881,
+        4032
+      ],
+      "ruleSections": [
+        {
+          "lines": 3,
+          "fontPx": 114,
+          "icons": [
+            {
+              "type": "energy",
+              "rect": [
+                1899,
+                3713,
+                1995,
+                3841
+              ]
+            }
+          ],
+          "section": "full",
+          "box": [
+            709,
+            3367,
+            2184,
+            3883
+          ]
+        }
+      ],
+      "originalIconsRetainedInVietnameseRules": 1,
+      "backgroundPixelsChangedOutsideRules": 0,
+      "modifiedNativePixels": 19966,
+      "webp4k": "assets/card-scans/atlas-cards/vi-mechanics-only/4k/energy-primal-roar.webp",
+      "webpPreview": "assets/card-scans/atlas-cards/vi-mechanics-only/preview/energy-primal-roar.webp",
+      "webp4kSha256": "e5fc82531a8975dc846eb16351a1c676a30ec42e32d40b5a3ceeb2f6f4fe2140",
+      "sourceNative4k": false
+    },
+    {
+      "id": "energy-protective-barrier",
+      "kind": "power",
+      "originalEnglishNameKept": true,
+      "originalKindLabelKept": true,
+      "originalIllustrationKept": true,
+      "originalBackgroundRepainted": false,
+      "onlyVietnameseMechanics": true,
+      "iconSources": "original-card-transparent-RGBA-cutouts",
+      "printedRuleTexts": [
+        "Chủ thẻ có thể dùng các mặt Heart như mặt Smash hoặc dùng các mặt Smash như mặt Heart."
+      ],
+      "native": [
+        736,
+        1029
+      ],
+      "size": [
+        2884,
+        4032
+      ],
+      "ruleSections": [
+        {
+          "lines": 3,
+          "fontPx": 108,
+          "icons": [
+            {
+              "type": "heart",
+              "rect": [
+                836,
+                3632,
+                947,
+                3753
+              ]
+            },
+            {
+              "type": "claw",
+              "rect": [
+                1410,
+                3632,
+                1534,
+                3753
+              ]
+            },
+            {
+              "type": "claw",
+              "rect": [
+                1292,
+                3782,
+                1416,
+                3903
+              ]
+            },
+            {
+              "type": "heart",
+              "rect": [
+                1879,
+                3782,
+                1990,
+                3903
+              ]
+            }
+          ],
+          "section": "full",
+          "box": [
+            741,
+            3460,
+            2163,
+            3938
+          ]
+        }
+      ],
+      "originalIconsRetainedInVietnameseRules": 4,
+      "backgroundPixelsChangedOutsideRules": 0,
+      "modifiedNativePixels": 17311,
+      "webp4k": "assets/card-scans/atlas-cards/vi-mechanics-only/4k/energy-protective-barrier.webp",
+      "webpPreview": "assets/card-scans/atlas-cards/vi-mechanics-only/preview/energy-protective-barrier.webp",
+      "webp4kSha256": "4afc60aaf8a63d29779fc5453b4f42e8306c8f94b05bdaae671b6f58b810a711",
+      "sourceNative4k": false
+    },
+    {
+      "id": "energy-quantum-teleporter",
+      "kind": "power",
+      "originalEnglishNameKept": true,
+      "originalKindLabelKept": true,
+      "originalIllustrationKept": true,
+      "originalBackgroundRepainted": false,
+      "onlyVietnameseMechanics": true,
+      "iconSources": "original-card-transparent-RGBA-cutouts",
+      "printedRuleTexts": [
+        "Cuối lượt, bạn có thể tích trữ lượng Energy tùy ý trên thẻ này. Tiêu 1 Energy đã tích trữ để ngăn mất 1 HP; bỏ toàn bộ Energy còn tích trữ vào đầu lượt tiếp theo của bạn."
+      ],
+      "native": [
+        736,
+        1030
+      ],
+      "size": [
+        2881,
+        4032
+      ],
+      "ruleSections": [
+        {
+          "lines": 4,
+          "fontPx": 114,
+          "icons": [
+            {
+              "type": "energy",
+              "rect": [
+                2185,
+                3201,
+                2281,
+                3329
+              ]
+            },
+            {
+              "type": "energy",
+              "rect": [
+                1168,
+                3359,
+                1264,
+                3487
+              ]
+            },
+            {
+              "type": "heart",
+              "rect": [
+                2606,
+                3359,
+                2724,
+                3487
+              ]
+            },
+            {
+              "type": "energy",
+              "rect": [
+                930,
+                3518,
+                1026,
+                3646
+              ]
+            }
+          ],
+          "section": "full",
+          "box": [
+            309,
+            3038,
+            2830,
+            3981
+          ]
+        }
+      ],
+      "originalIconsRetainedInVietnameseRules": 4,
+      "backgroundPixelsChangedOutsideRules": 0,
+      "modifiedNativePixels": 70059,
+      "webp4k": "assets/card-scans/atlas-cards/vi-mechanics-only/4k/energy-quantum-teleporter.webp",
+      "webpPreview": "assets/card-scans/atlas-cards/vi-mechanics-only/preview/energy-quantum-teleporter.webp",
+      "webp4kSha256": "10f94666a16e68c2a8625e34e810b9c3956218435f29c6430fcccb0c3782d6eb",
+      "sourceNative4k": false
+    },
+    {
+      "id": "energy-smoke-cannister",
+      "kind": "power",
+      "originalEnglishNameKept": true,
+      "originalKindLabelKept": true,
+      "originalIllustrationKept": true,
+      "originalBackgroundRepainted": false,
+      "onlyVietnameseMechanics": true,
+      "iconSources": "original-card-transparent-RGBA-cutouts",
+      "printedRuleTexts": [
+        "Bỏ thẻ này khi một Monster giải quyết Roll để bỏ qua mọi Smash của Monster đó."
+      ],
+      "native": [
+        736,
+        1030
+      ],
+      "size": [
+        2881,
+        4032
+      ],
+      "ruleSections": [
+        {
+          "lines": 2,
+          "fontPx": 114,
+          "icons": [
+            {
+              "type": "claw",
+              "rect": [
+                1322,
+                3725,
+                1453,
+                3853
+              ]
+            }
+          ],
+          "section": "full",
+          "box": [
+            329,
+            3539,
+            2544,
+            3895
+          ]
+        }
+      ],
+      "originalIconsRetainedInVietnameseRules": 1,
+      "backgroundPixelsChangedOutsideRules": 0,
+      "modifiedNativePixels": 22870,
+      "webp4k": "assets/card-scans/atlas-cards/vi-mechanics-only/4k/energy-smoke-cannister.webp",
+      "webpPreview": "assets/card-scans/atlas-cards/vi-mechanics-only/preview/energy-smoke-cannister.webp",
+      "webp4kSha256": "8b6e73463a84f198111999ce8fee53fa9f8387ee24156cbe129ffb8a194705ba",
+      "sourceNative4k": false
+    },
+    {
+      "id": "energy-space-beams",
+      "kind": "power",
+      "originalEnglishNameKept": true,
+      "originalKindLabelKept": true,
+      "originalIllustrationKept": true,
+      "originalBackgroundRepainted": false,
+      "onlyVietnameseMechanics": true,
+      "iconSources": "original-card-transparent-RGBA-cutouts",
+      "printedRuleTexts": [
+        "Thêm 2 mặt Smash vào Roll của chủ thẻ khi Roll đó không có mặt số 1, số 2 hoặc số 3."
+      ],
+      "native": [
+        736,
+        1029
+      ],
+      "size": [
+        2884,
+        4032
+      ],
+      "ruleSections": [
+        {
+          "lines": 2,
+          "fontPx": 102,
+          "icons": [
+            {
+              "type": "claw",
+              "rect": [
+                1068,
+                3567,
+                1185,
+                3681
+              ]
+            },
+            {
+              "type": "die1",
+              "rect": [
+                1463,
+                3747,
+                1596,
+                3817
+              ]
+            },
+            {
+              "type": "die2",
+              "rect": [
+                1789,
+                3735,
+                1922,
+                3819
+              ]
+            },
+            {
+              "type": "die3",
+              "rect": [
+                2337,
+                3709,
+                2432,
+                3823
+              ]
+            }
+          ],
+          "section": "full",
+          "box": [
+            462,
+            3523,
+            2539,
+            3879
+          ]
+        }
+      ],
+      "originalIconsRetainedInVietnameseRules": 4,
+      "backgroundPixelsChangedOutsideRules": 0,
+      "modifiedNativePixels": 24832,
+      "webp4k": "assets/card-scans/atlas-cards/vi-mechanics-only/4k/energy-space-beams.webp",
+      "webpPreview": "assets/card-scans/atlas-cards/vi-mechanics-only/preview/energy-space-beams.webp",
+      "webp4kSha256": "3a184a7f5a2097d82981748215617229edcdd9e621b9cb7bf43031b90061973e",
+      "sourceNative4k": false
+    },
+    {
+      "id": "energy-stasis-generator",
+      "kind": "power",
+      "originalEnglishNameKept": true,
+      "originalKindLabelKept": true,
+      "originalIllustrationKept": true,
+      "originalBackgroundRepainted": false,
+      "onlyVietnameseMechanics": true,
+      "iconSources": "original-card-transparent-RGBA-cutouts",
+      "printedRuleTexts": [
+        "Khi bạn ở Tokyo, Monster khác không thể dùng Heart."
+      ],
+      "native": [
+        736,
+        1029
+      ],
+      "size": [
+        2884,
+        4032
+      ],
+      "ruleSections": [
+        {
+          "lines": 2,
+          "fontPx": 114,
+          "icons": [
+            {
+              "type": "heart",
+              "rect": [
+                1802,
+                3709,
+                1920,
+                3837
+              ]
+            }
+          ],
+          "section": "full",
+          "box": [
+            588,
+            3523,
+            2351,
+            3879
+          ]
+        }
+      ],
+      "originalIconsRetainedInVietnameseRules": 1,
+      "backgroundPixelsChangedOutsideRules": 0,
+      "modifiedNativePixels": 16132,
+      "webp4k": "assets/card-scans/atlas-cards/vi-mechanics-only/4k/energy-stasis-generator.webp",
+      "webpPreview": "assets/card-scans/atlas-cards/vi-mechanics-only/preview/energy-stasis-generator.webp",
+      "webp4kSha256": "95bfdd88b4df2a2ee6d21e670fda833921ff58a83c93a10658f2f95bcc1d5fea",
+      "sourceNative4k": false
+    },
+    {
+      "id": "energy-static-collector",
+      "kind": "power",
+      "originalEnglishNameKept": true,
+      "originalKindLabelKept": true,
+      "originalIllustrationKept": true,
+      "originalBackgroundRepainted": false,
+      "onlyVietnameseMechanics": true,
+      "iconSources": "original-card-transparent-RGBA-cutouts",
+      "printedRuleTexts": [
+        "Nhận 3 Energy khi mua thẻ này và nhận 1 Energy mỗi khi bạn mua thẻ Power lúc thẻ này còn hiệu lực."
+      ],
+      "native": [
+        736,
+        1030
+      ],
+      "size": [
+        2881,
+        4032
+      ],
+      "ruleSections": [
+        {
+          "lines": 2,
+          "fontPx": 97,
+          "icons": [
+            {
+              "type": "energy",
+              "rect": [
+                780,
+                3589,
+                861,
+                3698
+              ]
+            },
+            {
+              "type": "energy",
+              "rect": [
+                2058,
+                3589,
+                2139,
+                3698
+              ]
+            }
+          ],
+          "section": "full",
+          "box": [
+            407,
+            3539,
+            2509,
+            3895
+          ]
+        }
+      ],
+      "originalIconsRetainedInVietnameseRules": 2,
+      "backgroundPixelsChangedOutsideRules": 0,
+      "modifiedNativePixels": 19142,
+      "webp4k": "assets/card-scans/atlas-cards/vi-mechanics-only/4k/energy-static-collector.webp",
+      "webpPreview": "assets/card-scans/atlas-cards/vi-mechanics-only/preview/energy-static-collector.webp",
+      "webp4kSha256": "202e209d77752dda7de3a5d5b1fb8069a49a51dcb00d381cfea601ce7f053c07",
+      "sourceNative4k": false
+    },
+    {
+      "id": "energy-stink-cannister",
+      "kind": "power",
+      "originalEnglishNameKept": true,
+      "originalKindLabelKept": true,
+      "originalIllustrationKept": true,
+      "originalBackgroundRepainted": false,
+      "onlyVietnameseMechanics": true,
+      "iconSources": "original-card-transparent-RGBA-cutouts",
+      "printedRuleTexts": [
+        "Bỏ thẻ này khi một Monster giải quyết Roll để bỏ qua mọi Heart của Monster đó."
+      ],
+      "native": [
+        736,
+        1030
+      ],
+      "size": [
+        2881,
+        4032
+      ],
+      "ruleSections": [
+        {
+          "lines": 3,
+          "fontPx": 114,
+          "icons": [
+            {
+              "type": "heart",
+              "rect": [
+                955,
+                3705,
+                1073,
+                3833
+              ]
+            }
+          ],
+          "section": "full",
+          "box": [
+            638,
+            3359,
+            2239,
+            3875
+          ]
+        }
+      ],
+      "originalIconsRetainedInVietnameseRules": 1,
+      "backgroundPixelsChangedOutsideRules": 0,
+      "modifiedNativePixels": 22798,
+      "webp4k": "assets/card-scans/atlas-cards/vi-mechanics-only/4k/energy-stink-cannister.webp",
+      "webpPreview": "assets/card-scans/atlas-cards/vi-mechanics-only/preview/energy-stink-cannister.webp",
+      "webp4kSha256": "73bd850c4e2694229f869cb17301bfb0c0c5a74898a4064ca2dbd72902859c17",
+      "sourceNative4k": false
+    },
+    {
+      "id": "energy-the-power-within",
+      "kind": "power",
+      "originalEnglishNameKept": true,
+      "originalKindLabelKept": true,
+      "originalIllustrationKept": true,
+      "originalBackgroundRepainted": false,
+      "onlyVietnameseMechanics": true,
+      "iconSources": "original-card-transparent-RGBA-cutouts",
+      "printedRuleTexts": [
+        "Nhận ngay 3 Energy mỗi mặt 1 vật lý trong Roll đã khóa lượt này, dù kết quả đã chuyển thành Energy."
+      ],
+      "native": [
+        736,
+        1029
+      ],
+      "size": [
+        2884,
+        4032
+      ],
+      "ruleSections": [
+        {
+          "lines": 3,
+          "fontPx": 82,
+          "icons": [
+            {
+              "type": "energy",
+              "rect": [
+                1368,
+                3548,
+                1437,
+                3640
+              ]
+            },
+            {
+              "type": "die1",
+              "rect": [
+                1775,
+                3579,
+                1882,
+                3635
+              ]
+            },
+            {
+              "type": "energy",
+              "rect": [
+                1921,
+                3776,
+                1990,
+                3868
+              ]
+            }
+          ],
+          "section": "full",
+          "box": [
+            835,
+            3534,
+            2057,
+            3891
+          ]
+        }
+      ],
+      "originalIconsRetainedInVietnameseRules": 3,
+      "backgroundPixelsChangedOutsideRules": 0,
+      "modifiedNativePixels": 12893,
+      "webp4k": "assets/card-scans/atlas-cards/vi-mechanics-only/4k/energy-the-power-within.webp",
+      "webpPreview": "assets/card-scans/atlas-cards/vi-mechanics-only/preview/energy-the-power-within.webp",
+      "webp4kSha256": "7fc49e78abe40962598143285075d6d81df14806687a7e96db42dc417a0623cd",
+      "sourceNative4k": false
+    },
+    {
+      "id": "energy-tossing-cars",
+      "kind": "power",
+      "originalEnglishNameKept": true,
+      "originalKindLabelKept": true,
+      "originalIllustrationKept": true,
+      "originalBackgroundRepainted": false,
+      "onlyVietnameseMechanics": true,
+      "iconSources": "original-card-transparent-RGBA-cutouts",
+      "printedRuleTexts": [
+        "Mỗi khi chủ thẻ mua một thẻ Power, mọi Monster ở vị trí đối lập (Tokyo so với ngoài Tokyo) đều mất 1 HP. Việc mua chính thẻ Quăng xe cũng kích hoạt hiệu ứng."
+      ],
+      "native": [
+        736,
+        1029
+      ],
+      "size": [
+        2884,
+        4032
+      ],
+      "ruleSections": [
+        {
+          "lines": 4,
+          "fontPx": 114,
+          "icons": [
+            {
+              "type": "heart",
+              "rect": [
+                1505,
+                3542,
+                1623,
+                3670
+              ]
+            }
+          ],
+          "section": "full",
+          "box": [
+            415,
+            3193,
+            2833,
+            3875
+          ]
+        }
+      ],
+      "originalIconsRetainedInVietnameseRules": 1,
+      "backgroundPixelsChangedOutsideRules": 0,
+      "modifiedNativePixels": 50083,
+      "webp4k": "assets/card-scans/atlas-cards/vi-mechanics-only/4k/energy-tossing-cars.webp",
+      "webpPreview": "assets/card-scans/atlas-cards/vi-mechanics-only/preview/energy-tossing-cars.webp",
+      "webp4kSha256": "148ef4a77d0868b26994ec0f7a7d5aa73a34ca64deb6b9ab52c5e54b0cb35121",
+      "sourceNative4k": false
+    },
+    {
+      "id": "energy-unstable-shape",
+      "kind": "power",
+      "originalEnglishNameKept": true,
+      "originalKindLabelKept": true,
+      "originalIllustrationKept": true,
+      "originalBackgroundRepainted": false,
+      "onlyVietnameseMechanics": true,
+      "iconSources": "original-card-transparent-RGBA-cutouts",
+      "printedRuleTexts": [
+        "Nhận 1 HP nếu bạn gây sát thương bằng Smash cho Monster khác trong lượt."
+      ],
+      "native": [
+        736,
+        1029
+      ],
+      "size": [
+        2884,
+        4032
+      ],
+      "ruleSections": [
+        {
+          "lines": 2,
+          "fontPx": 91,
+          "icons": [
+            {
+              "type": "heart",
+              "rect": [
+                1060,
+                3571,
+                1154,
+                3673
+              ]
+            },
+            {
+              "type": "claw",
+              "rect": [
+                910,
+                3698,
+                1015,
+                3800
+              ]
+            }
+          ],
+          "section": "full",
+          "box": [
+            670,
+            3515,
+            2226,
+            3867
+          ]
+        }
+      ],
+      "originalIconsRetainedInVietnameseRules": 2,
+      "backgroundPixelsChangedOutsideRules": 0,
+      "modifiedNativePixels": 15924,
+      "webp4k": "assets/card-scans/atlas-cards/vi-mechanics-only/4k/energy-unstable-shape.webp",
+      "webpPreview": "assets/card-scans/atlas-cards/vi-mechanics-only/preview/energy-unstable-shape.webp",
+      "webp4kSha256": "1ef607d483ffd20d5899c5fe98b9613918c5f333348d490dfb27e6964137893c",
+      "sourceNative4k": false
+    },
+    {
+      "id": "energy-urban-remodeler",
+      "kind": "power",
+      "originalEnglishNameKept": true,
+      "originalKindLabelKept": true,
+      "originalIllustrationKept": true,
+      "originalBackgroundRepainted": false,
+      "onlyVietnameseMechanics": true,
+      "iconSources": "original-card-transparent-RGBA-cutouts",
+      "printedRuleTexts": [
+        "Mỗi lần bạn vào Tokyo, nhận 1 Dice Token."
+      ],
+      "native": [
+        736,
+        1029
+      ],
+      "size": [
+        2884,
+        4032
+      ],
+      "ruleSections": [
+        {
+          "lines": 2,
+          "fontPx": 114,
+          "icons": [
+            {
+              "type": "token",
+              "rect": [
+                1751,
+                3688,
+                1885,
+                3816
+              ]
+            }
+          ],
+          "section": "full",
+          "box": [
+            968,
+            3503,
+            1947,
+            3856
+          ]
+        }
+      ],
+      "originalIconsRetainedInVietnameseRules": 1,
+      "backgroundPixelsChangedOutsideRules": 0,
+      "modifiedNativePixels": 9512,
+      "webp4k": "assets/card-scans/atlas-cards/vi-mechanics-only/4k/energy-urban-remodeler.webp",
+      "webpPreview": "assets/card-scans/atlas-cards/vi-mechanics-only/preview/energy-urban-remodeler.webp",
+      "webp4kSha256": "c5d94a7e79e71ed8e92ca6d6018de9585b267ff1af82dbacb7e193bc03998a73",
+      "sourceNative4k": false
+    },
+    {
+      "id": "energy-wind-gust",
+      "kind": "power",
+      "originalEnglishNameKept": true,
+      "originalKindLabelKept": true,
+      "originalIllustrationKept": true,
+      "originalBackgroundRepainted": false,
+      "onlyVietnameseMechanics": true,
+      "iconSources": "original-card-transparent-RGBA-cutouts",
+      "printedRuleTexts": [
+        "Roll đã khóa có ít nhất 4 kết quả cùng loại (kể cả Smash ảo): nhận 1 Dice Token."
+      ],
+      "native": [
+        736,
+        1030
+      ],
+      "size": [
+        2881,
+        4032
+      ],
+      "ruleSections": [
+        {
+          "lines": 2,
+          "fontPx": 114,
+          "icons": [
+            {
+              "type": "claw",
+              "rect": [
+                2618,
+                3608,
+                2749,
+                3736
+              ]
+            },
+            {
+              "type": "token",
+              "rect": [
+                1675,
+                3766,
+                1809,
+                3894
+              ]
+            }
+          ],
+          "section": "full",
+          "box": [
+            47,
+            3539,
+            2830,
+            3977
+          ]
+        }
+      ],
+      "originalIconsRetainedInVietnameseRules": 2,
+      "backgroundPixelsChangedOutsideRules": 0,
+      "modifiedNativePixels": 23261,
+      "webp4k": "assets/card-scans/atlas-cards/vi-mechanics-only/4k/energy-wind-gust.webp",
+      "webpPreview": "assets/card-scans/atlas-cards/vi-mechanics-only/preview/energy-wind-gust.webp",
+      "webp4kSha256": "e1dee7a4f373f9f5e97f9309ccae58bb2acdc1923124bbcc5100c7770c253cfa",
+      "sourceNative4k": false
+    },
+    {
+      "id": "energy-wings",
+      "kind": "power",
+      "originalEnglishNameKept": true,
+      "originalKindLabelKept": true,
+      "originalIllustrationKept": true,
+      "originalBackgroundRepainted": false,
+      "onlyVietnameseMechanics": true,
+      "iconSources": "original-card-transparent-RGBA-cutouts",
+      "printedRuleTexts": [
+        "Khi chủ thẻ đang ở Tokyo và bị tấn công bằng Smash, nếu chọn rời Tokyo thì chủ thẻ không mất HP từ đòn Smash đó."
+      ],
+      "native": [
+        736,
+        1029
+      ],
+      "size": [
+        2884,
+        4032
+      ],
+      "ruleSections": [
+        {
+          "lines": 3,
+          "fontPx": 81,
+          "icons": [
+            {
+              "type": "claw",
+              "rect": [
+                827,
+                3641,
+                920,
+                3732
+              ]
+            },
+            {
+              "type": "heart",
+              "rect": [
+                1250,
+                3753,
+                1334,
+                3844
+              ]
+            },
+            {
+              "type": "claw",
+              "rect": [
+                1614,
+                3753,
+                1707,
+                3844
+              ]
+            }
+          ],
+          "section": "full",
+          "box": [
+            560,
+            3515,
+            2132,
+            3867
+          ]
+        }
+      ],
+      "originalIconsRetainedInVietnameseRules": 3,
+      "backgroundPixelsChangedOutsideRules": 0,
+      "modifiedNativePixels": 16910,
+      "webp4k": "assets/card-scans/atlas-cards/vi-mechanics-only/4k/energy-wings.webp",
+      "webpPreview": "assets/card-scans/atlas-cards/vi-mechanics-only/preview/energy-wings.webp",
+      "webp4kSha256": "66c6a337855a73ab2dabd9e3434a4ca0446fdf5df1794159cbc738f1a89ef841",
+      "sourceNative4k": false
+    },
+    {
+      "id": "event-aggravating-drones",
+      "kind": "event",
+      "originalEnglishNameKept": true,
+      "originalKindLabelKept": true,
+      "originalIllustrationKept": true,
+      "originalBackgroundRepainted": false,
+      "onlyVietnameseMechanics": true,
+      "iconSources": "original-card-transparent-RGBA-cutouts",
+      "printedRuleTexts": [
+        "Mọi Monster luôn được đổ lại xúc xắc đang hiện mặt Energy.",
+        "Khi mua: nhận 1 VP cho mỗi thẻ Keep bạn có."
+      ],
+      "native": [
+        1029,
+        736
+      ],
+      "size": [
+        4032,
+        2884
+      ],
+      "ruleSections": [
+        {
+          "lines": 2,
+          "fontPx": 114,
+          "icons": [
+            {
+              "type": "energy",
+              "rect": [
+                1559,
+                2539,
+                1655,
+                2667
+              ]
+            }
+          ],
+          "section": "ongoing",
+          "box": [
+            239,
+            2335,
+            1838,
+            2727
+          ]
+        },
+        {
+          "lines": 2,
+          "fontPx": 114,
+          "icons": [
+            {
+              "type": "vp",
+              "rect": [
+                3323,
+                2377,
+                3451,
+                2505
+              ]
+            }
+          ],
+          "section": "discard",
+          "box": [
+            2437,
+            2328,
+            3691,
+            2727
+          ]
+        }
+      ],
+      "originalIconsRetainedInVietnameseRules": 2,
+      "backgroundPixelsChangedOutsideRules": 0,
+      "modifiedNativePixels": 28538,
+      "webp4k": "assets/card-scans/atlas-cards/vi-mechanics-only/4k/event-aggravating-drones.webp",
+      "webpPreview": "assets/card-scans/atlas-cards/vi-mechanics-only/preview/event-aggravating-drones.webp",
+      "webp4kSha256": "9fb71c0d47fc12a5f0d014daa54e92287d8e3047739f402c449777b61e809d71",
+      "sourceNative4k": false
+    },
+    {
+      "id": "event-blinding-spotlights",
+      "kind": "event",
+      "originalEnglishNameKept": true,
+      "originalKindLabelKept": true,
+      "originalIllustrationKept": true,
+      "originalBackgroundRepainted": false,
+      "onlyVietnameseMechanics": true,
+      "iconSources": "original-card-transparent-RGBA-cutouts",
+      "printedRuleTexts": [
+        "Mỗi lượt, mỗi Monster ít hơn 1 lần đổ lại xúc xắc.",
+        "Khi mua: nhận 2 VP."
+      ],
+      "native": [
+        1029,
+        736
+      ],
+      "size": [
+        4032,
+        2884
+      ],
+      "ruleSections": [
+        {
+          "lines": 2,
+          "fontPx": 114,
+          "icons": [],
+          "section": "ongoing",
+          "box": [
+            282,
+            2339,
+            1779,
+            2712
+          ]
+        },
+        {
+          "lines": 1,
+          "fontPx": 93,
+          "icons": [
+            {
+              "type": "vp",
+              "rect": [
+                3342,
+                2545,
+                3446,
+                2649
+              ]
+            }
+          ],
+          "section": "discard",
+          "box": [
+            2637,
+            2500,
+            3472,
+            2704
+          ]
+        }
+      ],
+      "originalIconsRetainedInVietnameseRules": 1,
+      "backgroundPixelsChangedOutsideRules": 0,
+      "modifiedNativePixels": 16363,
+      "webp4k": "assets/card-scans/atlas-cards/vi-mechanics-only/4k/event-blinding-spotlights.webp",
+      "webpPreview": "assets/card-scans/atlas-cards/vi-mechanics-only/preview/event-blinding-spotlights.webp",
+      "webp4kSha256": "5a365085fad4b4f4920e95006f59ab9ea9ab4adebedf7736b976a5ebcc7a2fa9",
+      "sourceNative4k": false
+    },
+    {
+      "id": "event-circe-s-mutation",
+      "kind": "event",
+      "originalEnglishNameKept": true,
+      "originalKindLabelKept": true,
+      "originalIllustrationKept": true,
+      "originalBackgroundRepainted": false,
+      "onlyVietnameseMechanics": true,
+      "iconSources": "original-card-transparent-RGBA-cutouts",
+      "printedRuleTexts": [
+        "Khi được lật lên, bỏ tất cả thẻ ngửa khác đang có thể mua và không thay bằng thẻ Power mới.",
+        "Khi mua rồi bỏ: chọn và sử dụng 1 thẻ từ chồng bài bỏ, sau đó lật thêm 3 thẻ Power mới."
+      ],
+      "native": [
+        1029,
+        736
+      ],
+      "size": [
+        4032,
+        2884
+      ],
+      "ruleSections": [
+        {
+          "lines": 4,
+          "fontPx": 114,
+          "icons": [],
+          "section": "ongoing",
+          "box": [
+            223,
+            2014,
+            1818,
+            2719
+          ]
+        },
+        {
+          "lines": 3,
+          "fontPx": 110,
+          "icons": [],
+          "section": "discard",
+          "box": [
+            2194,
+            2175,
+            3805,
+            2712
+          ]
+        }
+      ],
+      "originalIconsRetainedInVietnameseRules": 0,
+      "backgroundPixelsChangedOutsideRules": 0,
+      "modifiedNativePixels": 51112,
+      "webp4k": "assets/card-scans/atlas-cards/vi-mechanics-only/4k/event-circe-s-mutation.webp",
+      "webpPreview": "assets/card-scans/atlas-cards/vi-mechanics-only/preview/event-circe-s-mutation.webp",
+      "webp4kSha256": "8289bd348c68794e6a58c0c205cc0cbba1b64326bd63d788aaf7efea2baae776",
+      "sourceNative4k": false
+    },
+    {
+      "id": "event-city-alarms",
+      "kind": "event",
+      "originalEnglishNameKept": true,
+      "originalKindLabelKept": true,
+      "originalIllustrationKept": true,
+      "originalBackgroundRepainted": false,
+      "onlyVietnameseMechanics": true,
+      "iconSources": "original-card-transparent-RGBA-cutouts",
+      "printedRuleTexts": [
+        "Mỗi Monster đổ bớt 1 xúc xắc.",
+        "Khi mua: nhận 3 Dice Token."
+      ],
+      "native": [
+        1029,
+        736
+      ],
+      "size": [
+        4032,
+        2884
+      ],
+      "ruleSections": [
+        {
+          "lines": 2,
+          "fontPx": 114,
+          "icons": [],
+          "section": "ongoing",
+          "box": [
+            278,
+            2343,
+            1767,
+            2719
+          ]
+        },
+        {
+          "lines": 1,
+          "fontPx": 90,
+          "icons": [
+            {
+              "type": "token",
+              "rect": [
+                3306,
+                2552,
+                3412,
+                2653
+              ]
+            }
+          ],
+          "section": "discard",
+          "box": [
+            2621,
+            2504,
+            3440,
+            2712
+          ]
+        }
+      ],
+      "originalIconsRetainedInVietnameseRules": 1,
+      "backgroundPixelsChangedOutsideRules": 0,
+      "modifiedNativePixels": 13629,
+      "webp4k": "assets/card-scans/atlas-cards/vi-mechanics-only/4k/event-city-alarms.webp",
+      "webpPreview": "assets/card-scans/atlas-cards/vi-mechanics-only/preview/event-city-alarms.webp",
+      "webp4kSha256": "ed2bac3435d64bd0358b17c144c00da01d90335905551f0f24b5a7373a5d8e62",
+      "sourceNative4k": false
+    },
+    {
+      "id": "event-city-in-flames",
+      "kind": "event",
+      "originalEnglishNameKept": true,
+      "originalKindLabelKept": true,
+      "originalIllustrationKept": true,
+      "originalBackgroundRepainted": false,
+      "onlyVietnameseMechanics": true,
+      "iconSources": "original-card-transparent-RGBA-cutouts",
+      "printedRuleTexts": [
+        "Roll đã khóa có ít nhất 4 kết quả cùng loại (kể cả Smash ảo): mọi Monster mất 1 HP.",
+        "Khi mua: mỗi Monster khác mất 1 HP."
+      ],
+      "native": [
+        1029,
+        736
+      ],
+      "size": [
+        4032,
+        2884
+      ],
+      "ruleSections": [
+        {
+          "lines": 3,
+          "fontPx": 114,
+          "icons": [
+            {
+              "type": "claw",
+              "rect": [
+                1326,
+                2375,
+                1457,
+                2503
+              ]
+            },
+            {
+              "type": "heart",
+              "rect": [
+                1411,
+                2533,
+                1529,
+                2661
+              ]
+            }
+          ],
+          "section": "ongoing",
+          "box": [
+            188,
+            2179,
+            1806,
+            2712
+          ]
+        },
+        {
+          "lines": 2,
+          "fontPx": 114,
+          "icons": [
+            {
+              "type": "heart",
+              "rect": [
+                3239,
+                2534,
+                3357,
+                2662
+              ]
+            }
+          ],
+          "section": "discard",
+          "box": [
+            2402,
+            2339,
+            3636,
+            2712
+          ]
+        }
+      ],
+      "originalIconsRetainedInVietnameseRules": 3,
+      "backgroundPixelsChangedOutsideRules": 0,
+      "modifiedNativePixels": 29877,
+      "webp4k": "assets/card-scans/atlas-cards/vi-mechanics-only/4k/event-city-in-flames.webp",
+      "webpPreview": "assets/card-scans/atlas-cards/vi-mechanics-only/preview/event-city-in-flames.webp",
+      "webp4kSha256": "9806d01380898b9cc78d2f57ec3145a0c112a170cdedc947625b8ed7d7b9d2da",
+      "sourceNative4k": false
+    },
+    {
+      "id": "event-dark-miasma",
+      "kind": "event",
+      "originalEnglishNameKept": true,
+      "originalKindLabelKept": true,
+      "originalIllustrationKept": true,
+      "originalBackgroundRepainted": false,
+      "onlyVietnameseMechanics": true,
+      "iconSources": "original-card-transparent-RGBA-cutouts",
+      "printedRuleTexts": [
+        "Không Monster nào được nhận HP.",
+        "Khi mua: nhận 4 HP."
+      ],
+      "native": [
+        1029,
+        736
+      ],
+      "size": [
+        4032,
+        2884
+      ],
+      "ruleSections": [
+        {
+          "lines": 2,
+          "fontPx": 114,
+          "icons": [
+            {
+              "type": "heart",
+              "rect": [
+                1098,
+                2532,
+                1216,
+                2660
+              ]
+            }
+          ],
+          "section": "ongoing",
+          "box": [
+            282,
+            2335,
+            1779,
+            2712
+          ]
+        },
+        {
+          "lines": 1,
+          "fontPx": 94,
+          "icons": [
+            {
+              "type": "heart",
+              "rect": [
+                3344,
+                2542,
+                3441,
+                2647
+              ]
+            }
+          ],
+          "section": "discard",
+          "box": [
+            2633,
+            2496,
+            3468,
+            2704
+          ]
+        }
+      ],
+      "originalIconsRetainedInVietnameseRules": 2,
+      "backgroundPixelsChangedOutsideRules": 0,
+      "modifiedNativePixels": 13897,
+      "webp4k": "assets/card-scans/atlas-cards/vi-mechanics-only/4k/event-dark-miasma.webp",
+      "webpPreview": "assets/card-scans/atlas-cards/vi-mechanics-only/preview/event-dark-miasma.webp",
+      "webp4kSha256": "aeb662d06cc309c9aae723123972ce6e815e5f7e7a7485406202c08ebbca5d06",
+      "sourceNative4k": false
+    },
+    {
+      "id": "event-electrical-phenomenon",
+      "kind": "event",
+      "originalEnglishNameKept": true,
+      "originalKindLabelKept": true,
+      "originalIllustrationKept": true,
+      "originalBackgroundRepainted": false,
+      "onlyVietnameseMechanics": true,
+      "iconSources": "original-card-transparent-RGBA-cutouts",
+      "printedRuleTexts": [
+        "Khi lật lên: mọi Monster mất nửa Energy hiện có (làm tròn lượng mất lên).",
+        "Khi mua: nhận 10 Energy."
+      ],
+      "native": [
+        1029,
+        736
+      ],
+      "size": [
+        4032,
+        2884
+      ],
+      "ruleSections": [
+        {
+          "lines": 3,
+          "fontPx": 114,
+          "icons": [
+            {
+              "type": "energy",
+              "rect": [
+                643,
+                2371,
+                739,
+                2499
+              ]
+            }
+          ],
+          "section": "ongoing",
+          "box": [
+            243,
+            2171,
+            1783,
+            2712
+          ]
+        },
+        {
+          "lines": 1,
+          "fontPx": 102,
+          "icons": [
+            {
+              "type": "energy",
+              "rect": [
+                3445,
+                2532,
+                3531,
+                2646
+              ]
+            }
+          ],
+          "section": "discard",
+          "box": [
+            2614,
+            2473,
+            3558,
+            2716
+          ]
+        }
+      ],
+      "originalIconsRetainedInVietnameseRules": 2,
+      "backgroundPixelsChangedOutsideRules": 0,
+      "modifiedNativePixels": 21593,
+      "webp4k": "assets/card-scans/atlas-cards/vi-mechanics-only/4k/event-electrical-phenomenon.webp",
+      "webpPreview": "assets/card-scans/atlas-cards/vi-mechanics-only/preview/event-electrical-phenomenon.webp",
+      "webp4kSha256": "da3646049cd9db7bdecb7b59afbb9bf5ad027aeaa5d84988dd42a3c69114e93e",
+      "sourceNative4k": false
+    },
+    {
+      "id": "event-freezing-rain",
+      "kind": "event",
+      "originalEnglishNameKept": true,
+      "originalKindLabelKept": true,
+      "originalIllustrationKept": true,
+      "originalBackgroundRepainted": false,
+      "onlyVietnameseMechanics": true,
+      "iconSources": "original-card-transparent-RGBA-cutouts",
+      "printedRuleTexts": [
+        "Không Monster nào được mua Power khác ngoài Event này.",
+        "Khi mua: xem 3 Power đầu, chơi miễn phí 1 thẻ theo loại; bỏ 2 thẻ còn lại."
+      ],
+      "native": [
+        1029,
+        736
+      ],
+      "size": [
+        4032,
+        2884
+      ],
+      "ruleSections": [
+        {
+          "lines": 2,
+          "fontPx": 114,
+          "icons": [],
+          "section": "ongoing",
+          "box": [
+            227,
+            2175,
+            1830,
+            2716
+          ]
+        },
+        {
+          "lines": 3,
+          "fontPx": 114,
+          "icons": [],
+          "section": "discard",
+          "box": [
+            2245,
+            2175,
+            3848,
+            2716
+          ]
+        }
+      ],
+      "originalIconsRetainedInVietnameseRules": 0,
+      "backgroundPixelsChangedOutsideRules": 0,
+      "modifiedNativePixels": 42981,
+      "webp4k": "assets/card-scans/atlas-cards/vi-mechanics-only/4k/event-freezing-rain.webp",
+      "webpPreview": "assets/card-scans/atlas-cards/vi-mechanics-only/preview/event-freezing-rain.webp",
+      "webp4kSha256": "b538b149204de9f7518b906fc2ac540c2af40e518b9f5b65414e1e55511af69a",
+      "sourceNative4k": false
+    },
+    {
+      "id": "event-giant-nets",
+      "kind": "event",
+      "originalEnglishNameKept": true,
+      "originalKindLabelKept": true,
+      "originalIllustrationKept": true,
+      "originalBackgroundRepainted": false,
+      "onlyVietnameseMechanics": true,
+      "iconSources": "original-card-transparent-RGBA-cutouts",
+      "printedRuleTexts": [
+        "Monster không được nhận VP khi vào Tokyo.",
+        "Khi mua: nhận 3 VP."
+      ],
+      "native": [
+        1029,
+        736
+      ],
+      "size": [
+        4032,
+        2884
+      ],
+      "ruleSections": [
+        {
+          "lines": 2,
+          "fontPx": 114,
+          "icons": [
+            {
+              "type": "vp",
+              "rect": [
+                1665,
+                2366,
+                1793,
+                2494
+              ]
+            }
+          ],
+          "section": "ongoing",
+          "box": [
+            192,
+            2328,
+            1893,
+            2704
+          ]
+        },
+        {
+          "lines": 1,
+          "fontPx": 94,
+          "icons": [
+            {
+              "type": "vp",
+              "rect": [
+                3346,
+                2534,
+                3451,
+                2639
+              ]
+            }
+          ],
+          "section": "discard",
+          "box": [
+            2637,
+            2488,
+            3476,
+            2696
+          ]
+        }
+      ],
+      "originalIconsRetainedInVietnameseRules": 2,
+      "backgroundPixelsChangedOutsideRules": 0,
+      "modifiedNativePixels": 17773,
+      "webp4k": "assets/card-scans/atlas-cards/vi-mechanics-only/4k/event-giant-nets.webp",
+      "webpPreview": "assets/card-scans/atlas-cards/vi-mechanics-only/preview/event-giant-nets.webp",
+      "webp4kSha256": "7cd4cc5f22d04bfcef73f017a244ee09c4d6a0e2c18b9217512b0f02ab65b92b",
+      "sourceNative4k": false
+    },
+    {
+      "id": "event-national-guard",
+      "kind": "event",
+      "originalEnglishNameKept": true,
+      "originalKindLabelKept": true,
+      "originalIllustrationKept": true,
+      "originalBackgroundRepainted": false,
+      "onlyVietnameseMechanics": true,
+      "iconSources": "original-card-transparent-RGBA-cutouts",
+      "printedRuleTexts": [
+        "Khi lật lên: mọi Monster mất 2 VP.",
+        "Khi mua: nhận 4 VP."
+      ],
+      "native": [
+        1029,
+        736
+      ],
+      "size": [
+        4032,
+        2884
+      ],
+      "ruleSections": [
+        {
+          "lines": 2,
+          "fontPx": 114,
+          "icons": [
+            {
+              "type": "vp",
+              "rect": [
+                1127,
+                2536,
+                1255,
+                2664
+              ]
+            }
+          ],
+          "section": "ongoing",
+          "box": [
+            411,
+            2339,
+            1685,
+            2716
+          ]
+        },
+        {
+          "lines": 1,
+          "fontPx": 93,
+          "icons": [
+            {
+              "type": "vp",
+              "rect": [
+                3354,
+                2549,
+                3458,
+                2653
+              ]
+            }
+          ],
+          "section": "discard",
+          "box": [
+            2649,
+            2504,
+            3483,
+            2708
+          ]
+        }
+      ],
+      "originalIconsRetainedInVietnameseRules": 2,
+      "backgroundPixelsChangedOutsideRules": 0,
+      "modifiedNativePixels": 12297,
+      "webp4k": "assets/card-scans/atlas-cards/vi-mechanics-only/4k/event-national-guard.webp",
+      "webpPreview": "assets/card-scans/atlas-cards/vi-mechanics-only/preview/event-national-guard.webp",
+      "webp4kSha256": "a5edecfd2726d71aade5932feec8993d0e26c41bb52e6bda98b658afc7d9f70b",
+      "sourceNative4k": false
+    },
+    {
+      "id": "event-satellite-dish",
+      "kind": "event",
+      "originalEnglishNameKept": true,
+      "originalKindLabelKept": true,
+      "originalIllustrationKept": true,
+      "originalBackgroundRepainted": false,
+      "onlyVietnameseMechanics": true,
+      "iconSources": "original-card-transparent-RGBA-cutouts",
+      "printedRuleTexts": [
+        "Cuối lượt: mất 2 HP hoặc đặt 1 Energy lên Event; không có Energy thì bắt buộc mất 2 HP.",
+        "Khi mua: nhận 2 VP và lấy hết Energy đã đặt trên Event."
+      ],
+      "native": [
+        1029,
+        736
+      ],
+      "size": [
+        4032,
+        2884
+      ],
+      "ruleSections": [
+        {
+          "lines": 3,
+          "fontPx": 114,
+          "icons": [
+            {
+              "type": "heart",
+              "rect": [
+                1179,
+                2130,
+                1297,
+                2258
+              ]
+            },
+            {
+              "type": "energy",
+              "rect": [
+                385,
+                2288,
+                481,
+                2416
+              ]
+            },
+            {
+              "type": "energy",
+              "rect": [
+                1544,
+                2288,
+                1640,
+                2416
+              ]
+            },
+            {
+              "type": "heart",
+              "rect": [
+                1362,
+                2447,
+                1480,
+                2575
+              ]
+            }
+          ],
+          "section": "ongoing",
+          "box": [
+            259,
+            2010,
+            1830,
+            2708
+          ]
+        },
+        {
+          "lines": 2,
+          "fontPx": 104,
+          "icons": [
+            {
+              "type": "vp",
+              "rect": [
+                3253,
+                2391,
+                3369,
+                2507
+              ]
+            },
+            {
+              "type": "energy",
+              "rect": [
+                2685,
+                2535,
+                2772,
+                2651
+              ]
+            }
+          ],
+          "section": "discard",
+          "box": [
+            2449,
+            2331,
+            3687,
+            2723
+          ]
+        }
+      ],
+      "originalIconsRetainedInVietnameseRules": 6,
+      "backgroundPixelsChangedOutsideRules": 0,
+      "modifiedNativePixels": 34717,
+      "webp4k": "assets/card-scans/atlas-cards/vi-mechanics-only/4k/event-satellite-dish.webp",
+      "webpPreview": "assets/card-scans/atlas-cards/vi-mechanics-only/preview/event-satellite-dish.webp",
+      "webp4kSha256": "c9794015ff09fcf3c62941e95328008d1d311b465437a811433440d747ea264b",
+      "sourceNative4k": false
+    },
+    {
+      "id": "event-super-soldiers",
+      "kind": "event",
+      "originalEnglishNameKept": true,
+      "originalKindLabelKept": true,
+      "originalIllustrationKept": true,
+      "originalBackgroundRepainted": false,
+      "onlyVietnameseMechanics": true,
+      "iconSources": "original-card-transparent-RGBA-cutouts",
+      "printedRuleTexts": [
+        "Khi lật lên: mọi Monster mất 2 VP và 2 Energy.",
+        "Khi mua: nhận 2 VP; thêm 4 VP nếu VP ít nhất trước khi cộng 2 VP (kể cả đồng hạng)."
+      ],
+      "native": [
+        1029,
+        736
+      ],
+      "size": [
+        4032,
+        2884
+      ],
+      "ruleSections": [
+        {
+          "lines": 2,
+          "fontPx": 114,
+          "icons": [
+            {
+              "type": "vp",
+              "rect": [
+                783,
+                2539,
+                911,
+                2667
+              ]
+            },
+            {
+              "type": "energy",
+              "rect": [
+                1190,
+                2539,
+                1286,
+                2667
+              ]
+            }
+          ],
+          "section": "ongoing",
+          "box": [
+            216,
+            2335,
+            1885,
+            2727
+          ]
+        },
+        {
+          "lines": 3,
+          "fontPx": 99,
+          "icons": [
+            {
+              "type": "vp",
+              "rect": [
+                3194,
+                2252,
+                3305,
+                2363
+              ]
+            },
+            {
+              "type": "vp",
+              "rect": [
+                2469,
+                2390,
+                2580,
+                2501
+              ]
+            },
+            {
+              "type": "vp",
+              "rect": [
+                2800,
+                2390,
+                2911,
+                2501
+              ]
+            },
+            {
+              "type": "vp",
+              "rect": [
+                2720,
+                2527,
+                2831,
+                2638
+              ]
+            }
+          ],
+          "section": "discard",
+          "box": [
+            2375,
+            2175,
+            3734,
+            2727
+          ]
+        }
+      ],
+      "originalIconsRetainedInVietnameseRules": 6,
+      "backgroundPixelsChangedOutsideRules": 0,
+      "modifiedNativePixels": 32159,
+      "webp4k": "assets/card-scans/atlas-cards/vi-mechanics-only/4k/event-super-soldiers.webp",
+      "webpPreview": "assets/card-scans/atlas-cards/vi-mechanics-only/preview/event-super-soldiers.webp",
+      "webp4kSha256": "f10c4f642dec172999f4d9538bf3b1d58df9866715d11e921d9167d3ae971028",
+      "sourceNative4k": false
+    },
+    {
+      "id": "event-type-66-maser-beam-tank",
+      "kind": "event",
+      "originalEnglishNameKept": true,
+      "originalKindLabelKept": true,
+      "originalIllustrationKept": true,
+      "originalBackgroundRepainted": false,
+      "onlyVietnameseMechanics": true,
+      "iconSources": "original-card-transparent-RGBA-cutouts",
+      "printedRuleTexts": [
+        "Mỗi khi Monster nhận VP, nó mất bấy nhiêu HP.",
+        "Khi mua: nhận 3 VP."
+      ],
+      "native": [
+        1029,
+        736
+      ],
+      "size": [
+        4032,
+        2884
+      ],
+      "ruleSections": [
+        {
+          "lines": 2,
+          "fontPx": 114,
+          "icons": [
+            {
+              "type": "vp",
+              "rect": [
+                416,
+                2463,
+                544,
+                2591
+              ]
+            },
+            {
+              "type": "heart",
+              "rect": [
+                1511,
+                2463,
+                1629,
+                2591
+              ]
+            }
+          ],
+          "section": "ongoing",
+          "box": [
+            408,
+            2187,
+            1669,
+            2723
+          ]
+        },
+        {
+          "lines": 1,
+          "fontPx": 93,
+          "icons": [
+            {
+              "type": "vp",
+              "rect": [
+                3346,
+                2553,
+                3450,
+                2657
+              ]
+            }
+          ],
+          "section": "discard",
+          "box": [
+            2641,
+            2508,
+            3476,
+            2712
+          ]
+        }
+      ],
+      "originalIconsRetainedInVietnameseRules": 3,
+      "backgroundPixelsChangedOutsideRules": 0,
+      "modifiedNativePixels": 18059,
+      "webp4k": "assets/card-scans/atlas-cards/vi-mechanics-only/4k/event-type-66-maser-beam-tank.webp",
+      "webpPreview": "assets/card-scans/atlas-cards/vi-mechanics-only/preview/event-type-66-maser-beam-tank.webp",
+      "webp4kSha256": "359f5a56de5db1e161454829bb8889e2c3390e76ccc3400498a33e7b245cafd9",
+      "sourceNative4k": false
+    },
+    {
+      "id": "evo-ghidorah-3-headed",
+      "kind": "evolution",
+      "originalEnglishNameKept": true,
+      "originalKindLabelKept": true,
+      "originalIllustrationKept": true,
+      "originalBackgroundRepainted": false,
+      "onlyVietnameseMechanics": true,
+      "iconSources": "original-card-transparent-RGBA-cutouts",
+      "printedRuleTexts": [
+        "Roll có đúng 3 kết quả cùng loại (kể cả Smash ảo): Ghidorah nhận 1 Dice Token."
+      ],
+      "native": [
+        820,
+        827
+      ],
+      "size": [
+        3998,
+        4032
+      ],
+      "ruleSections": [
+        {
+          "lines": 2,
+          "fontPx": 141,
+          "icons": [
+            {
+              "type": "claw",
+              "rect": [
+                3053,
+                2840,
+                3215,
+                2998
+              ]
+            },
+            {
+              "type": "token",
+              "rect": [
+                2503,
+                3036,
+                2668,
+                3194
+              ]
+            }
+          ],
+          "box": [
+            497,
+            2603,
+            3501,
+            3447
+          ],
+          "section": "full"
+        }
+      ],
+      "originalIconsRetainedInVietnameseRules": 2,
+      "backgroundPixelsChangedOutsideRules": 0,
+      "modifiedNativePixels": 66522,
+      "webp4k": "assets/card-scans/atlas-cards/vi-mechanics-only/4k/evo-ghidorah-3-headed.webp",
+      "webpPreview": "assets/card-scans/atlas-cards/vi-mechanics-only/preview/evo-ghidorah-3-headed.webp",
+      "webp4kSha256": "3b1de54677045c78b01705c94db49238c082c5d9a5cf9e9c69103ec6daa73aaf",
+      "sourceNative4k": false
+    },
+    {
+      "id": "evo-ghidorah-cunning-plan",
+      "kind": "evolution",
+      "originalEnglishNameKept": true,
+      "originalKindLabelKept": true,
+      "originalIllustrationKept": true,
+      "originalBackgroundRepainted": false,
+      "onlyVietnameseMechanics": true,
+      "iconSources": "original-card-transparent-RGBA-cutouts",
+      "printedRuleTexts": [
+        "Trước giải quyết xúc xắc, Ghidorah có thể dùng thẻ nhận 1 VP cho mỗi Energy trong Roll."
+      ],
+      "native": [
+        820,
+        827
+      ],
+      "size": [
+        3998,
+        4032
+      ],
+      "ruleSections": [
+        {
+          "lines": 2,
+          "fontPx": 141,
+          "icons": [
+            {
+              "type": "vp",
+              "rect": [
+                1763,
+                3014,
+                1921,
+                3172
+              ]
+            },
+            {
+              "type": "energy",
+              "rect": [
+                2492,
+                3014,
+                2610,
+                3172
+              ]
+            }
+          ],
+          "box": [
+            497,
+            2560,
+            3501,
+            3447
+          ],
+          "section": "full"
+        }
+      ],
+      "originalIconsRetainedInVietnameseRules": 2,
+      "backgroundPixelsChangedOutsideRules": 0,
+      "modifiedNativePixels": 65905,
+      "webp4k": "assets/card-scans/atlas-cards/vi-mechanics-only/4k/evo-ghidorah-cunning-plan.webp",
+      "webpPreview": "assets/card-scans/atlas-cards/vi-mechanics-only/preview/evo-ghidorah-cunning-plan.webp",
+      "webp4kSha256": "e585f94282fe5d475a6ea3e4ffef4ca0abc09aed700b64101b767b70686d2040",
+      "sourceNative4k": false
+    },
+    {
+      "id": "evo-ghidorah-from-another-world",
+      "kind": "evolution",
+      "originalEnglishNameKept": true,
+      "originalKindLabelKept": true,
+      "originalIllustrationKept": true,
+      "originalBackgroundRepainted": false,
+      "onlyVietnameseMechanics": true,
+      "iconSources": "original-card-transparent-RGBA-cutouts",
+      "printedRuleTexts": [
+        "Trước khi khóa Roll trong lượt Ghidorah: có thể dùng thẻ hồi 2 HP và thêm tối đa 2 lần đổ lại."
+      ],
+      "native": [
+        820,
+        827
+      ],
+      "size": [
+        3998,
+        4032
+      ],
+      "ruleSections": [
+        {
+          "lines": 3,
+          "fontPx": 141,
+          "icons": [
+            {
+              "type": "heart",
+              "rect": [
+                1777,
+                2997,
+                1922,
+                3155
+              ]
+            }
+          ],
+          "box": [
+            497,
+            2721,
+            3501,
+            3447
+          ],
+          "section": "full"
+        }
+      ],
+      "originalIconsRetainedInVietnameseRules": 1,
+      "backgroundPixelsChangedOutsideRules": 0,
+      "modifiedNativePixels": 60978,
+      "webp4k": "assets/card-scans/atlas-cards/vi-mechanics-only/4k/evo-ghidorah-from-another-world.webp",
+      "webpPreview": "assets/card-scans/atlas-cards/vi-mechanics-only/preview/evo-ghidorah-from-another-world.webp",
+      "webp4kSha256": "6995684d8910b4c8fd84fc8a10b3324523de7fe16a6b36a1127ed6df7f4ce612",
+      "sourceNative4k": false
+    },
+    {
+      "id": "evo-ghidorah-ghidorah-wings",
+      "kind": "evolution",
+      "originalEnglishNameKept": true,
+      "originalKindLabelKept": true,
+      "originalIllustrationKept": true,
+      "originalBackgroundRepainted": false,
+      "onlyVietnameseMechanics": true,
+      "iconSources": "original-card-transparent-RGBA-cutouts",
+      "printedRuleTexts": [
+        "Đối thủ có đúng 3 mặt xúc xắc vật lý giống nhau: Ghidorah không mất HP do Smash đó."
+      ],
+      "native": [
+        820,
+        827
+      ],
+      "size": [
+        3998,
+        4032
+      ],
+      "ruleSections": [
+        {
+          "lines": 2,
+          "fontPx": 141,
+          "icons": [
+            {
+              "type": "heart",
+              "rect": [
+                2462,
+                2980,
+                2607,
+                3138
+              ]
+            },
+            {
+              "type": "claw",
+              "rect": [
+                2843,
+                2980,
+                3005,
+                3138
+              ]
+            }
+          ],
+          "box": [
+            497,
+            2491,
+            3501,
+            3447
+          ],
+          "section": "full"
+        }
+      ],
+      "originalIconsRetainedInVietnameseRules": 2,
+      "backgroundPixelsChangedOutsideRules": 0,
+      "modifiedNativePixels": 90538,
+      "webp4k": "assets/card-scans/atlas-cards/vi-mechanics-only/4k/evo-ghidorah-ghidorah-wings.webp",
+      "webpPreview": "assets/card-scans/atlas-cards/vi-mechanics-only/preview/evo-ghidorah-ghidorah-wings.webp",
+      "webp4kSha256": "f3ad72629f0efd8c6f2ca53e6a3dd1472d3c494df2c76b898279a963e7933dae",
+      "sourceNative4k": false
+    },
+    {
+      "id": "evo-ghidorah-gravity-beam",
+      "kind": "evolution",
+      "originalEnglishNameKept": true,
+      "originalKindLabelKept": true,
+      "originalIllustrationKept": true,
+      "originalBackgroundRepainted": false,
+      "onlyVietnameseMechanics": true,
+      "iconSources": "original-card-transparent-RGBA-cutouts",
+      "printedRuleTexts": [
+        "Ghidorah có đúng 3 kết quả cùng loại (kể cả Smash ảo): thêm 1 Smash vào Roll."
+      ],
+      "native": [
+        820,
+        827
+      ],
+      "size": [
+        3998,
+        4032
+      ],
+      "ruleSections": [
+        {
+          "lines": 2,
+          "fontPx": 141,
+          "icons": [
+            {
+              "type": "claw",
+              "rect": [
+                1129,
+                3036,
+                1291,
+                3194
+              ]
+            },
+            {
+              "type": "claw",
+              "rect": [
+                2120,
+                3036,
+                2282,
+                3194
+              ]
+            }
+          ],
+          "box": [
+            497,
+            2603,
+            3501,
+            3447
+          ],
+          "section": "full"
+        }
+      ],
+      "originalIconsRetainedInVietnameseRules": 2,
+      "backgroundPixelsChangedOutsideRules": 0,
+      "modifiedNativePixels": 62826,
+      "webp4k": "assets/card-scans/atlas-cards/vi-mechanics-only/4k/evo-ghidorah-gravity-beam.webp",
+      "webpPreview": "assets/card-scans/atlas-cards/vi-mechanics-only/preview/evo-ghidorah-gravity-beam.webp",
+      "webp4kSha256": "776656f92d39141901564fae22862d4674a8ea108de9955f312facae512a17c2",
+      "sourceNative4k": false
+    },
+    {
+      "id": "evo-ghidorah-gravity-flux",
+      "kind": "evolution",
+      "originalEnglishNameKept": true,
+      "originalKindLabelKept": true,
+      "originalIllustrationKept": true,
+      "originalBackgroundRepainted": false,
+      "onlyVietnameseMechanics": true,
+      "iconSources": "original-card-transparent-RGBA-cutouts",
+      "printedRuleTexts": [
+        "Trước mất HP do Smash tại Tokyo, Ghidorah có thể ngăn rời nếu HP mục tiêu hơn kẻ đánh."
+      ],
+      "native": [
+        820,
+        827
+      ],
+      "size": [
+        3998,
+        4032
+      ],
+      "ruleSections": [
+        {
+          "lines": 2,
+          "fontPx": 141,
+          "icons": [
+            {
+              "type": "heart",
+              "rect": [
+                1351,
+                2789,
+                1496,
+                2947
+              ]
+            },
+            {
+              "type": "claw",
+              "rect": [
+                1732,
+                2789,
+                1894,
+                2947
+              ]
+            },
+            {
+              "type": "heart",
+              "rect": [
+                1742,
+                2985,
+                1887,
+                3143
+              ]
+            }
+          ],
+          "box": [
+            497,
+            2501,
+            3501,
+            3447
+          ],
+          "section": "full"
+        }
+      ],
+      "originalIconsRetainedInVietnameseRules": 3,
+      "backgroundPixelsChangedOutsideRules": 0,
+      "modifiedNativePixels": 88696,
+      "webp4k": "assets/card-scans/atlas-cards/vi-mechanics-only/4k/evo-ghidorah-gravity-flux.webp",
+      "webpPreview": "assets/card-scans/atlas-cards/vi-mechanics-only/preview/evo-ghidorah-gravity-flux.webp",
+      "webp4kSha256": "8012405e54e32d1564e4e50ee55147e90b2f3947f1578a384ec9e0cd8f51e419",
+      "sourceNative4k": false
+    },
+    {
+      "id": "evo-ghidorah-monster-zero",
+      "kind": "evolution",
+      "originalEnglishNameKept": true,
+      "originalKindLabelKept": true,
+      "originalIllustrationKept": true,
+      "originalBackgroundRepainted": false,
+      "onlyVietnameseMechanics": true,
+      "iconSources": "original-card-transparent-RGBA-cutouts",
+      "printedRuleTexts": [
+        "Roll có đúng 3 kết quả cùng loại (kể cả Smash ảo): chọn nhận 1 VP hoặc 1 HP."
+      ],
+      "native": [
+        820,
+        827
+      ],
+      "size": [
+        3998,
+        4032
+      ],
+      "ruleSections": [
+        {
+          "lines": 2,
+          "fontPx": 141,
+          "icons": [
+            {
+              "type": "claw",
+              "rect": [
+                3053,
+                2842,
+                3215,
+                3000
+              ]
+            },
+            {
+              "type": "vp",
+              "rect": [
+                2047,
+                3038,
+                2205,
+                3196
+              ]
+            },
+            {
+              "type": "heart",
+              "rect": [
+                2706,
+                3038,
+                2851,
+                3196
+              ]
+            }
+          ],
+          "box": [
+            497,
+            2608,
+            3501,
+            3447
+          ],
+          "section": "full"
+        }
+      ],
+      "originalIconsRetainedInVietnameseRules": 3,
+      "backgroundPixelsChangedOutsideRules": 0,
+      "modifiedNativePixels": 66519,
+      "webp4k": "assets/card-scans/atlas-cards/vi-mechanics-only/4k/evo-ghidorah-monster-zero.webp",
+      "webpPreview": "assets/card-scans/atlas-cards/vi-mechanics-only/preview/evo-ghidorah-monster-zero.webp",
+      "webp4kSha256": "c64b1a3d520f64f6de792e476ead123f5ddbd47a9765fcb32ff4687218be7a98",
+      "sourceNative4k": false
+    },
+    {
+      "id": "evo-ghidorah-stomp-from-above",
+      "kind": "evolution",
+      "originalEnglishNameKept": true,
+      "originalKindLabelKept": true,
+      "originalIllustrationKept": true,
+      "originalBackgroundRepainted": false,
+      "onlyVietnameseMechanics": true,
+      "iconSources": "original-card-transparent-RGBA-cutouts",
+      "printedRuleTexts": [
+        "Monster bị Smash của Ghidorah rồi rời Tokyo: có thể dùng thẻ làm Monster đó mất thêm 3 HP."
+      ],
+      "native": [
+        820,
+        827
+      ],
+      "size": [
+        3998,
+        4032
+      ],
+      "ruleSections": [
+        {
+          "lines": 2,
+          "fontPx": 141,
+          "icons": [
+            {
+              "type": "claw",
+              "rect": [
+                1297,
+                2852,
+                1459,
+                3010
+              ]
+            },
+            {
+              "type": "heart",
+              "rect": [
+                3193,
+                3048,
+                3338,
+                3206
+              ]
+            }
+          ],
+          "box": [
+            497,
+            2628,
+            3501,
+            3447
+          ],
+          "section": "full"
+        }
+      ],
+      "originalIconsRetainedInVietnameseRules": 2,
+      "backgroundPixelsChangedOutsideRules": 0,
+      "modifiedNativePixels": 62212,
+      "webp4k": "assets/card-scans/atlas-cards/vi-mechanics-only/4k/evo-ghidorah-stomp-from-above.webp",
+      "webpPreview": "assets/card-scans/atlas-cards/vi-mechanics-only/preview/evo-ghidorah-stomp-from-above.webp",
+      "webp4kSha256": "4984d2ac4acafc36a42e4e647ba3279b5f34d148619e81e94ecf0a0d1e6ddde0",
+      "sourceNative4k": false
+    },
+    {
+      "id": "evo-godzilla-amphibious",
+      "kind": "evolution",
+      "originalEnglishNameKept": true,
+      "originalKindLabelKept": true,
+      "originalIllustrationKept": true,
+      "originalBackgroundRepainted": false,
+      "onlyVietnameseMechanics": true,
+      "iconSources": "original-card-transparent-RGBA-cutouts",
+      "printedRuleTexts": [
+        "Godzilla không thể mất HP khi Evolution này còn hiệu lực. Trong mỗi lượt của Godzilla, chọn bỏ lượt đó để hồi 3 HP hoặc bỏ thẻ Evolution này."
+      ],
+      "native": [
+        820,
+        827
+      ],
+      "size": [
+        3998,
+        4032
+      ],
+      "ruleSections": [
+        {
+          "lines": 4,
+          "fontPx": 141,
+          "icons": [
+            {
+              "type": "heart",
+              "rect": [
+                2114,
+                2610,
+                2259,
+                2768
+              ]
+            },
+            {
+              "type": "heart",
+              "rect": [
+                2324,
+                3002,
+                2469,
+                3160
+              ]
+            }
+          ],
+          "box": [
+            497,
+            2535,
+            3501,
+            3447
+          ],
+          "section": "full"
+        }
+      ],
+      "originalIconsRetainedInVietnameseRules": 2,
+      "backgroundPixelsChangedOutsideRules": 0,
+      "modifiedNativePixels": 93624,
+      "webp4k": "assets/card-scans/atlas-cards/vi-mechanics-only/4k/evo-godzilla-amphibious.webp",
+      "webpPreview": "assets/card-scans/atlas-cards/vi-mechanics-only/preview/evo-godzilla-amphibious.webp",
+      "webp4kSha256": "09ae77f8da3bdd889c4913d1678fa876908edaddab7cd1bc397cca1df754d34f",
+      "sourceNative4k": false
+    },
+    {
+      "id": "evo-godzilla-cultural-ambassador",
+      "kind": "evolution",
+      "originalEnglishNameKept": true,
+      "originalKindLabelKept": true,
+      "originalIllustrationKept": true,
+      "originalBackgroundRepainted": false,
+      "onlyVietnameseMechanics": true,
+      "iconSources": "original-card-transparent-RGBA-cutouts",
+      "printedRuleTexts": [
+        "Nhận thêm 1 VP khi bắt đầu lượt Godzilla tại Tokyo."
+      ],
+      "native": [
+        820,
+        827
+      ],
+      "size": [
+        3998,
+        4032
+      ],
+      "ruleSections": [
+        {
+          "lines": 2,
+          "fontPx": 141,
+          "icons": [
+            {
+              "type": "vp",
+              "rect": [
+                1463,
+                2920,
+                1621,
+                3078
+              ]
+            }
+          ],
+          "box": [
+            497,
+            2764,
+            3501,
+            3447
+          ],
+          "section": "full"
+        }
+      ],
+      "originalIconsRetainedInVietnameseRules": 1,
+      "backgroundPixelsChangedOutsideRules": 0,
+      "modifiedNativePixels": 65909,
+      "webp4k": "assets/card-scans/atlas-cards/vi-mechanics-only/4k/evo-godzilla-cultural-ambassador.webp",
+      "webpPreview": "assets/card-scans/atlas-cards/vi-mechanics-only/preview/evo-godzilla-cultural-ambassador.webp",
+      "webp4kSha256": "f7f27525a1681ef08015ffd24cdea9e89fce12b159aec34948d63021d8f5a99a",
+      "sourceNative4k": false
+    },
+    {
+      "id": "evo-godzilla-hand-to-hand",
+      "kind": "evolution",
+      "originalEnglishNameKept": true,
+      "originalKindLabelKept": true,
+      "originalIllustrationKept": true,
+      "originalBackgroundRepainted": false,
+      "onlyVietnameseMechanics": true,
+      "iconSources": "original-card-transparent-RGBA-cutouts",
+      "printedRuleTexts": [
+        "Bị Smash làm mất HP: Godzilla có thể dùng thẻ phản đòn khiến kẻ đánh mất 3 HP."
+      ],
+      "native": [
+        820,
+        827
+      ],
+      "size": [
+        3998,
+        4032
+      ],
+      "ruleSections": [
+        {
+          "lines": 2,
+          "fontPx": 141,
+          "icons": [
+            {
+              "type": "claw",
+              "rect": [
+                841,
+                2835,
+                1003,
+                2993
+              ]
+            },
+            {
+              "type": "heart",
+              "rect": [
+                1581,
+                2835,
+                1726,
+                2993
+              ]
+            },
+            {
+              "type": "heart",
+              "rect": [
+                2872,
+                3031,
+                3017,
+                3189
+              ]
+            }
+          ],
+          "box": [
+            497,
+            2594,
+            3501,
+            3447
+          ],
+          "section": "full"
+        }
+      ],
+      "originalIconsRetainedInVietnameseRules": 3,
+      "backgroundPixelsChangedOutsideRules": 0,
+      "modifiedNativePixels": 62213,
+      "webp4k": "assets/card-scans/atlas-cards/vi-mechanics-only/4k/evo-godzilla-hand-to-hand.webp",
+      "webpPreview": "assets/card-scans/atlas-cards/vi-mechanics-only/preview/evo-godzilla-hand-to-hand.webp",
+      "webp4kSha256": "c4ac577beb2fb403e86e7e11e11d90df8d3b80e1e4443ff444c56f1760d0490d",
+      "sourceNative4k": false
+    },
+    {
+      "id": "evo-godzilla-heat-ray",
+      "kind": "evolution",
+      "originalEnglishNameKept": true,
+      "originalKindLabelKept": true,
+      "originalIllustrationKept": true,
+      "originalBackgroundRepainted": false,
+      "onlyVietnameseMechanics": true,
+      "iconSources": "original-card-transparent-RGBA-cutouts",
+      "printedRuleTexts": [
+        "Mỗi Monster chịu sát thương từ các mặt Smash mà Godzilla đổ được sẽ mất thêm 1 HP."
+      ],
+      "native": [
+        820,
+        827
+      ],
+      "size": [
+        3998,
+        4032
+      ],
+      "ruleSections": [
+        {
+          "lines": 2,
+          "fontPx": 141,
+          "icons": [
+            {
+              "type": "claw",
+              "rect": [
+                3190,
+                2845,
+                3352,
+                3003
+              ]
+            },
+            {
+              "type": "heart",
+              "rect": [
+                3048,
+                3041,
+                3193,
+                3199
+              ]
+            }
+          ],
+          "box": [
+            497,
+            2613,
+            3501,
+            3447
+          ],
+          "section": "full"
+        }
+      ],
+      "originalIconsRetainedInVietnameseRules": 2,
+      "backgroundPixelsChangedOutsideRules": 0,
+      "modifiedNativePixels": 61599,
+      "webp4k": "assets/card-scans/atlas-cards/vi-mechanics-only/4k/evo-godzilla-heat-ray.webp",
+      "webpPreview": "assets/card-scans/atlas-cards/vi-mechanics-only/preview/evo-godzilla-heat-ray.webp",
+      "webp4kSha256": "fa5aada1695c2d137b36b0377816a4ca8eb65673dd99451b5349b01552e34bc0",
+      "sourceNative4k": false
+    },
+    {
+      "id": "evo-godzilla-it-learns",
+      "kind": "evolution",
+      "originalEnglishNameKept": true,
+      "originalKindLabelKept": true,
+      "originalIllustrationKept": true,
+      "originalBackgroundRepainted": false,
+      "onlyVietnameseMechanics": true,
+      "iconSources": "original-card-transparent-RGBA-cutouts",
+      "printedRuleTexts": [
+        "Nếu Godzilla mua ít nhất 2 Power trong lượt này, có thể dùng thẻ nhận 2 Dice Token."
+      ],
+      "native": [
+        820,
+        827
+      ],
+      "size": [
+        3998,
+        4032
+      ],
+      "ruleSections": [
+        {
+          "lines": 2,
+          "fontPx": 141,
+          "icons": [
+            {
+              "type": "token",
+              "rect": [
+                2788,
+                3034,
+                2953,
+                3192
+              ]
+            }
+          ],
+          "box": [
+            497,
+            2599,
+            3501,
+            3447
+          ],
+          "section": "full"
+        }
+      ],
+      "originalIconsRetainedInVietnameseRules": 1,
+      "backgroundPixelsChangedOutsideRules": 0,
+      "modifiedNativePixels": 63445,
+      "webp4k": "assets/card-scans/atlas-cards/vi-mechanics-only/4k/evo-godzilla-it-learns.webp",
+      "webpPreview": "assets/card-scans/atlas-cards/vi-mechanics-only/preview/evo-godzilla-it-learns.webp",
+      "webp4kSha256": "626ea153742baa6660844c814d16e85c4c21721b1ba480df1c634d37bf14db0f",
+      "sourceNative4k": false
+    },
+    {
+      "id": "evo-godzilla-king-of-monsters",
+      "kind": "evolution",
+      "originalEnglishNameKept": true,
+      "originalKindLabelKept": true,
+      "originalIllustrationKept": true,
+      "originalBackgroundRepainted": false,
+      "onlyVietnameseMechanics": true,
+      "iconSources": "original-card-transparent-RGBA-cutouts",
+      "printedRuleTexts": [
+        "Nếu Godzilla đã loại Monster trong lượt này, có thể dùng thẻ để nhận 5 VP."
+      ],
+      "native": [
+        820,
+        827
+      ],
+      "size": [
+        3998,
+        4032
+      ],
+      "ruleSections": [
+        {
+          "lines": 2,
+          "fontPx": 141,
+          "icons": [
+            {
+              "type": "vp",
+              "rect": [
+                2737,
+                3034,
+                2895,
+                3192
+              ]
+            }
+          ],
+          "box": [
+            497,
+            2599,
+            3501,
+            3447
+          ],
+          "section": "full"
+        }
+      ],
+      "originalIconsRetainedInVietnameseRules": 1,
+      "backgroundPixelsChangedOutsideRules": 0,
+      "modifiedNativePixels": 65906,
+      "webp4k": "assets/card-scans/atlas-cards/vi-mechanics-only/4k/evo-godzilla-king-of-monsters.webp",
+      "webpPreview": "assets/card-scans/atlas-cards/vi-mechanics-only/preview/evo-godzilla-king-of-monsters.webp",
+      "webp4kSha256": "e1a275026d66740c525277b144a6a14d708595adcd8ba90e71f7c27092cfb5ce",
+      "sourceNative4k": false
+    },
+    {
+      "id": "evo-godzilla-regeneration",
+      "kind": "evolution",
+      "originalEnglishNameKept": true,
+      "originalKindLabelKept": true,
+      "originalIllustrationKept": true,
+      "originalBackgroundRepainted": false,
+      "onlyVietnameseMechanics": true,
+      "iconSources": "original-card-transparent-RGBA-cutouts",
+      "printedRuleTexts": [
+        "Mỗi khi Godzilla nhận HP, tăng thêm 1 HP vào lượng HP nhận được."
+      ],
+      "native": [
+        820,
+        827
+      ],
+      "size": [
+        3998,
+        4032
+      ],
+      "ruleSections": [
+        {
+          "lines": 2,
+          "fontPx": 141,
+          "icons": [
+            {
+              "type": "heart",
+              "rect": [
+                1982,
+                2857,
+                2127,
+                3015
+              ]
+            },
+            {
+              "type": "heart",
+              "rect": [
+                2988,
+                2857,
+                3133,
+                3015
+              ]
+            },
+            {
+              "type": "heart",
+              "rect": [
+                1750,
+                3053,
+                1895,
+                3211
+              ]
+            }
+          ],
+          "box": [
+            497,
+            2638,
+            3501,
+            3447
+          ],
+          "section": "full"
+        }
+      ],
+      "originalIconsRetainedInVietnameseRules": 3,
+      "backgroundPixelsChangedOutsideRules": 0,
+      "modifiedNativePixels": 65290,
+      "webp4k": "assets/card-scans/atlas-cards/vi-mechanics-only/4k/evo-godzilla-regeneration.webp",
+      "webpPreview": "assets/card-scans/atlas-cards/vi-mechanics-only/preview/evo-godzilla-regeneration.webp",
+      "webp4kSha256": "69e4a264f120ff17bd6d78b7809ca71b27beba7a0da3a52c4446d34fac3a72cf",
+      "sourceNative4k": false
+    },
+    {
+      "id": "evo-godzilla-rugged-armor",
+      "kind": "evolution",
+      "originalEnglishNameKept": true,
+      "originalKindLabelKept": true,
+      "originalIllustrationKept": true,
+      "originalBackgroundRepainted": false,
+      "onlyVietnameseMechanics": true,
+      "iconSources": "original-card-transparent-RGBA-cutouts",
+      "printedRuleTexts": [
+        "Có thể úp thẻ Evolution này để ngăn mất 1 HP từ một lần mất HP sắp xảy ra; lật ngửa lại vào đầu lượt Godzilla."
+      ],
+      "native": [
+        820,
+        827
+      ],
+      "size": [
+        3998,
+        4032
+      ],
+      "ruleSections": [
+        {
+          "lines": 3,
+          "fontPx": 141,
+          "icons": [
+            {
+              "type": "heart",
+              "rect": [
+                3279,
+                2644,
+                3424,
+                2802
+              ]
+            },
+            {
+              "type": "heart",
+              "rect": [
+                1534,
+                2840,
+                1679,
+                2998
+              ]
+            }
+          ],
+          "box": [
+            497,
+            2408,
+            3501,
+            3447
+          ],
+          "section": "full"
+        }
+      ],
+      "originalIconsRetainedInVietnameseRules": 2,
+      "backgroundPixelsChangedOutsideRules": 0,
+      "modifiedNativePixels": 118877,
+      "webp4k": "assets/card-scans/atlas-cards/vi-mechanics-only/4k/evo-godzilla-rugged-armor.webp",
+      "webpPreview": "assets/card-scans/atlas-cards/vi-mechanics-only/preview/evo-godzilla-rugged-armor.webp",
+      "webp4kSha256": "96ad01b896f3c7175bdddf9aa273148d2b7e989ea0ee608b8bcec5379231e655",
+      "sourceNative4k": false
+    },
+    {
+      "id": "evo-hedorah-amorphous",
+      "kind": "evolution",
+      "originalEnglishNameKept": true,
+      "originalKindLabelKept": true,
+      "originalIllustrationKept": true,
+      "originalBackgroundRepainted": false,
+      "onlyVietnameseMechanics": true,
+      "iconSources": "original-card-transparent-RGBA-cutouts",
+      "printedRuleTexts": [
+        "Tổng lượng HP bạn mất trong một lượt bị giới hạn tối đa 4 HP."
+      ],
+      "native": [
+        820,
+        827
+      ],
+      "size": [
+        3998,
+        4032
+      ],
+      "ruleSections": [
+        {
+          "lines": 2,
+          "fontPx": 141,
+          "icons": [
+            {
+              "type": "heart",
+              "rect": [
+                1365,
+                2816,
+                1510,
+                2974
+              ]
+            },
+            {
+              "type": "heart",
+              "rect": [
+                2294,
+                3012,
+                2439,
+                3170
+              ]
+            }
+          ],
+          "box": [
+            497,
+            2555,
+            3501,
+            3447
+          ],
+          "section": "full"
+        }
+      ],
+      "originalIconsRetainedInVietnameseRules": 2,
+      "backgroundPixelsChangedOutsideRules": 0,
+      "modifiedNativePixels": 65292,
+      "webp4k": "assets/card-scans/atlas-cards/vi-mechanics-only/4k/evo-hedorah-amorphous.webp",
+      "webpPreview": "assets/card-scans/atlas-cards/vi-mechanics-only/preview/evo-hedorah-amorphous.webp",
+      "webp4kSha256": "c4f6d948c4220f395311f76eac824a87bbfd69424f299dfcf93b6a5ace805aca",
+      "sourceNative4k": false
+    },
+    {
+      "id": "evo-hedorah-cat-eyes",
+      "kind": "evolution",
+      "originalEnglishNameKept": true,
+      "originalKindLabelKept": true,
+      "originalIllustrationKept": true,
+      "originalBackgroundRepainted": false,
+      "onlyVietnameseMechanics": true,
+      "iconSources": "original-card-transparent-RGBA-cutouts",
+      "printedRuleTexts": [
+        "Hedorah ở Tokyo: mỗi Roll đối thủ, có thể chọn đúng 1 xúc xắc buộc đổ lại (tối đa 1 lần)."
+      ],
+      "native": [
+        820,
+        827
+      ],
+      "size": [
+        3998,
+        4032
+      ],
+      "ruleSections": [
+        {
+          "lines": 2,
+          "fontPx": 141,
+          "icons": [],
+          "box": [
+            497,
+            2472,
+            3501,
+            3447
+          ],
+          "section": "full"
+        }
+      ],
+      "originalIconsRetainedInVietnameseRules": 0,
+      "backgroundPixelsChangedOutsideRules": 0,
+      "modifiedNativePixels": 89933,
+      "webp4k": "assets/card-scans/atlas-cards/vi-mechanics-only/4k/evo-hedorah-cat-eyes.webp",
+      "webpPreview": "assets/card-scans/atlas-cards/vi-mechanics-only/preview/evo-hedorah-cat-eyes.webp",
+      "webp4kSha256": "eaf9676736a720bb14918be6f05e6bfcc5d30a9ce05d0e467008a8b25196f71f",
+      "sourceNative4k": false
+    },
+    {
+      "id": "evo-hedorah-filth-eater",
+      "kind": "evolution",
+      "originalEnglishNameKept": true,
+      "originalKindLabelKept": true,
+      "originalIllustrationKept": true,
+      "originalBackgroundRepainted": false,
+      "onlyVietnameseMechanics": true,
+      "iconSources": "original-card-transparent-RGBA-cutouts",
+      "printedRuleTexts": [
+        "Monster khác khóa Roll còn xúc xắc chưa giải quyết: Hedorah nhận 1 Energy trước nhóm đầu (1 lần/Roll)."
+      ],
+      "native": [
+        820,
+        827
+      ],
+      "size": [
+        3998,
+        4032
+      ],
+      "ruleSections": [
+        {
+          "lines": 3,
+          "fontPx": 141,
+          "icons": [
+            {
+              "type": "energy",
+              "rect": [
+                2069,
+                2911,
+                2187,
+                3069
+              ]
+            }
+          ],
+          "box": [
+            497,
+            2550,
+            3501,
+            3447
+          ],
+          "section": "full"
+        }
+      ],
+      "originalIconsRetainedInVietnameseRules": 1,
+      "backgroundPixelsChangedOutsideRules": 0,
+      "modifiedNativePixels": 65910,
+      "webp4k": "assets/card-scans/atlas-cards/vi-mechanics-only/4k/evo-hedorah-filth-eater.webp",
+      "webpPreview": "assets/card-scans/atlas-cards/vi-mechanics-only/preview/evo-hedorah-filth-eater.webp",
+      "webp4kSha256": "8761f8d9a15e3869f2d4d8cc81883a6c0c134f595505bceca293e1c972692ec4",
+      "sourceNative4k": false
+    },
+    {
+      "id": "evo-hedorah-flooded-streets",
+      "kind": "evolution",
+      "originalEnglishNameKept": true,
+      "originalKindLabelKept": true,
+      "originalIllustrationKept": true,
+      "originalBackgroundRepainted": false,
+      "onlyVietnameseMechanics": true,
+      "iconSources": "original-card-transparent-RGBA-cutouts",
+      "printedRuleTexts": [
+        "Mỗi Monster khác đổ ít hơn 1 xúc xắc. Bỏ thẻ Evolution này ngay khi bạn mất HP."
+      ],
+      "native": [
+        820,
+        827
+      ],
+      "size": [
+        3998,
+        4032
+      ],
+      "ruleSections": [
+        {
+          "lines": 2,
+          "fontPx": 141,
+          "icons": [
+            {
+              "type": "heart",
+              "rect": [
+                2904,
+                3034,
+                3049,
+                3192
+              ]
+            }
+          ],
+          "box": [
+            497,
+            2599,
+            3501,
+            3447
+          ],
+          "section": "full"
+        }
+      ],
+      "originalIconsRetainedInVietnameseRules": 1,
+      "backgroundPixelsChangedOutsideRules": 0,
+      "modifiedNativePixels": 62210,
+      "webp4k": "assets/card-scans/atlas-cards/vi-mechanics-only/4k/evo-hedorah-flooded-streets.webp",
+      "webpPreview": "assets/card-scans/atlas-cards/vi-mechanics-only/preview/evo-hedorah-flooded-streets.webp",
+      "webp4kSha256": "604b5a36505b9e4e8e097180d1ce75f659df6ab46c45bc94c1a8b59f8dc34cd8",
+      "sourceNative4k": false
+    },
+    {
+      "id": "evo-hedorah-from-orion",
+      "kind": "evolution",
+      "originalEnglishNameKept": true,
+      "originalKindLabelKept": true,
+      "originalIllustrationKept": true,
+      "originalBackgroundRepainted": false,
+      "onlyVietnameseMechanics": true,
+      "iconSources": "original-card-transparent-RGBA-cutouts",
+      "printedRuleTexts": [
+        "Nhận tổng cộng 3 đơn vị HP và Energy, tự chia số lượng giữa 2 loại tài nguyên theo ý bạn."
+      ],
+      "native": [
+        820,
+        827
+      ],
+      "size": [
+        3998,
+        4032
+      ],
+      "ruleSections": [
+        {
+          "lines": 2,
+          "fontPx": 141,
+          "icons": [
+            {
+              "type": "heart",
+              "rect": [
+                2194,
+                2835,
+                2339,
+                2993
+              ]
+            },
+            {
+              "type": "energy",
+              "rect": [
+                2567,
+                2835,
+                2685,
+                2993
+              ]
+            }
+          ],
+          "box": [
+            497,
+            2594,
+            3501,
+            3447
+          ],
+          "section": "full"
+        }
+      ],
+      "originalIconsRetainedInVietnameseRules": 2,
+      "backgroundPixelsChangedOutsideRules": 0,
+      "modifiedNativePixels": 62213,
+      "webp4k": "assets/card-scans/atlas-cards/vi-mechanics-only/4k/evo-hedorah-from-orion.webp",
+      "webpPreview": "assets/card-scans/atlas-cards/vi-mechanics-only/preview/evo-hedorah-from-orion.webp",
+      "webp4kSha256": "5ea586c1538b7bd9d3a0422dcd1d69751c9eb78ef90e6592d1b1dc117ad9254c",
+      "sourceNative4k": false
+    },
+    {
+      "id": "evo-hedorah-pollution-spray",
+      "kind": "evolution",
+      "originalEnglishNameKept": true,
+      "originalKindLabelKept": true,
+      "originalIllustrationKept": true,
+      "originalBackgroundRepainted": false,
+      "onlyVietnameseMechanics": true,
+      "iconSources": "original-card-transparent-RGBA-cutouts",
+      "printedRuleTexts": [
+        "Khi Roll của bạn có ít nhất 4 biểu tượng giống nhau, mỗi Monster khác mất 1 HP."
+      ],
+      "native": [
+        820,
+        827
+      ],
+      "size": [
+        3998,
+        4032
+      ],
+      "ruleSections": [
+        {
+          "lines": 2,
+          "fontPx": 141,
+          "icons": [
+            {
+              "type": "heart",
+              "rect": [
+                2874,
+                2970,
+                3019,
+                3128
+              ]
+            }
+          ],
+          "box": [
+            497,
+            2472,
+            3501,
+            3447
+          ],
+          "section": "full"
+        }
+      ],
+      "originalIconsRetainedInVietnameseRules": 1,
+      "backgroundPixelsChangedOutsideRules": 0,
+      "modifiedNativePixels": 89931,
+      "webp4k": "assets/card-scans/atlas-cards/vi-mechanics-only/4k/evo-hedorah-pollution-spray.webp",
+      "webpPreview": "assets/card-scans/atlas-cards/vi-mechanics-only/preview/evo-hedorah-pollution-spray.webp",
+      "webp4kSha256": "0a3a71a930a2872e57f7da5ea4c88b6ab4c52ad2636bf83ea4c7e9d0b20f083c",
+      "sourceNative4k": false
+    },
+    {
+      "id": "evo-hedorah-sludge",
+      "kind": "evolution",
+      "originalEnglishNameKept": true,
+      "originalKindLabelKept": true,
+      "originalIllustrationKept": true,
+      "originalBackgroundRepainted": false,
+      "onlyVietnameseMechanics": true,
+      "iconSources": "original-card-transparent-RGBA-cutouts",
+      "printedRuleTexts": [
+        "Khi Hedorah vào Tokyo, có thể dùng thẻ khiến mọi Monster khác mất 2 HP."
+      ],
+      "native": [
+        820,
+        827
+      ],
+      "size": [
+        3998,
+        4032
+      ],
+      "ruleSections": [
+        {
+          "lines": 2,
+          "fontPx": 141,
+          "icons": [
+            {
+              "type": "heart",
+              "rect": [
+                2678,
+                3021,
+                2823,
+                3179
+              ]
+            }
+          ],
+          "box": [
+            497,
+            2574,
+            3501,
+            3447
+          ],
+          "section": "full"
+        }
+      ],
+      "originalIconsRetainedInVietnameseRules": 1,
+      "backgroundPixelsChangedOutsideRules": 0,
+      "modifiedNativePixels": 61594,
+      "webp4k": "assets/card-scans/atlas-cards/vi-mechanics-only/4k/evo-hedorah-sludge.webp",
+      "webpPreview": "assets/card-scans/atlas-cards/vi-mechanics-only/preview/evo-hedorah-sludge.webp",
+      "webp4kSha256": "1dee92d701742a1bb4170007cd7f4ea82815790559ffbe7adcef9afaeb695671",
+      "sourceNative4k": false
+    },
+    {
+      "id": "evo-hedorah-wires-in-the-city",
+      "kind": "evolution",
+      "originalEnglishNameKept": true,
+      "originalKindLabelKept": true,
+      "originalIllustrationKept": true,
+      "originalBackgroundRepainted": false,
+      "onlyVietnameseMechanics": true,
+      "iconSources": "original-card-transparent-RGBA-cutouts",
+      "printedRuleTexts": [
+        "Hedorah đầy HP: có thể dùng thẻ một lần nhận 2 Dice Token."
+      ],
+      "native": [
+        820,
+        827
+      ],
+      "size": [
+        3998,
+        4032
+      ],
+      "ruleSections": [
+        {
+          "lines": 2,
+          "fontPx": 141,
+          "icons": [
+            {
+              "type": "heart",
+              "rect": [
+                1399,
+                2884,
+                1544,
+                3042
+              ]
+            },
+            {
+              "type": "token",
+              "rect": [
+                1956,
+                3080,
+                2121,
+                3238
+              ]
+            }
+          ],
+          "box": [
+            497,
+            2691,
+            3501,
+            3447
+          ],
+          "section": "full"
+        }
+      ],
+      "originalIconsRetainedInVietnameseRules": 2,
+      "backgroundPixelsChangedOutsideRules": 0,
+      "modifiedNativePixels": 36341,
+      "webp4k": "assets/card-scans/atlas-cards/vi-mechanics-only/4k/evo-hedorah-wires-in-the-city.webp",
+      "webpPreview": "assets/card-scans/atlas-cards/vi-mechanics-only/preview/evo-hedorah-wires-in-the-city.webp",
+      "webp4kSha256": "491b6a127f99f387b4652d41fbb9ce04dea199f624463621677a361a433c2607",
+      "sourceNative4k": false
+    },
+    {
+      "id": "evo-mechagodzilla-absolute-zero-cannon",
+      "kind": "evolution",
+      "originalEnglishNameKept": true,
+      "originalKindLabelKept": true,
+      "originalIllustrationKept": true,
+      "originalBackgroundRepainted": false,
+      "onlyVietnameseMechanics": true,
+      "iconSources": "original-card-transparent-RGBA-cutouts",
+      "printedRuleTexts": [
+        "Sau khi Smash khiến Monster mất HP: phải chọn 1 mục tiêu đã trúng để gắn thẻ; lượt sau họ đổ ít hơn 1 xúc xắc rồi trả lại."
+      ],
+      "native": [
+        820,
+        827
+      ],
+      "size": [
+        3998,
+        4032
+      ],
+      "ruleSections": [
+        {
+          "lines": 3,
+          "fontPx": 141,
+          "icons": [
+            {
+              "type": "claw",
+              "rect": [
+                1078,
+                2747,
+                1240,
+                2905
+              ]
+            },
+            {
+              "type": "heart",
+              "rect": [
+                2478,
+                2747,
+                2623,
+                2905
+              ]
+            }
+          ],
+          "box": [
+            497,
+            2613,
+            3501,
+            3447
+          ],
+          "section": "full"
+        }
+      ],
+      "originalIconsRetainedInVietnameseRules": 2,
+      "backgroundPixelsChangedOutsideRules": 0,
+      "modifiedNativePixels": 89931,
+      "webp4k": "assets/card-scans/atlas-cards/vi-mechanics-only/4k/evo-mechagodzilla-absolute-zero-cannon.webp",
+      "webpPreview": "assets/card-scans/atlas-cards/vi-mechanics-only/preview/evo-mechagodzilla-absolute-zero-cannon.webp",
+      "webp4kSha256": "883e6364cc639a7c86a0ba35a48c7dcd2ba014e5bf31a38b85cbbda46fddd0cd",
+      "sourceNative4k": false
+    },
+    {
+      "id": "evo-mechagodzilla-airlift",
+      "kind": "evolution",
+      "originalEnglishNameKept": true,
+      "originalKindLabelKept": true,
+      "originalIllustrationKept": true,
+      "originalBackgroundRepainted": false,
+      "onlyVietnameseMechanics": true,
+      "iconSources": "original-card-transparent-RGBA-cutouts",
+      "printedRuleTexts": [
+        "Khi Monster khác sắp vào Tokyo, Mechagodzilla có thể dùng thẻ này vào đúng vị trí thay họ."
+      ],
+      "native": [
+        820,
+        827
+      ],
+      "size": [
+        3998,
+        4032
+      ],
+      "ruleSections": [
+        {
+          "lines": 3,
+          "fontPx": 141,
+          "icons": [],
+          "box": [
+            497,
+            2579,
+            3501,
+            3447
+          ],
+          "section": "full"
+        }
+      ],
+      "originalIconsRetainedInVietnameseRules": 0,
+      "backgroundPixelsChangedOutsideRules": 0,
+      "modifiedNativePixels": 65294,
+      "webp4k": "assets/card-scans/atlas-cards/vi-mechanics-only/4k/evo-mechagodzilla-airlift.webp",
+      "webpPreview": "assets/card-scans/atlas-cards/vi-mechanics-only/preview/evo-mechagodzilla-airlift.webp",
+      "webp4kSha256": "d6f4c73d326f8acf9d6baba92ab64400aa4d1f897251dfc6a8a76fc82f49ce54",
+      "sourceNative4k": false
+    },
+    {
+      "id": "evo-mechagodzilla-built-for-defense",
+      "kind": "evolution",
+      "originalEnglishNameKept": true,
+      "originalKindLabelKept": true,
+      "originalIllustrationKept": true,
+      "originalBackgroundRepainted": false,
+      "onlyVietnameseMechanics": true,
+      "iconSources": "original-card-transparent-RGBA-cutouts",
+      "printedRuleTexts": [
+        "Nhận 1 VP khi một Monster rời Tokyo trong lượt của bạn."
+      ],
+      "native": [
+        820,
+        827
+      ],
+      "size": [
+        3998,
+        4032
+      ],
+      "ruleSections": [
+        {
+          "lines": 2,
+          "fontPx": 141,
+          "icons": [
+            {
+              "type": "vp",
+              "rect": [
+                1149,
+                2842,
+                1307,
+                3000
+              ]
+            }
+          ],
+          "box": [
+            497,
+            2608,
+            3501,
+            3447
+          ],
+          "section": "full"
+        }
+      ],
+      "originalIconsRetainedInVietnameseRules": 1,
+      "backgroundPixelsChangedOutsideRules": 0,
+      "modifiedNativePixels": 65295,
+      "webp4k": "assets/card-scans/atlas-cards/vi-mechanics-only/4k/evo-mechagodzilla-built-for-defense.webp",
+      "webpPreview": "assets/card-scans/atlas-cards/vi-mechanics-only/preview/evo-mechagodzilla-built-for-defense.webp",
+      "webp4kSha256": "37319f004a6987bca0bf5d569ecc600be5fbe85c54a450af56089cada5ef5b11",
+      "sourceNative4k": false
+    },
+    {
+      "id": "evo-mechagodzilla-doesn-t-need-to-hide",
+      "kind": "evolution",
+      "originalEnglishNameKept": true,
+      "originalKindLabelKept": true,
+      "originalIllustrationKept": true,
+      "originalBackgroundRepainted": false,
+      "onlyVietnameseMechanics": true,
+      "iconSources": "original-card-transparent-RGBA-cutouts",
+      "printedRuleTexts": [
+        "Tiêu 2 Energy để ngăn toàn bộ lượng HP mà bạn sẽ mất trong phần còn lại của lượt hiện tại."
+      ],
+      "native": [
+        820,
+        827
+      ],
+      "size": [
+        3998,
+        4032
+      ],
+      "ruleSections": [
+        {
+          "lines": 2,
+          "fontPx": 141,
+          "icons": [
+            {
+              "type": "energy",
+              "rect": [
+                980,
+                2908,
+                1098,
+                3066
+              ]
+            },
+            {
+              "type": "heart",
+              "rect": [
+                2606,
+                2908,
+                2751,
+                3066
+              ]
+            }
+          ],
+          "box": [
+            497,
+            2740,
+            3501,
+            3447
+          ],
+          "section": "full"
+        }
+      ],
+      "originalIconsRetainedInVietnameseRules": 2,
+      "backgroundPixelsChangedOutsideRules": 0,
+      "modifiedNativePixels": 60984,
+      "webp4k": "assets/card-scans/atlas-cards/vi-mechanics-only/4k/evo-mechagodzilla-doesn-t-need-to-hide.webp",
+      "webpPreview": "assets/card-scans/atlas-cards/vi-mechanics-only/preview/evo-mechagodzilla-doesn-t-need-to-hide.webp",
+      "webp4kSha256": "7b02d5354a48d281e19a4151c914030e11872bff56373d50bdf67c84709cea73",
+      "sourceNative4k": false
+    },
+    {
+      "id": "evo-mechagodzilla-heavily-armed",
+      "kind": "evolution",
+      "originalEnglishNameKept": true,
+      "originalKindLabelKept": true,
+      "originalIllustrationKept": true,
+      "originalBackgroundRepainted": false,
+      "onlyVietnameseMechanics": true,
+      "iconSources": "original-card-transparent-RGBA-cutouts",
+      "printedRuleTexts": [
+        "Mọi Monster hiện đang đầy HP mất 3 HP; nếu Godzilla có mặt trong ván, chính các Monster đó mất thêm 1 HP."
+      ],
+      "native": [
+        820,
+        827
+      ],
+      "size": [
+        3998,
+        4032
+      ],
+      "ruleSections": [
+        {
+          "lines": 3,
+          "fontPx": 141,
+          "icons": [
+            {
+              "type": "heart",
+              "rect": [
+                2351,
+                2683,
+                2496,
+                2841
+              ]
+            },
+            {
+              "type": "heart",
+              "rect": [
+                2927,
+                2683,
+                3072,
+                2841
+              ]
+            },
+            {
+              "type": "heart",
+              "rect": [
+                2376,
+                3075,
+                2521,
+                3233
+              ]
+            }
+          ],
+          "box": [
+            497,
+            2486,
+            3501,
+            3447
+          ],
+          "section": "full"
+        }
+      ],
+      "originalIconsRetainedInVietnameseRules": 3,
+      "backgroundPixelsChangedOutsideRules": 0,
+      "modifiedNativePixels": 93629,
+      "webp4k": "assets/card-scans/atlas-cards/vi-mechanics-only/4k/evo-mechagodzilla-heavily-armed.webp",
+      "webpPreview": "assets/card-scans/atlas-cards/vi-mechanics-only/preview/evo-mechagodzilla-heavily-armed.webp",
+      "webp4kSha256": "24732416f58c0472b2517f7d71345d65e77875e5ee6faf35dca597c305e0b197",
+      "sourceNative4k": false
+    },
+    {
+      "id": "evo-mechagodzilla-internal-reactor",
+      "kind": "evolution",
+      "originalEnglishNameKept": true,
+      "originalKindLabelKept": true,
+      "originalIllustrationKept": true,
+      "originalBackgroundRepainted": false,
+      "onlyVietnameseMechanics": true,
+      "iconSources": "original-card-transparent-RGBA-cutouts",
+      "printedRuleTexts": [
+        "Nhận 1 Energy cho mỗi cặp biểu tượng Energy trong Roll của bạn."
+      ],
+      "native": [
+        820,
+        827
+      ],
+      "size": [
+        3998,
+        4032
+      ],
+      "ruleSections": [
+        {
+          "lines": 2,
+          "fontPx": 141,
+          "icons": [
+            {
+              "type": "energy",
+              "rect": [
+                1166,
+                2850,
+                1284,
+                3008
+              ]
+            },
+            {
+              "type": "energy",
+              "rect": [
+                2847,
+                2850,
+                2965,
+                3008
+              ]
+            }
+          ],
+          "box": [
+            497,
+            2623,
+            3501,
+            3447
+          ],
+          "section": "full"
+        }
+      ],
+      "originalIconsRetainedInVietnameseRules": 2,
+      "backgroundPixelsChangedOutsideRules": 0,
+      "modifiedNativePixels": 62212,
+      "webp4k": "assets/card-scans/atlas-cards/vi-mechanics-only/4k/evo-mechagodzilla-internal-reactor.webp",
+      "webpPreview": "assets/card-scans/atlas-cards/vi-mechanics-only/preview/evo-mechagodzilla-internal-reactor.webp",
+      "webp4kSha256": "a7bae7d38e6f778e540134d6d4e157f9a5c4d051044a8b4a54d4c4be61283668",
+      "sourceNative4k": false
+    },
+    {
+      "id": "evo-mechagodzilla-rail-guns",
+      "kind": "evolution",
+      "originalEnglishNameKept": true,
+      "originalKindLabelKept": true,
+      "originalIllustrationKept": true,
+      "originalBackgroundRepainted": false,
+      "onlyVietnameseMechanics": true,
+      "iconSources": "original-card-transparent-RGBA-cutouts",
+      "printedRuleTexts": [
+        "Trước giải quyết Roll có Claw, có thể tiêu 2 Energy để thêm 2 Claw (tối đa 1 lần/Roll)."
+      ],
+      "native": [
+        820,
+        827
+      ],
+      "size": [
+        3998,
+        4032
+      ],
+      "ruleSections": [
+        {
+          "lines": 2,
+          "fontPx": 141,
+          "icons": [
+            {
+              "type": "claw",
+              "rect": [
+                2089,
+                2777,
+                2251,
+                2935
+              ]
+            },
+            {
+              "type": "energy",
+              "rect": [
+                3135,
+                2777,
+                3253,
+                2935
+              ]
+            },
+            {
+              "type": "claw",
+              "rect": [
+                1562,
+                2973,
+                1724,
+                3131
+              ]
+            }
+          ],
+          "box": [
+            497,
+            2477,
+            3501,
+            3447
+          ],
+          "section": "full"
+        }
+      ],
+      "originalIconsRetainedInVietnameseRules": 3,
+      "backgroundPixelsChangedOutsideRules": 0,
+      "modifiedNativePixels": 90549,
+      "webp4k": "assets/card-scans/atlas-cards/vi-mechanics-only/4k/evo-mechagodzilla-rail-guns.webp",
+      "webpPreview": "assets/card-scans/atlas-cards/vi-mechanics-only/preview/evo-mechagodzilla-rail-guns.webp",
+      "webp4kSha256": "aa7c5052c54a3964789aeb9635aaa33d0e95941ff87c1e96f4c558543840ad46",
+      "sourceNative4k": false
+    },
+    {
+      "id": "evo-mechagodzilla-twin-masers",
+      "kind": "evolution",
+      "originalEnglishNameKept": true,
+      "originalKindLabelKept": true,
+      "originalIllustrationKept": true,
+      "originalBackgroundRepainted": false,
+      "onlyVietnameseMechanics": true,
+      "iconSources": "original-card-transparent-RGBA-cutouts",
+      "printedRuleTexts": [
+        "Roll có ít nhất 3 Claw hiệu lực (kể cả Smash ảo): chọn 2 Monster cạnh nhau, có thể gồm bạn; mỗi con mất 1 HP."
+      ],
+      "native": [
+        820,
+        827
+      ],
+      "size": [
+        3998,
+        4032
+      ],
+      "ruleSections": [
+        {
+          "lines": 3,
+          "fontPx": 141,
+          "icons": [
+            {
+              "type": "claw",
+              "rect": [
+                1683,
+                2686,
+                1845,
+                2844
+              ]
+            },
+            {
+              "type": "claw",
+              "rect": [
+                2849,
+                2686,
+                3011,
+                2844
+              ]
+            },
+            {
+              "type": "heart",
+              "rect": [
+                2368,
+                3078,
+                2513,
+                3236
+              ]
+            }
+          ],
+          "box": [
+            497,
+            2491,
+            3501,
+            3447
+          ],
+          "section": "full"
+        }
+      ],
+      "originalIconsRetainedInVietnameseRules": 3,
+      "backgroundPixelsChangedOutsideRules": 0,
+      "modifiedNativePixels": 90549,
+      "webp4k": "assets/card-scans/atlas-cards/vi-mechanics-only/4k/evo-mechagodzilla-twin-masers.webp",
+      "webpPreview": "assets/card-scans/atlas-cards/vi-mechanics-only/preview/evo-mechagodzilla-twin-masers.webp",
+      "webp4kSha256": "b21646cfcb9d7bf80a74ad5885f83948d3c4f486aa9075c6eeb42ae4f26d2fb3",
+      "sourceNative4k": false
+    },
+    {
+      "id": "evo-mothra-caterpillar-form",
+      "kind": "evolution",
+      "originalEnglishNameKept": true,
+      "originalKindLabelKept": true,
+      "originalIllustrationKept": true,
+      "originalBackgroundRepainted": false,
+      "onlyVietnameseMechanics": true,
+      "iconSources": "original-card-transparent-RGBA-cutouts",
+      "printedRuleTexts": [
+        "Mothra có thể tính các kết quả xúc xắc Smash như kết quả Heart."
+      ],
+      "native": [
+        820,
+        827
+      ],
+      "size": [
+        3998,
+        4032
+      ],
+      "ruleSections": [
+        {
+          "lines": 2,
+          "fontPx": 141,
+          "icons": [
+            {
+              "type": "claw",
+              "rect": [
+                2999,
+                2899,
+                3161,
+                3057
+              ]
+            },
+            {
+              "type": "heart",
+              "rect": [
+                2157,
+                3095,
+                2302,
+                3253
+              ]
+            }
+          ],
+          "box": [
+            497,
+            2721,
+            3501,
+            3447
+          ],
+          "section": "full"
+        }
+      ],
+      "originalIconsRetainedInVietnameseRules": 2,
+      "backgroundPixelsChangedOutsideRules": 0,
+      "modifiedNativePixels": 32647,
+      "webp4k": "assets/card-scans/atlas-cards/vi-mechanics-only/4k/evo-mothra-caterpillar-form.webp",
+      "webpPreview": "assets/card-scans/atlas-cards/vi-mechanics-only/preview/evo-mothra-caterpillar-form.webp",
+      "webp4kSha256": "cf2a2920d2af568f0ffce66cecb99b3ec7a13bea67070178ca85e2b43f9317a8",
+      "sourceNative4k": false
+    },
+    {
+      "id": "evo-mothra-defender",
+      "kind": "evolution",
+      "originalEnglishNameKept": true,
+      "originalKindLabelKept": true,
+      "originalIllustrationKept": true,
+      "originalBackgroundRepainted": false,
+      "onlyVietnameseMechanics": true,
+      "iconSources": "original-card-transparent-RGBA-cutouts",
+      "printedRuleTexts": [
+        "Mothra mất ít nhất 3 HP do Smash tại Tokyo và ở lại: có thể dùng thẻ nhận 3 VP."
+      ],
+      "native": [
+        820,
+        827
+      ],
+      "size": [
+        3998,
+        4032
+      ],
+      "ruleSections": [
+        {
+          "lines": 2,
+          "fontPx": 141,
+          "icons": [
+            {
+              "type": "heart",
+              "rect": [
+                1911,
+                2833,
+                2056,
+                2991
+              ]
+            },
+            {
+              "type": "claw",
+              "rect": [
+                2291,
+                2833,
+                2453,
+                2991
+              ]
+            },
+            {
+              "type": "vp",
+              "rect": [
+                2749,
+                3029,
+                2907,
+                3187
+              ]
+            }
+          ],
+          "box": [
+            497,
+            2589,
+            3501,
+            3447
+          ],
+          "section": "full"
+        }
+      ],
+      "originalIconsRetainedInVietnameseRules": 3,
+      "backgroundPixelsChangedOutsideRules": 0,
+      "modifiedNativePixels": 62209,
+      "webp4k": "assets/card-scans/atlas-cards/vi-mechanics-only/4k/evo-mothra-defender.webp",
+      "webpPreview": "assets/card-scans/atlas-cards/vi-mechanics-only/preview/evo-mothra-defender.webp",
+      "webp4kSha256": "bb55b3dc47b7bcf27192d1945dbe250f4aca56314eb834aed61b50878b742cee",
+      "sourceNative4k": false
+    },
+    {
+      "id": "evo-mothra-energy-beams",
+      "kind": "evolution",
+      "originalEnglishNameKept": true,
+      "originalKindLabelKept": true,
+      "originalIllustrationKept": true,
+      "originalBackgroundRepainted": false,
+      "onlyVietnameseMechanics": true,
+      "iconSources": "original-card-transparent-RGBA-cutouts",
+      "printedRuleTexts": [
+        "Trước khi Mothra giải quyết xúc xắc, Mothra có thể đổi 1 kết quả xúc xắc thành Smash."
+      ],
+      "native": [
+        820,
+        827
+      ],
+      "size": [
+        3998,
+        4032
+      ],
+      "ruleSections": [
+        {
+          "lines": 2,
+          "fontPx": 141,
+          "icons": [
+            {
+              "type": "claw",
+              "rect": [
+                2987,
+                3034,
+                3149,
+                3192
+              ]
+            }
+          ],
+          "box": [
+            497,
+            2599,
+            3501,
+            3447
+          ],
+          "section": "full"
+        }
+      ],
+      "originalIconsRetainedInVietnameseRules": 1,
+      "backgroundPixelsChangedOutsideRules": 0,
+      "modifiedNativePixels": 65907,
+      "webp4k": "assets/card-scans/atlas-cards/vi-mechanics-only/4k/evo-mothra-energy-beams.webp",
+      "webpPreview": "assets/card-scans/atlas-cards/vi-mechanics-only/preview/evo-mothra-energy-beams.webp",
+      "webp4kSha256": "24b9fdc9a5b2c4ddd7ff653ba0b42ed7da4c83abca5475a70520bd8c6badf3c2",
+      "sourceNative4k": false
+    },
+    {
+      "id": "evo-mothra-moth-wings",
+      "kind": "evolution",
+      "originalEnglishNameKept": true,
+      "originalKindLabelKept": true,
+      "originalIllustrationKept": true,
+      "originalBackgroundRepainted": false,
+      "onlyVietnameseMechanics": true,
+      "iconSources": "original-card-transparent-RGBA-cutouts",
+      "printedRuleTexts": [
+        "Monster có kết quả Smash đổ được khiến Mothra mất HP phải trả 1 Energy; nếu không, Mothra không mất HP từ đòn đó."
+      ],
+      "native": [
+        820,
+        827
+      ],
+      "size": [
+        3998,
+        4032
+      ],
+      "ruleSections": [
+        {
+          "lines": 3,
+          "fontPx": 141,
+          "icons": [
+            {
+              "type": "claw",
+              "rect": [
+                1826,
+                2691,
+                1988,
+                2849
+              ]
+            },
+            {
+              "type": "heart",
+              "rect": [
+                835,
+                2887,
+                980,
+                3045
+              ]
+            },
+            {
+              "type": "energy",
+              "rect": [
+                1645,
+                2887,
+                1763,
+                3045
+              ]
+            },
+            {
+              "type": "heart",
+              "rect": [
+                1723,
+                3083,
+                1868,
+                3241
+              ]
+            }
+          ],
+          "box": [
+            497,
+            2501,
+            3501,
+            3447
+          ],
+          "section": "full"
+        }
+      ],
+      "originalIconsRetainedInVietnameseRules": 4,
+      "backgroundPixelsChangedOutsideRules": 0,
+      "modifiedNativePixels": 89931,
+      "webp4k": "assets/card-scans/atlas-cards/vi-mechanics-only/4k/evo-mothra-moth-wings.webp",
+      "webpPreview": "assets/card-scans/atlas-cards/vi-mechanics-only/preview/evo-mothra-moth-wings.webp",
+      "webp4kSha256": "4bb508512e2d652024e0cf9c5c465b7428bcca9362685e4e92643afa9d9747ee",
+      "sourceNative4k": false
+    },
+    {
+      "id": "evo-mothra-night-flight",
+      "kind": "evolution",
+      "originalEnglishNameKept": true,
+      "originalKindLabelKept": true,
+      "originalIllustrationKept": true,
+      "originalBackgroundRepainted": false,
+      "onlyVietnameseMechanics": true,
+      "iconSources": "original-card-transparent-RGBA-cutouts",
+      "printedRuleTexts": [
+        "Nhận 3 Energy."
+      ],
+      "native": [
+        820,
+        827
+      ],
+      "size": [
+        3998,
+        4032
+      ],
+      "ruleSections": [
+        {
+          "lines": 1,
+          "fontPx": 141,
+          "icons": [
+            {
+              "type": "energy",
+              "rect": [
+                2167,
+                2994,
+                2285,
+                3152
+              ]
+            }
+          ],
+          "box": [
+            497,
+            2716,
+            3501,
+            3447
+          ],
+          "section": "full"
+        }
+      ],
+      "originalIconsRetainedInVietnameseRules": 1,
+      "backgroundPixelsChangedOutsideRules": 0,
+      "modifiedNativePixels": 31411,
+      "webp4k": "assets/card-scans/atlas-cards/vi-mechanics-only/4k/evo-mothra-night-flight.webp",
+      "webpPreview": "assets/card-scans/atlas-cards/vi-mechanics-only/preview/evo-mothra-night-flight.webp",
+      "webp4kSha256": "15258f842ad125aa32531368c08ddd1f6ea021851b571c3e2ea43e7c98cef213",
+      "sourceNative4k": false
+    },
+    {
+      "id": "evo-mothra-rebirth",
+      "kind": "evolution",
+      "originalEnglishNameKept": true,
+      "originalKindLabelKept": true,
+      "originalIllustrationKept": true,
+      "originalBackgroundRepainted": false,
+      "onlyVietnameseMechanics": true,
+      "iconSources": "original-card-transparent-RGBA-cutouts",
+      "printedRuleTexts": [
+        "Mothra sắp bị loại: có thể tiêu 5 VP để đặt HP thành đúng 8 và tiếp tục chơi."
+      ],
+      "native": [
+        820,
+        827
+      ],
+      "size": [
+        3998,
+        4032
+      ],
+      "ruleSections": [
+        {
+          "lines": 2,
+          "fontPx": 141,
+          "icons": [
+            {
+              "type": "vp",
+              "rect": [
+                2610,
+                2847,
+                2768,
+                3005
+              ]
+            },
+            {
+              "type": "heart",
+              "rect": [
+                3237,
+                2847,
+                3382,
+                3005
+              ]
+            }
+          ],
+          "box": [
+            497,
+            2618,
+            3501,
+            3447
+          ],
+          "section": "full"
+        }
+      ],
+      "originalIconsRetainedInVietnameseRules": 2,
+      "backgroundPixelsChangedOutsideRules": 0,
+      "modifiedNativePixels": 66525,
+      "webp4k": "assets/card-scans/atlas-cards/vi-mechanics-only/4k/evo-mothra-rebirth.webp",
+      "webpPreview": "assets/card-scans/atlas-cards/vi-mechanics-only/preview/evo-mothra-rebirth.webp",
+      "webp4kSha256": "79a1f9d6f7b1badba67afdd6119375e39be993e8b7d03adc0bf1534004d12a89",
+      "sourceNative4k": false
+    },
+    {
+      "id": "evo-mothra-rescue-priestess",
+      "kind": "evolution",
+      "originalEnglishNameKept": true,
+      "originalKindLabelKept": true,
+      "originalIllustrationKept": true,
+      "originalBackgroundRepainted": false,
+      "onlyVietnameseMechanics": true,
+      "iconSources": "original-card-transparent-RGBA-cutouts",
+      "printedRuleTexts": [
+        "Khi Mothra bắt đầu lượt tại Tokyo, Mothra có thể nhận 4 VP."
+      ],
+      "native": [
+        820,
+        827
+      ],
+      "size": [
+        3998,
+        4032
+      ],
+      "ruleSections": [
+        {
+          "lines": 2,
+          "fontPx": 141,
+          "icons": [
+            {
+              "type": "vp",
+              "rect": [
+                2252,
+                3034,
+                2410,
+                3192
+              ]
+            }
+          ],
+          "box": [
+            497,
+            2599,
+            3501,
+            3447
+          ],
+          "section": "full"
+        }
+      ],
+      "originalIconsRetainedInVietnameseRules": 1,
+      "backgroundPixelsChangedOutsideRules": 0,
+      "modifiedNativePixels": 61600,
+      "webp4k": "assets/card-scans/atlas-cards/vi-mechanics-only/4k/evo-mothra-rescue-priestess.webp",
+      "webpPreview": "assets/card-scans/atlas-cards/vi-mechanics-only/preview/evo-mothra-rescue-priestess.webp",
+      "webp4kSha256": "46f025a048dad6f0af115c1aacd53cff45c26dfeb1df930e012cf97e7b64dabd",
+      "sourceNative4k": false
+    },
+    {
+      "id": "evo-mothra-shobijin",
+      "kind": "evolution",
+      "originalEnglishNameKept": true,
+      "originalKindLabelKept": true,
+      "originalIllustrationKept": true,
+      "originalBackgroundRepainted": false,
+      "onlyVietnameseMechanics": true,
+      "iconSources": "original-card-transparent-RGBA-cutouts",
+      "printedRuleTexts": [
+        "Mỗi lượt 1 lần, Mothra có thể đổ lại toàn bộ xúc xắc đang là Smash."
+      ],
+      "native": [
+        820,
+        827
+      ],
+      "size": [
+        3998,
+        4032
+      ],
+      "ruleSections": [
+        {
+          "lines": 2,
+          "fontPx": 141,
+          "icons": [
+            {
+              "type": "claw",
+              "rect": [
+                2408,
+                3029,
+                2570,
+                3187
+              ]
+            }
+          ],
+          "box": [
+            497,
+            2589,
+            3501,
+            3447
+          ],
+          "section": "full"
+        }
+      ],
+      "originalIconsRetainedInVietnameseRules": 1,
+      "backgroundPixelsChangedOutsideRules": 0,
+      "modifiedNativePixels": 64673,
+      "webp4k": "assets/card-scans/atlas-cards/vi-mechanics-only/4k/evo-mothra-shobijin.webp",
+      "webpPreview": "assets/card-scans/atlas-cards/vi-mechanics-only/preview/evo-mothra-shobijin.webp",
+      "webp4kSha256": "74127722d354d69fedbcfe1de9157b4bde83d5efc497930d6f1e04fdb08939a5",
+      "sourceNative4k": false
+    },
+    {
+      "id": "evo-rodan-high-altitude",
+      "kind": "evolution",
+      "originalEnglishNameKept": true,
+      "originalKindLabelKept": true,
+      "originalIllustrationKept": true,
+      "originalBackgroundRepainted": false,
+      "onlyVietnameseMechanics": true,
+      "iconSources": "original-card-transparent-RGBA-cutouts",
+      "printedRuleTexts": [
+        "Cuối lượt Rodan, nếu Roll đã khóa còn xúc xắc chưa giải quyết, nhận 1 Dice Token (1 lần/lượt)."
+      ],
+      "native": [
+        820,
+        827
+      ],
+      "size": [
+        3998,
+        4032
+      ],
+      "ruleSections": [
+        {
+          "lines": 2,
+          "fontPx": 141,
+          "icons": [
+            {
+              "type": "token",
+              "rect": [
+                2395,
+                3029,
+                2560,
+                3187
+              ]
+            }
+          ],
+          "box": [
+            497,
+            2589,
+            3501,
+            3447
+          ],
+          "section": "full"
+        }
+      ],
+      "originalIconsRetainedInVietnameseRules": 1,
+      "backgroundPixelsChangedOutsideRules": 0,
+      "modifiedNativePixels": 66526,
+      "webp4k": "assets/card-scans/atlas-cards/vi-mechanics-only/4k/evo-rodan-high-altitude.webp",
+      "webpPreview": "assets/card-scans/atlas-cards/vi-mechanics-only/preview/evo-rodan-high-altitude.webp",
+      "webp4kSha256": "3d58eed2ca16da749c9c60b0125eafd6c38cd8ec40872533a99e7acffabca36e",
+      "sourceNative4k": false
+    },
+    {
+      "id": "evo-rodan-opportunist",
+      "kind": "evolution",
+      "originalEnglishNameKept": true,
+      "originalKindLabelKept": true,
+      "originalIllustrationKept": true,
+      "originalBackgroundRepainted": false,
+      "onlyVietnameseMechanics": true,
+      "iconSources": "original-card-transparent-RGBA-cutouts",
+      "printedRuleTexts": [
+        "Khi Monster khác chạm 0 HP, Rodan có thể dùng thẻ nhận 4 VP, kể cả khi Monster ấy được cứu."
+      ],
+      "native": [
+        820,
+        827
+      ],
+      "size": [
+        3998,
+        4032
+      ],
+      "ruleSections": [
+        {
+          "lines": 3,
+          "fontPx": 141,
+          "icons": [
+            {
+              "type": "heart",
+              "rect": [
+                2284,
+                2737,
+                2429,
+                2895
+              ]
+            },
+            {
+              "type": "vp",
+              "rect": [
+                1761,
+                2933,
+                1919,
+                3091
+              ]
+            }
+          ],
+          "box": [
+            497,
+            2594,
+            3501,
+            3447
+          ],
+          "section": "full"
+        }
+      ],
+      "originalIconsRetainedInVietnameseRules": 2,
+      "backgroundPixelsChangedOutsideRules": 0,
+      "modifiedNativePixels": 65906,
+      "webp4k": "assets/card-scans/atlas-cards/vi-mechanics-only/4k/evo-rodan-opportunist.webp",
+      "webpPreview": "assets/card-scans/atlas-cards/vi-mechanics-only/preview/evo-rodan-opportunist.webp",
+      "webp4kSha256": "dd203471b8e737bb20f68303135a4926a38333fe7fe35662bd5c9ca6ee1870cc",
+      "sourceNative4k": false
+    },
+    {
+      "id": "evo-rodan-pteranodon-wings",
+      "kind": "evolution",
+      "originalEnglishNameKept": true,
+      "originalKindLabelKept": true,
+      "originalIllustrationKept": true,
+      "originalBackgroundRepainted": false,
+      "onlyVietnameseMechanics": true,
+      "iconSources": "original-card-transparent-RGBA-cutouts",
+      "printedRuleTexts": [
+        "Bị Smash ở Tokyo và chọn rời: Rodan giảm một nửa HP mất từ Smash, làm tròn xuống."
+      ],
+      "native": [
+        820,
+        827
+      ],
+      "size": [
+        3998,
+        4032
+      ],
+      "ruleSections": [
+        {
+          "lines": 2,
+          "fontPx": 141,
+          "icons": [
+            {
+              "type": "claw",
+              "rect": [
+                797,
+                2842,
+                959,
+                3000
+              ]
+            },
+            {
+              "type": "heart",
+              "rect": [
+                1224,
+                3038,
+                1369,
+                3196
+              ]
+            },
+            {
+              "type": "claw",
+              "rect": [
+                1854,
+                3038,
+                2016,
+                3196
+              ]
+            }
+          ],
+          "box": [
+            497,
+            2608,
+            3501,
+            3447
+          ],
+          "section": "full"
+        }
+      ],
+      "originalIconsRetainedInVietnameseRules": 3,
+      "backgroundPixelsChangedOutsideRules": 0,
+      "modifiedNativePixels": 63445,
+      "webp4k": "assets/card-scans/atlas-cards/vi-mechanics-only/4k/evo-rodan-pteranodon-wings.webp",
+      "webpPreview": "assets/card-scans/atlas-cards/vi-mechanics-only/preview/evo-rodan-pteranodon-wings.webp",
+      "webp4kSha256": "fd5bd70e23e97a3d49e38f115a8a045a2276b43c0ab2b12f25075258d2f499d9",
+      "sourceNative4k": false
+    },
+    {
+      "id": "evo-rodan-rodan-shriek",
+      "kind": "evolution",
+      "originalEnglishNameKept": true,
+      "originalKindLabelKept": true,
+      "originalIllustrationKept": true,
+      "originalBackgroundRepainted": false,
+      "onlyVietnameseMechanics": true,
+      "iconSources": "original-card-transparent-RGBA-cutouts",
+      "printedRuleTexts": [
+        "Monster bị các mặt Claw của bạn gây sát thương phải mất HP gấp đôi bình thường, trừ khi Monster đó trả 1 Energy."
+      ],
+      "native": [
+        820,
+        827
+      ],
+      "size": [
+        3998,
+        4032
+      ],
+      "ruleSections": [
+        {
+          "lines": 3,
+          "fontPx": 141,
+          "icons": [
+            {
+              "type": "claw",
+              "rect": [
+                1767,
+                2693,
+                1929,
+                2851
+              ]
+            },
+            {
+              "type": "heart",
+              "rect": [
+                1321,
+                2889,
+                1466,
+                3047
+              ]
+            },
+            {
+              "type": "energy",
+              "rect": [
+                2453,
+                3085,
+                2571,
+                3243
+              ]
+            }
+          ],
+          "box": [
+            497,
+            2506,
+            3501,
+            3447
+          ],
+          "section": "full"
+        }
+      ],
+      "originalIconsRetainedInVietnameseRules": 3,
+      "backgroundPixelsChangedOutsideRules": 0,
+      "modifiedNativePixels": 89931,
+      "webp4k": "assets/card-scans/atlas-cards/vi-mechanics-only/4k/evo-rodan-rodan-shriek.webp",
+      "webpPreview": "assets/card-scans/atlas-cards/vi-mechanics-only/preview/evo-rodan-rodan-shriek.webp",
+      "webp4kSha256": "1962b7471e21acc00b05d702804873473c757f19b93d0bc1113254c07ee6b562",
+      "sourceNative4k": false
+    },
+    {
+      "id": "evo-rodan-swoop",
+      "kind": "evolution",
+      "originalEnglishNameKept": true,
+      "originalKindLabelKept": true,
+      "originalIllustrationKept": true,
+      "originalBackgroundRepainted": false,
+      "onlyVietnameseMechanics": true,
+      "iconSources": "original-card-transparent-RGBA-cutouts",
+      "printedRuleTexts": [
+        "Cuối lượt Monster khác, nếu không ai mất HP, Rodan có thể dùng thẻ khiến Monster đó mất 3 HP."
+      ],
+      "native": [
+        820,
+        827
+      ],
+      "size": [
+        3998,
+        4032
+      ],
+      "ruleSections": [
+        {
+          "lines": 3,
+          "fontPx": 141,
+          "icons": [
+            {
+              "type": "heart",
+              "rect": [
+                3241,
+                2686,
+                3386,
+                2844
+              ]
+            },
+            {
+              "type": "heart",
+              "rect": [
+                1966,
+                3078,
+                2111,
+                3236
+              ]
+            }
+          ],
+          "box": [
+            497,
+            2491,
+            3501,
+            3447
+          ],
+          "section": "full"
+        }
+      ],
+      "originalIconsRetainedInVietnameseRules": 2,
+      "backgroundPixelsChangedOutsideRules": 0,
+      "modifiedNativePixels": 89320,
+      "webp4k": "assets/card-scans/atlas-cards/vi-mechanics-only/4k/evo-rodan-swoop.webp",
+      "webpPreview": "assets/card-scans/atlas-cards/vi-mechanics-only/preview/evo-rodan-swoop.webp",
+      "webp4kSha256": "63d522f2d6f2a611032b280219e26a522c54077952b8bb4f497f718a4e3de88b",
+      "sourceNative4k": false
+    },
+    {
+      "id": "evo-rodan-unstoppable",
+      "kind": "evolution",
+      "originalEnglishNameKept": true,
+      "originalKindLabelKept": true,
+      "originalIllustrationKept": true,
+      "originalBackgroundRepainted": false,
+      "onlyVietnameseMechanics": true,
+      "iconSources": "original-card-transparent-RGBA-cutouts",
+      "printedRuleTexts": [
+        "Đặt HP của bạn thành đúng 5. Chỉ được sử dụng thẻ này trong lượt của chính bạn."
+      ],
+      "native": [
+        820,
+        827
+      ],
+      "size": [
+        3998,
+        4032
+      ],
+      "ruleSections": [
+        {
+          "lines": 2,
+          "fontPx": 141,
+          "icons": [
+            {
+              "type": "heart",
+              "rect": [
+                921,
+                2842,
+                1066,
+                3000
+              ]
+            }
+          ],
+          "box": [
+            497,
+            2608,
+            3501,
+            3447
+          ],
+          "section": "full"
+        }
+      ],
+      "originalIconsRetainedInVietnameseRules": 1,
+      "backgroundPixelsChangedOutsideRules": 0,
+      "modifiedNativePixels": 65909,
+      "webp4k": "assets/card-scans/atlas-cards/vi-mechanics-only/4k/evo-rodan-unstoppable.webp",
+      "webpPreview": "assets/card-scans/atlas-cards/vi-mechanics-only/preview/evo-rodan-unstoppable.webp",
+      "webp4kSha256": "74ad602e10c3f1d54e968d0db55e99f6f7db91dc034941d5f3b896d3fd5f9cfb",
+      "sourceNative4k": false
+    },
+    {
+      "id": "evo-rodan-warm-blooded",
+      "kind": "evolution",
+      "originalEnglishNameKept": true,
+      "originalKindLabelKept": true,
+      "originalIllustrationKept": true,
+      "originalBackgroundRepainted": false,
+      "onlyVietnameseMechanics": true,
+      "iconSources": "original-card-transparent-RGBA-cutouts",
+      "printedRuleTexts": [
+        "Nhận 1 Energy khi Roll của bạn không có biểu tượng Energy."
+      ],
+      "native": [
+        820,
+        827
+      ],
+      "size": [
+        3998,
+        4032
+      ],
+      "ruleSections": [
+        {
+          "lines": 2,
+          "fontPx": 141,
+          "icons": [
+            {
+              "type": "energy",
+              "rect": [
+                1208,
+                2911,
+                1326,
+                3069
+              ]
+            },
+            {
+              "type": "energy",
+              "rect": [
+                2131,
+                3107,
+                2249,
+                3265
+              ]
+            }
+          ],
+          "box": [
+            497,
+            2745,
+            3501,
+            3447
+          ],
+          "section": "full"
+        }
+      ],
+      "originalIconsRetainedInVietnameseRules": 2,
+      "backgroundPixelsChangedOutsideRules": 0,
+      "modifiedNativePixels": 35101,
+      "webp4k": "assets/card-scans/atlas-cards/vi-mechanics-only/4k/evo-rodan-warm-blooded.webp",
+      "webpPreview": "assets/card-scans/atlas-cards/vi-mechanics-only/preview/evo-rodan-warm-blooded.webp",
+      "webp4kSha256": "58f9601fdaf811e794059bac687c29b82f3dfe3ffd04950951cbe50937808eff",
+      "sourceNative4k": false
+    },
+    {
+      "id": "evo-rodan-wing-thunderclap",
+      "kind": "evolution",
+      "originalEnglishNameKept": true,
+      "originalKindLabelKept": true,
+      "originalIllustrationKept": true,
+      "originalBackgroundRepainted": false,
+      "onlyVietnameseMechanics": true,
+      "iconSources": "original-card-transparent-RGBA-cutouts",
+      "printedRuleTexts": [
+        "Khi Roll của bạn có từ 3 biểu tượng Energy trở lên, thêm 1 biểu tượng Claw vào Roll đó."
+      ],
+      "native": [
+        820,
+        827
+      ],
+      "size": [
+        3998,
+        4032
+      ],
+      "ruleSections": [
+        {
+          "lines": 2,
+          "fontPx": 141,
+          "icons": [
+            {
+              "type": "energy",
+              "rect": [
+                2832,
+                2913,
+                2950,
+                3071
+              ]
+            },
+            {
+              "type": "claw",
+              "rect": [
+                2124,
+                3109,
+                2286,
+                3267
+              ]
+            }
+          ],
+          "box": [
+            497,
+            2750,
+            3501,
+            3447
+          ],
+          "section": "full"
+        }
+      ],
+      "originalIconsRetainedInVietnameseRules": 2,
+      "backgroundPixelsChangedOutsideRules": 0,
+      "modifiedNativePixels": 62215,
+      "webp4k": "assets/card-scans/atlas-cards/vi-mechanics-only/4k/evo-rodan-wing-thunderclap.webp",
+      "webpPreview": "assets/card-scans/atlas-cards/vi-mechanics-only/preview/evo-rodan-wing-thunderclap.webp",
+      "webp4kSha256": "bfa3b345b59a6d5753e8d3667159bc7b2c3d8840696d180cda0987334f16307b",
+      "sourceNative4k": false
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+# Installed dependencies and local interpreters
+node_modules/
+.venv/
+.venv-*/
+venv/
+__pycache__/
+*.py[cod]
+
+# Local archives, historical packaged apps, room snapshots and credentials
+/archive/
+/release-staging
+/assets/card-scans/atlas-cards/vi-mechanics-prev-v6-backup
+.local-room-data/
+.kot-godzilla-local-rooms/
+.room-integrity-key
+.standalone-server.lock*
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Build outputs and generated QA media; keep structured historical receipts
+dist/
+build/
+coverage/
+playwright-report/
+test-results/
+*.log
+*.tmp
+*.bak
+*.dmg
+*.exe
+*.deb
+*.pkg
+*.app/
+*.zip
+*.tar.gz
+*.webm
+*.mp4
+**/qa/**/*.png
+**/qa/**/*.jpg
+**/qa/**/*.jpeg
+**/qa/**/*.webp
+**/evidence/**/*.png
+**/evidence/**/*.jpg
+**/evidence/**/*.jpeg
+**/evidence/**/*.webp
+# The landing page and desktop runtime require this particular QA capture.
+!/research/s7/cinematic/qa/tabletop-reference-20261215/after-1440x900.png
+
+# Reference repositories are research inputs, not nested repositories to publish.
+/research/game-design-skills/upstream/
+
+# Editor and operating-system files
+.DS_Store
+._*
+.idea/
+.vscode/
+*.swp
+*.swo

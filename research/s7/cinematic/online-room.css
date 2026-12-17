@@ -1,0 +1,89 @@
+.online-room-bar{
+  position:fixed;z-index:13;top:97px;left:50%;transform:translateX(-50%);
+  width:max-content;max-width:calc(100vw - 20px);min-height:38px;
+  display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:7px;
+  border:1px solid #a98d66ba;border-radius:8px;
+  padding:3px 8px;background:#221913ef;color:#f5dfc1;
+  font:700 11px/1.35 system-ui,sans-serif;box-shadow:0 5px 18px #120c0855;
+}
+.online-room-bar[hidden]{display:none!important}
+.online-room-bar strong{color:#f2c98c;letter-spacing:.09em}
+.online-room-bar span{white-space:nowrap}
+#onlineRoomStatus{font-size:11px;font-weight:600;color:#cbd8bd}
+.online-room-bar[data-status="waiting"] #onlineRoomStatus{color:#efcf97}
+.online-room-bar[data-status="offline"] #onlineRoomStatus{color:#ffc0ac}
+.online-room-bar button{
+  min-height:32px;padding:5px 9px;min-width:44px;
+  background:#423023;border:1px solid #bd9a71;border-radius:6px;
+  color:#fae5c6;font:800 10px/1.2 system-ui,sans-serif;
+}
+.online-room-bar button:focus-visible{outline:2px solid #fbdba8}
+.online-room-tools{position:relative;flex:none}
+.online-room-tools summary{display:flex;align-items:center;justify-content:center;
+  min-height:32px;min-width:68px;padding:5px 8px;border:1px solid #bd9a71;
+  border-radius:6px;background:#423023;color:#fae5c6;cursor:pointer;
+  font:800 10px/1.2 system-ui,sans-serif;list-style:none}
+.online-room-tools summary::-webkit-details-marker{display:none}
+.online-room-tools summary:focus-visible{outline:2px solid #fbdba8;outline-offset:2px}
+.online-room-tools-panel{position:absolute;right:0;top:calc(100% + 7px);
+  display:flex;flex-direction:column;gap:5px;min-width:132px;
+  padding:8px;border:1px solid #bd9a71;border-radius:8px;
+  background:#231a14;box-shadow:0 10px 30px #100b08a8}
+.online-room-tools-panel button{width:100%;min-height:40px}
+.online-room-tools-panel button[hidden]{display:none!important}
+.online-recovery-dialog{position:fixed;z-index:260;pointer-events:auto;max-width:min(520px,calc(100vw - 28px));
+  padding:18px;background:#211a14;color:#f7e3c6;border:1px solid #b99a71;
+  border-radius:12px;box-shadow:0 18px 56px #0c0808a8;font:500 13px/1.55 system-ui,sans-serif}
+.online-recovery-dialog::backdrop{background:#080808a8}
+.online-recovery-dialog h2{font-size:18px;margin:0 0 8px}
+.online-recovery-dialog p{margin:6px 0 12px}
+#onlineRecoverySecret{display:block;overflow-wrap:anywhere;word-break:break-all;
+  background:#141311;border:1px solid #82694e;border-radius:7px;padding:12px;
+  font:600 14px/1.65 ui-monospace,monospace;user-select:all}
+.online-recovery-actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.online-recovery-actions button{min-height:40px;padding:8px 12px;border-radius:7px;
+  border:1px solid #c19f70;background:#453225;color:#f9e5c7;cursor:pointer}
+body[data-online="true"] #newGameButton,
+body[data-online="true"] .session-save-actions{display:none!important}
+body[data-online-locked="true"] .game-actions button,
+body[data-online-locked="true"] .dice-controls button,
+body[data-online-locked="true"] .decision-options button[data-action="choose"],
+body[data-online-locked="true"] #buySelected,
+body[data-online-locked="true"] #refreshMarketButton,
+body[data-online-locked="true"] #evolutionActions button[data-action="activate-evolution"]{
+  opacity:.45;pointer-events:none;
+}
+@media(max-width:1179px){
+  .online-room-bar{top:154px;left:50%;padding:4px 6px;gap:5px;
+    max-width:calc(100vw - 12px);min-height:32px;font-size:10px}
+  .online-room-bar button{min-height:40px;padding:4px 7px;font-size:9px}
+  .online-room-tools summary{min-height:40px;min-width:68px;font-size:9px}
+}
+@media(max-width:480px) and (orientation:portrait){
+  .online-room-bar{display:grid;left:6px;right:6px;top:150px;
+    transform:none;width:auto;max-width:none;
+    grid-template-columns:auto minmax(0,1fr) auto auto;
+    grid-template-areas:"room status invite tools";
+    justify-content:stretch;align-items:center;gap:3px 5px;
+    min-height:0;padding:5px 6px}
+  #onlineRoomCode{grid-area:room;overflow:hidden;text-overflow:ellipsis;
+    padding-right:7px;border-right:1px solid #a98d6688;font-size:9px}
+  #onlineSeatLabel{position:absolute;width:1px;height:1px;overflow:hidden;
+    clip-path:inset(50%);white-space:nowrap}
+  #onlineRoomStatus{grid-area:status;min-width:0;overflow:hidden;
+    white-space:nowrap;text-overflow:ellipsis;font-size:10px}
+  #onlineReconnectButton{display:none;grid-area:invite}
+  .online-room-bar[data-status="offline"] #onlineReconnectButton,
+  .online-room-bar[data-status="revoked"] #onlineReconnectButton{display:block}
+  .online-room-bar[data-status="offline"] #onlineInviteButton,
+  .online-room-bar[data-status="revoked"] #onlineInviteButton{display:none}
+  #onlineInviteButton{grid-area:invite}
+  #onlineRoomTools{grid-area:tools}
+  .online-room-bar button,.online-room-tools summary{min-height:36px;
+    min-width:44px;padding:4px 5px;font-size:9px}
+  .online-room-tools summary{min-width:60px}
+}
+@media(max-height:500px) and (orientation:landscape){
+  .online-room-bar{left:50%;top:104px;transform:translateX(-50%);
+    width:max-content;max-width:calc(100vw - 16px)}
+}

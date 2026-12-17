@@ -1,0 +1,962 @@
+[
+  {
+    "id": "energy-protective-barrier",
+    "name": "Protective Barrier",
+    "deck": "power",
+    "original_photo": "research/references/third-party/geeksundergrace-power-event-closeup.jpg",
+    "source_url": "https://gugimages.s3.us-east-2.amazonaws.com/wp-content/uploads/2026/07/11102929/2-2.jpg",
+    "source_sha256": "15e6201c2d57f155abc3cc58ecf8fad496fbf0f1ba1d5b0468a9a71a0e946141",
+    "source_image_pixels": [
+      1541,
+      939
+    ],
+    "estimated_card_pixels_within_source": [
+      392,
+      409
+    ],
+    "restoration_size": [
+      2880,
+      4032
+    ],
+    "processing": "manual 4-corner homography; resample BICUBIC, rounded physical edge alpha; no generated content",
+    "source_quad": [
+      [
+        978,
+        48
+      ],
+      [
+        1337,
+        49
+      ],
+      [
+        1392,
+        453
+      ],
+      [
+        968,
+        458
+      ]
+    ],
+    "faithful_4k_png": "assets/card-scans/4k/energy-protective-barrier.png",
+    "preview_webp": "assets/card-scans/previews/energy-protective-barrier.webp",
+    "source_quad_preview": "assets/card-scans/evidence/energy-protective-barrier-source-quad.jpg",
+    "image_details_genuinely_native_4k": false,
+    "reconstruction_complete": true,
+    "ready_for_distribution": false,
+    "rights_note": "Reference scan for internal study; printed card art and photo copyright retained by respective rights holders.",
+    "source_quality": "real official printed artwork; tiny effect typography",
+    "source_fidelity": "LOW_NATIVE_RESOLUTION"
+  },
+  {
+    "id": "energy-smoke-cannister",
+    "name": "Smoke Cannister",
+    "deck": "power",
+    "original_photo": "research/references/third-party/geeksundergrace-power-event-closeup.jpg",
+    "source_url": "https://gugimages.s3.us-east-2.amazonaws.com/wp-content/uploads/2026/07/11102929/2-2.jpg",
+    "source_sha256": "15e6201c2d57f155abc3cc58ecf8fad496fbf0f1ba1d5b0468a9a71a0e946141",
+    "source_image_pixels": [
+      1541,
+      939
+    ],
+    "estimated_card_pixels_within_source": [
+      390,
+      413
+    ],
+    "restoration_size": [
+      2880,
+      4032
+    ],
+    "processing": "manual 4-corner homography; resample BICUBIC, rounded physical edge alpha; no generated content",
+    "source_quad": [
+      [
+        196,
+        64
+      ],
+      [
+        552,
+        51
+      ],
+      [
+        522,
+        461
+      ],
+      [
+        99,
+        467
+      ]
+    ],
+    "faithful_4k_png": "assets/card-scans/4k/energy-smoke-cannister.png",
+    "preview_webp": "assets/card-scans/previews/energy-smoke-cannister.webp",
+    "source_quad_preview": "assets/card-scans/evidence/energy-smoke-cannister-source-quad.jpg",
+    "image_details_genuinely_native_4k": false,
+    "reconstruction_complete": true,
+    "ready_for_distribution": false,
+    "rights_note": "Reference scan for internal study; printed card art and photo copyright retained by respective rights holders.",
+    "source_quality": "card text very small; printed image identity legible",
+    "source_fidelity": "LOW_NATIVE_RESOLUTION"
+  },
+  {
+    "id": "energy-space-beams",
+    "name": "Space Beams",
+    "deck": "power",
+    "original_photo": "research/references/third-party/geeksundergrace-space-beams.jpg",
+    "source_url": "https://gugimages.s3.us-east-2.amazonaws.com/wp-content/uploads/2026/07/11102932/1-2.jpg",
+    "source_sha256": "4bcc42bc8353a5262abcb2fa544666cad0409c8f4a5c02e19c5d0e6755204ab5",
+    "source_image_pixels": [
+      1334,
+      939
+    ],
+    "estimated_card_pixels_within_source": [
+      721,
+      832
+    ],
+    "restoration_size": [
+      2880,
+      4032
+    ],
+    "processing": "manual 4-corner homography; resample BICUBIC, rounded physical edge alpha; no generated content",
+    "source_quad": [
+      [
+        490,
+        75
+      ],
+      [
+        1110,
+        42
+      ],
+      [
+        1278,
+        881
+      ],
+      [
+        457,
+        882
+      ]
+    ],
+    "faithful_4k_png": "assets/card-scans/4k/energy-space-beams.png",
+    "preview_webp": "assets/card-scans/previews/energy-space-beams.webp",
+    "source_quad_preview": "assets/card-scans/evidence/energy-space-beams-source-quad.jpg",
+    "image_details_genuinely_native_4k": false,
+    "reconstruction_complete": true,
+    "ready_for_distribution": false,
+    "rights_note": "Reference scan for internal study; printed card art and photo copyright retained by respective rights holders.",
+    "source_quality": "high relative to other public photos; lettering legible; native card region under 1K pixel width",
+    "source_fidelity": "LOW_NATIVE_RESOLUTION"
+  },
+  {
+    "id": "energy-stasis-generator",
+    "name": "Stasis Generator",
+    "deck": "power",
+    "original_photo": "research/references/third-party/geeksundergrace-power-event-closeup.jpg",
+    "source_url": "https://gugimages.s3.us-east-2.amazonaws.com/wp-content/uploads/2026/07/11102929/2-2.jpg",
+    "source_sha256": "15e6201c2d57f155abc3cc58ecf8fad496fbf0f1ba1d5b0468a9a71a0e946141",
+    "source_image_pixels": [
+      1541,
+      939
+    ],
+    "estimated_card_pixels_within_source": [
+      392,
+      408
+    ],
+    "restoration_size": [
+      2880,
+      4032
+    ],
+    "processing": "manual 4-corner homography; resample BICUBIC, rounded physical edge alpha; no generated content",
+    "source_quad": [
+      [
+        582,
+        58
+      ],
+      [
+        944,
+        46
+      ],
+      [
+        962,
+        458
+      ],
+      [
+        541,
+        459
+      ]
+    ],
+    "faithful_4k_png": "assets/card-scans/4k/energy-stasis-generator.png",
+    "preview_webp": "assets/card-scans/previews/energy-stasis-generator.webp",
+    "source_quad_preview": "assets/card-scans/evidence/energy-stasis-generator-source-quad.jpg",
+    "image_details_genuinely_native_4k": false,
+    "reconstruction_complete": true,
+    "ready_for_distribution": false,
+    "rights_note": "Reference scan for internal study; printed card art and photo copyright retained by respective rights holders.",
+    "source_quality": "photo has light glare, small printed text",
+    "source_fidelity": "LOW_NATIVE_RESOLUTION"
+  },
+  {
+    "id": "event-aggravating-drones",
+    "name": "Aggravating Drones",
+    "deck": "event",
+    "original_photo": "research/references/official-gallery/KOT_G_SMZ_08-original.jpg",
+    "source_url": "https://iellogames.com/wp-content/uploads/2026/01/KOT_G_SMZ_08.jpg",
+    "source_sha256": "da49837425efb0e2f4c1e6a938a4727bbea33800590303e232acf0eb9e743ad0",
+    "source_image_pixels": [
+      1920,
+      1280
+    ],
+    "estimated_card_pixels_within_source": [
+      353,
+      237
+    ],
+    "restoration_size": [
+      4032,
+      2880
+    ],
+    "processing": "manual 4-corner homography; resample BICUBIC, rounded physical edge alpha; no generated content",
+    "source_quad": [
+      [
+        521,
+        848
+      ],
+      [
+        853,
+        758
+      ],
+      [
+        931,
+        980
+      ],
+      [
+        582,
+        1078
+      ]
+    ],
+    "faithful_4k_png": "assets/card-scans/4k/event-aggravating-drones.png",
+    "preview_webp": "assets/card-scans/previews/event-aggravating-drones.webp",
+    "source_quad_preview": "assets/card-scans/evidence/event-aggravating-drones-source-quad.jpg",
+    "image_details_genuinely_native_4k": false,
+    "reconstruction_complete": false,
+    "ready_for_distribution": false,
+    "rights_note": "Reference scan for internal study; printed card art and photo copyright retained by respective rights holders.",
+    "source_quality": "Publisher studio photo, upper border overlapped by National Guard; only a PARTIAL reference, not a full card",
+    "source_fidelity": "LOW_RES_CARD_REGION"
+  },
+  {
+    "id": "event-blinding-spotlights",
+    "name": "Blinding Spotlights",
+    "deck": "event",
+    "original_photo": "research/references/official-gallery/KOT_G_SMZ_08-original.jpg",
+    "source_url": "https://iellogames.com/wp-content/uploads/2026/01/KOT_G_SMZ_08.jpg",
+    "source_sha256": "da49837425efb0e2f4c1e6a938a4727bbea33800590303e232acf0eb9e743ad0",
+    "source_image_pixels": [
+      1920,
+      1280
+    ],
+    "estimated_card_pixels_within_source": [
+      323,
+      229
+    ],
+    "restoration_size": [
+      4032,
+      2880
+    ],
+    "processing": "manual 4-corner homography; resample BICUBIC, rounded physical edge alpha; no generated content",
+    "source_quad": [
+      [
+        1376,
+        128
+      ],
+      [
+        1678,
+        40
+      ],
+      [
+        1766,
+        254
+      ],
+      [
+        1446,
+        344
+      ]
+    ],
+    "faithful_4k_png": "assets/card-scans/4k/event-blinding-spotlights.png",
+    "preview_webp": "assets/card-scans/previews/event-blinding-spotlights.webp",
+    "source_quad_preview": "assets/card-scans/evidence/event-blinding-spotlights-source-quad.jpg",
+    "image_details_genuinely_native_4k": false,
+    "reconstruction_complete": true,
+    "ready_for_distribution": false,
+    "rights_note": "Reference scan for internal study; printed card art and photo copyright retained by respective rights holders.",
+    "source_quality": "publisher studio photo, excellent provenance but tiny native card region; source texture and lettering below print resolution",
+    "source_fidelity": "LOW_RES_CARD_REGION"
+  },
+  {
+    "id": "event-circe-s-mutation",
+    "name": "Circe's Mutation",
+    "deck": "event",
+    "original_photo": "research/references/official-gallery/KOT_G_SMZ_08-original.jpg",
+    "source_url": "https://iellogames.com/wp-content/uploads/2026/01/KOT_G_SMZ_08.jpg",
+    "source_sha256": "da49837425efb0e2f4c1e6a938a4727bbea33800590303e232acf0eb9e743ad0",
+    "source_image_pixels": [
+      1920,
+      1280
+    ],
+    "estimated_card_pixels_within_source": [
+      347,
+      238
+    ],
+    "restoration_size": [
+      4032,
+      2880
+    ],
+    "processing": "manual 4-corner homography; resample BICUBIC, rounded physical edge alpha; no generated content",
+    "source_quad": [
+      [
+        186,
+        989
+      ],
+      [
+        515,
+        903
+      ],
+      [
+        582,
+        1128
+      ],
+      [
+        242,
+        1223
+      ]
+    ],
+    "faithful_4k_png": "assets/card-scans/4k/event-circe-s-mutation.png",
+    "preview_webp": "assets/card-scans/previews/event-circe-s-mutation.webp",
+    "source_quad_preview": "assets/card-scans/evidence/event-circe-s-mutation-source-quad.jpg",
+    "image_details_genuinely_native_4k": false,
+    "reconstruction_complete": true,
+    "ready_for_distribution": false,
+    "rights_note": "Reference scan for internal study; printed card art and photo copyright retained by respective rights holders.",
+    "source_quality": "publisher studio photo, excellent provenance but tiny native card region; source texture and lettering below print resolution",
+    "source_fidelity": "LOW_RES_CARD_REGION"
+  },
+  {
+    "id": "event-city-alarms",
+    "name": "City Alarms",
+    "deck": "event",
+    "original_photo": "research/references/third-party/geeksundergrace-power-event-closeup.jpg",
+    "source_url": "https://gugimages.s3.us-east-2.amazonaws.com/wp-content/uploads/2026/07/11102929/2-2.jpg",
+    "source_sha256": "15e6201c2d57f155abc3cc58ecf8fad496fbf0f1ba1d5b0468a9a71a0e946141",
+    "source_image_pixels": [
+      1541,
+      939
+    ],
+    "estimated_card_pixels_within_source": [
+      666,
+      429
+    ],
+    "restoration_size": [
+      4032,
+      2880
+    ],
+    "processing": "manual 4-corner homography; resample BICUBIC, rounded physical edge alpha; no generated content",
+    "source_quad": [
+      [
+        785,
+        481
+      ],
+      [
+        1391,
+        478
+      ],
+      [
+        1501,
+        897
+      ],
+      [
+        776,
+        905
+      ]
+    ],
+    "faithful_4k_png": "assets/card-scans/4k/event-city-alarms.png",
+    "preview_webp": "assets/card-scans/previews/event-city-alarms.webp",
+    "source_quad_preview": "assets/card-scans/evidence/event-city-alarms-source-quad.jpg",
+    "image_details_genuinely_native_4k": false,
+    "reconstruction_complete": true,
+    "ready_for_distribution": false,
+    "rights_note": "Reference scan for internal study; printed card art and photo copyright retained by respective rights holders.",
+    "source_quality": "printed text visible but small; backlighting/warm interior light",
+    "source_fidelity": "LOW_NATIVE_RESOLUTION"
+  },
+  {
+    "id": "event-city-in-flames",
+    "name": "City in Flames",
+    "deck": "event",
+    "original_photo": "research/references/third-party/geeksundergrace-power-event-closeup.jpg",
+    "source_url": "https://gugimages.s3.us-east-2.amazonaws.com/wp-content/uploads/2026/07/11102929/2-2.jpg",
+    "source_sha256": "15e6201c2d57f155abc3cc58ecf8fad496fbf0f1ba1d5b0468a9a71a0e946141",
+    "source_image_pixels": [
+      1541,
+      939
+    ],
+    "estimated_card_pixels_within_source": [
+      649,
+      415
+    ],
+    "restoration_size": [
+      4032,
+      2880
+    ],
+    "processing": "manual 4-corner homography; resample BICUBIC, rounded physical edge alpha; no generated content",
+    "source_quad": [
+      [
+        156,
+        491
+      ],
+      [
+        744,
+        491
+      ],
+      [
+        747,
+        895
+      ],
+      [
+        37,
+        901
+      ]
+    ],
+    "faithful_4k_png": "assets/card-scans/4k/event-city-in-flames.png",
+    "preview_webp": "assets/card-scans/previews/event-city-in-flames.webp",
+    "source_quad_preview": "assets/card-scans/evidence/event-city-in-flames-source-quad.jpg",
+    "image_details_genuinely_native_4k": false,
+    "reconstruction_complete": true,
+    "ready_for_distribution": false,
+    "rights_note": "Reference scan for internal study; printed card art and photo copyright retained by respective rights holders.",
+    "source_quality": "slightly skewed, all game text visible",
+    "source_fidelity": "LOW_NATIVE_RESOLUTION"
+  },
+  {
+    "id": "event-dark-miasma",
+    "name": "Dark Miasma",
+    "deck": "event",
+    "original_photo": "research/references/official-gallery/KOT_G_SMZ_08-original.jpg",
+    "source_url": "https://iellogames.com/wp-content/uploads/2026/01/KOT_G_SMZ_08.jpg",
+    "source_sha256": "da49837425efb0e2f4c1e6a938a4727bbea33800590303e232acf0eb9e743ad0",
+    "source_image_pixels": [
+      1920,
+      1280
+    ],
+    "estimated_card_pixels_within_source": [
+      335,
+      229
+    ],
+    "restoration_size": [
+      4032,
+      2880
+    ],
+    "processing": "manual 4-corner homography; resample BICUBIC, rounded physical edge alpha; no generated content",
+    "source_quad": [
+      [
+        1215,
+        686
+      ],
+      [
+        1545,
+        588
+      ],
+      [
+        1615,
+        799
+      ],
+      [
+        1306,
+        904
+      ]
+    ],
+    "faithful_4k_png": "assets/card-scans/4k/event-dark-miasma.png",
+    "preview_webp": "assets/card-scans/previews/event-dark-miasma.webp",
+    "source_quad_preview": "assets/card-scans/evidence/event-dark-miasma-source-quad.jpg",
+    "image_details_genuinely_native_4k": false,
+    "reconstruction_complete": true,
+    "ready_for_distribution": false,
+    "rights_note": "Reference scan for internal study; printed card art and photo copyright retained by respective rights holders.",
+    "source_quality": "publisher studio photo, excellent provenance but tiny native card region; source texture and lettering below print resolution",
+    "source_fidelity": "LOW_RES_CARD_REGION"
+  },
+  {
+    "id": "event-electrical-phenomenon",
+    "name": "Electrical Phenomenon",
+    "deck": "event",
+    "original_photo": "research/references/official-gallery/KOT_G_SMZ_08-original.jpg",
+    "source_url": "https://iellogames.com/wp-content/uploads/2026/01/KOT_G_SMZ_08.jpg",
+    "source_sha256": "da49837425efb0e2f4c1e6a938a4727bbea33800590303e232acf0eb9e743ad0",
+    "source_image_pixels": [
+      1920,
+      1280
+    ],
+    "estimated_card_pixels_within_source": [
+      338,
+      224
+    ],
+    "restoration_size": [
+      4032,
+      2880
+    ],
+    "processing": "manual 4-corner homography; resample BICUBIC, rounded physical edge alpha; no generated content",
+    "source_quad": [
+      [
+        1132,
+        456
+      ],
+      [
+        1454,
+        362
+      ],
+      [
+        1530,
+        577
+      ],
+      [
+        1201,
+        665
+      ]
+    ],
+    "faithful_4k_png": "assets/card-scans/4k/event-electrical-phenomenon.png",
+    "preview_webp": "assets/card-scans/previews/event-electrical-phenomenon.webp",
+    "source_quad_preview": "assets/card-scans/evidence/event-electrical-phenomenon-source-quad.jpg",
+    "image_details_genuinely_native_4k": false,
+    "reconstruction_complete": true,
+    "ready_for_distribution": false,
+    "rights_note": "Reference scan for internal study; printed card art and photo copyright retained by respective rights holders.",
+    "source_quality": "publisher studio photo, excellent provenance but tiny native card region; source texture and lettering below print resolution",
+    "source_fidelity": "LOW_RES_CARD_REGION"
+  },
+  {
+    "id": "event-freezing-rain",
+    "name": "Freezing Rain",
+    "deck": "event",
+    "original_photo": "research/references/official-gallery/KOT_G_SMZ_08-original.jpg",
+    "source_url": "https://iellogames.com/wp-content/uploads/2026/01/KOT_G_SMZ_08.jpg",
+    "source_sha256": "da49837425efb0e2f4c1e6a938a4727bbea33800590303e232acf0eb9e743ad0",
+    "source_image_pixels": [
+      1920,
+      1280
+    ],
+    "estimated_card_pixels_within_source": [
+      325,
+      229
+    ],
+    "restoration_size": [
+      4032,
+      2880
+    ],
+    "processing": "manual 4-corner homography; resample BICUBIC, rounded physical edge alpha; no generated content",
+    "source_quad": [
+      [
+        396,
+        434
+      ],
+      [
+        704,
+        335
+      ],
+      [
+        791,
+        552
+      ],
+      [
+        478,
+        642
+      ]
+    ],
+    "faithful_4k_png": "assets/card-scans/4k/event-freezing-rain.png",
+    "preview_webp": "assets/card-scans/previews/event-freezing-rain.webp",
+    "source_quad_preview": "assets/card-scans/evidence/event-freezing-rain-source-quad.jpg",
+    "image_details_genuinely_native_4k": false,
+    "reconstruction_complete": true,
+    "ready_for_distribution": false,
+    "rights_note": "Reference scan for internal study; printed card art and photo copyright retained by respective rights holders.",
+    "source_quality": "publisher studio photo, excellent provenance but tiny native card region; source texture and lettering below print resolution",
+    "source_fidelity": "LOW_RES_CARD_REGION"
+  },
+  {
+    "id": "event-giant-nets",
+    "name": "Giant Nets",
+    "deck": "event",
+    "original_photo": "research/references/official-gallery/KOT_G_SMZ_08-original.jpg",
+    "source_url": "https://iellogames.com/wp-content/uploads/2026/01/KOT_G_SMZ_08.jpg",
+    "source_sha256": "da49837425efb0e2f4c1e6a938a4727bbea33800590303e232acf0eb9e743ad0",
+    "source_image_pixels": [
+      1920,
+      1280
+    ],
+    "estimated_card_pixels_within_source": [
+      317,
+      241
+    ],
+    "restoration_size": [
+      4032,
+      2880
+    ],
+    "processing": "manual 4-corner homography; resample BICUBIC, rounded physical edge alpha; no generated content",
+    "source_quad": [
+      [
+        1304,
+        914
+      ],
+      [
+        1608,
+        822
+      ],
+      [
+        1703,
+        1034
+      ],
+      [
+        1406,
+        1141
+      ]
+    ],
+    "faithful_4k_png": "assets/card-scans/4k/event-giant-nets.png",
+    "preview_webp": "assets/card-scans/previews/event-giant-nets.webp",
+    "source_quad_preview": "assets/card-scans/evidence/event-giant-nets-source-quad.jpg",
+    "image_details_genuinely_native_4k": false,
+    "reconstruction_complete": true,
+    "ready_for_distribution": false,
+    "rights_note": "Reference scan for internal study; printed card art and photo copyright retained by respective rights holders.",
+    "source_quality": "publisher studio photo, excellent provenance but tiny native card region; source texture and lettering below print resolution",
+    "source_fidelity": "LOW_RES_CARD_REGION"
+  },
+  {
+    "id": "event-national-guard",
+    "name": "National Guard",
+    "deck": "event",
+    "original_photo": "research/references/official-gallery/KOT_G_SMZ_08-original.jpg",
+    "source_url": "https://iellogames.com/wp-content/uploads/2026/01/KOT_G_SMZ_08.jpg",
+    "source_sha256": "da49837425efb0e2f4c1e6a938a4727bbea33800590303e232acf0eb9e743ad0",
+    "source_image_pixels": [
+      1920,
+      1280
+    ],
+    "estimated_card_pixels_within_source": [
+      352,
+      230
+    ],
+    "restoration_size": [
+      4032,
+      2880
+    ],
+    "processing": "manual 4-corner homography; resample BICUBIC, rounded physical edge alpha; no generated content",
+    "source_quad": [
+      [
+        460,
+        657
+      ],
+      [
+        792,
+        557
+      ],
+      [
+        864,
+        782
+      ],
+      [
+        519,
+        873
+      ]
+    ],
+    "faithful_4k_png": "assets/card-scans/4k/event-national-guard.png",
+    "preview_webp": "assets/card-scans/previews/event-national-guard.webp",
+    "source_quad_preview": "assets/card-scans/evidence/event-national-guard-source-quad.jpg",
+    "image_details_genuinely_native_4k": false,
+    "reconstruction_complete": true,
+    "ready_for_distribution": false,
+    "rights_note": "Reference scan for internal study; printed card art and photo copyright retained by respective rights holders.",
+    "source_quality": "publisher studio photo, excellent provenance but tiny native card region; source texture and lettering below print resolution",
+    "source_fidelity": "LOW_RES_CARD_REGION"
+  },
+  {
+    "id": "event-satellite-dish",
+    "name": "Satellite Dish",
+    "deck": "event",
+    "original_photo": "research/references/official-gallery/KOT_G_SMZ_08-original.jpg",
+    "source_url": "https://iellogames.com/wp-content/uploads/2026/01/KOT_G_SMZ_08.jpg",
+    "source_sha256": "da49837425efb0e2f4c1e6a938a4727bbea33800590303e232acf0eb9e743ad0",
+    "source_image_pixels": [
+      1920,
+      1280
+    ],
+    "estimated_card_pixels_within_source": [
+      343,
+      237
+    ],
+    "restoration_size": [
+      4032,
+      2880
+    ],
+    "processing": "manual 4-corner homography; resample BICUBIC, rounded physical edge alpha; no generated content",
+    "source_quad": [
+      [
+        868,
+        784
+      ],
+      [
+        1185,
+        691
+      ],
+      [
+        1277,
+        911
+      ],
+      [
+        936,
+        1009
+      ]
+    ],
+    "faithful_4k_png": "assets/card-scans/4k/event-satellite-dish.png",
+    "preview_webp": "assets/card-scans/previews/event-satellite-dish.webp",
+    "source_quad_preview": "assets/card-scans/evidence/event-satellite-dish-source-quad.jpg",
+    "image_details_genuinely_native_4k": false,
+    "reconstruction_complete": true,
+    "ready_for_distribution": false,
+    "rights_note": "Reference scan for internal study; printed card art and photo copyright retained by respective rights holders.",
+    "source_quality": "publisher studio photo, excellent provenance but tiny native card region; source texture and lettering below print resolution",
+    "source_fidelity": "LOW_RES_CARD_REGION"
+  },
+  {
+    "id": "event-super-soldiers",
+    "name": "Super Soldiers",
+    "deck": "event",
+    "original_photo": "research/references/official-gallery/KOT_G_SMZ_08-original.jpg",
+    "source_url": "https://iellogames.com/wp-content/uploads/2026/01/KOT_G_SMZ_08.jpg",
+    "source_sha256": "da49837425efb0e2f4c1e6a938a4727bbea33800590303e232acf0eb9e743ad0",
+    "source_image_pixels": [
+      1920,
+      1280
+    ],
+    "estimated_card_pixels_within_source": [
+      330,
+      227
+    ],
+    "restoration_size": [
+      4032,
+      2880
+    ],
+    "processing": "manual 4-corner homography; resample BICUBIC, rounded physical edge alpha; no generated content",
+    "source_quad": [
+      [
+        313,
+        198
+      ],
+      [
+        628,
+        115
+      ],
+      [
+        711,
+        323
+      ],
+      [
+        390,
+        415
+      ]
+    ],
+    "faithful_4k_png": "assets/card-scans/4k/event-super-soldiers.png",
+    "preview_webp": "assets/card-scans/previews/event-super-soldiers.webp",
+    "source_quad_preview": "assets/card-scans/evidence/event-super-soldiers-source-quad.jpg",
+    "image_details_genuinely_native_4k": false,
+    "reconstruction_complete": true,
+    "ready_for_distribution": false,
+    "rights_note": "Reference scan for internal study; printed card art and photo copyright retained by respective rights holders.",
+    "source_quality": "publisher studio photo, excellent provenance but tiny native card region; source texture and lettering below print resolution",
+    "source_fidelity": "LOW_RES_CARD_REGION"
+  },
+  {
+    "id": "event-type-66-maser-beam-tanks",
+    "name": "Type-66 Maser Beam Tanks",
+    "deck": "event",
+    "original_photo": "research/references/official-gallery/KOT_G_SMZ_08-original.jpg",
+    "source_url": "https://iellogames.com/wp-content/uploads/2026/01/KOT_G_SMZ_08.jpg",
+    "source_sha256": "da49837425efb0e2f4c1e6a938a4727bbea33800590303e232acf0eb9e743ad0",
+    "source_image_pixels": [
+      1920,
+      1280
+    ],
+    "estimated_card_pixels_within_source": [
+      334,
+      240
+    ],
+    "restoration_size": [
+      4032,
+      2880
+    ],
+    "processing": "manual 4-corner homography; resample BICUBIC, rounded physical edge alpha; no generated content",
+    "source_quad": [
+      [
+        1049,
+        226
+      ],
+      [
+        1367,
+        140
+      ],
+      [
+        1455,
+        365
+      ],
+      [
+        1127,
+        451
+      ]
+    ],
+    "faithful_4k_png": "assets/card-scans/4k/event-type-66-maser-beam-tanks.png",
+    "preview_webp": "assets/card-scans/previews/event-type-66-maser-beam-tanks.webp",
+    "source_quad_preview": "assets/card-scans/evidence/event-type-66-maser-beam-tanks-source-quad.jpg",
+    "image_details_genuinely_native_4k": false,
+    "reconstruction_complete": false,
+    "ready_for_distribution": false,
+    "rights_note": "Reference scan for internal study; printed card art and photo copyright retained by respective rights holders.",
+    "source_quality": "Publisher studio photo, card lower edge includes neighboring photo; PARTIAL reference until exact corners confirmed",
+    "source_fidelity": "LOW_RES_CARD_REGION"
+  },
+  {
+    "id": "evo-godzilla-amphibious",
+    "name": "Amphibious",
+    "deck": "evolution",
+    "original_photo": "research/references/third-party/geeksundergrace-godzilla-evolutions.jpg",
+    "source_url": "https://gugimages.s3.us-east-2.amazonaws.com/wp-content/uploads/2026/07/11102934/0-2.jpg",
+    "source_sha256": "ede4198f507d3f1463b314e0a525d702f3aeff667dc5914d2ba5bc897a23a67d",
+    "source_image_pixels": [
+      1957,
+      607
+    ],
+    "estimated_card_pixels_within_source": [
+      574,
+      494
+    ],
+    "restoration_size": [
+      4032,
+      2880
+    ],
+    "processing": "manual 4-corner homography; resample BICUBIC, rounded physical edge alpha; no generated content",
+    "source_quad": [
+      [
+        711,
+        57
+      ],
+      [
+        1240,
+        56
+      ],
+      [
+        1275,
+        546
+      ],
+      [
+        657,
+        550
+      ]
+    ],
+    "faithful_4k_png": "assets/card-scans/4k/evo-godzilla-amphibious.png",
+    "preview_webp": "assets/card-scans/previews/evo-godzilla-amphibious.webp",
+    "source_quad_preview": "assets/card-scans/evidence/evo-godzilla-amphibious-source-quad.jpg",
+    "image_details_genuinely_native_4k": false,
+    "reconstruction_complete": true,
+    "ready_for_distribution": false,
+    "rights_note": "Reference scan for internal study; printed card art and photo copyright retained by respective rights holders.",
+    "source_quality": "clear permanent evolution text; card ink low contrast",
+    "source_fidelity": "LOW_NATIVE_RESOLUTION"
+  },
+  {
+    "id": "evo-godzilla-regeneration",
+    "name": "Regeneration",
+    "deck": "evolution",
+    "original_photo": "research/references/third-party/geeksundergrace-godzilla-evolutions.jpg",
+    "source_url": "https://gugimages.s3.us-east-2.amazonaws.com/wp-content/uploads/2026/07/11102934/0-2.jpg",
+    "source_sha256": "ede4198f507d3f1463b314e0a525d702f3aeff667dc5914d2ba5bc897a23a67d",
+    "source_image_pixels": [
+      1957,
+      607
+    ],
+    "estimated_card_pixels_within_source": [
+      553,
+      506
+    ],
+    "restoration_size": [
+      4032,
+      2880
+    ],
+    "processing": "manual 4-corner homography; resample BICUBIC, rounded physical edge alpha; no generated content",
+    "source_quad": [
+      [
+        197,
+        58
+      ],
+      [
+        692,
+        57
+      ],
+      [
+        647,
+        553
+      ],
+      [
+        36,
+        546
+      ]
+    ],
+    "faithful_4k_png": "assets/card-scans/4k/evo-godzilla-regeneration.png",
+    "preview_webp": "assets/card-scans/previews/evo-godzilla-regeneration.webp",
+    "source_quad_preview": "assets/card-scans/evidence/evo-godzilla-regeneration-source-quad.jpg",
+    "image_details_genuinely_native_4k": false,
+    "reconstruction_complete": true,
+    "ready_for_distribution": false,
+    "rights_note": "Reference scan for internal study; printed card art and photo copyright retained by respective rights holders.",
+    "source_quality": "legible effect but perspective and print glare; not enough native 4K detail",
+    "source_fidelity": "LOW_NATIVE_RESOLUTION"
+  },
+  {
+    "id": "evo-godzilla-rugged-armor",
+    "name": "Rugged Armor",
+    "deck": "evolution",
+    "original_photo": "research/references/third-party/geeksundergrace-godzilla-evolutions.jpg",
+    "source_url": "https://gugimages.s3.us-east-2.amazonaws.com/wp-content/uploads/2026/07/11102934/0-2.jpg",
+    "source_sha256": "ede4198f507d3f1463b314e0a525d702f3aeff667dc5914d2ba5bc897a23a67d",
+    "source_image_pixels": [
+      1957,
+      607
+    ],
+    "estimated_card_pixels_within_source": [
+      584,
+      503
+    ],
+    "restoration_size": [
+      4032,
+      2880
+    ],
+    "processing": "manual 4-corner homography; resample BICUBIC, rounded physical edge alpha; no generated content",
+    "source_quad": [
+      [
+        1264,
+        56
+      ],
+      [
+        1805,
+        51
+      ],
+      [
+        1914,
+        552
+      ],
+      [
+        1288,
+        549
+      ]
+    ],
+    "faithful_4k_png": "assets/card-scans/4k/evo-godzilla-rugged-armor.png",
+    "preview_webp": "assets/card-scans/previews/evo-godzilla-rugged-armor.webp",
+    "source_quad_preview": "assets/card-scans/evidence/evo-godzilla-rugged-armor-source-quad.jpg",
+    "image_details_genuinely_native_4k": false,
+    "reconstruction_complete": true,
+    "ready_for_distribution": false,
+    "rights_note": "Reference scan for internal study; printed card art and photo copyright retained by respective rights holders.",
+    "source_quality": "full card text, oblique photo; native capture only ~500px tall",
+    "source_fidelity": "LOW_NATIVE_RESOLUTION"
+  }
+]
